@@ -29,13 +29,14 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 RUN Rscript -e "options(repos = c(CRAN = 'https://packagemanager.posit.co/cran/__linux__/jammy/latest')); \
     install.packages(c( \
       'shinydashboard', 'shinycssloaders', 'leaflet', \
-      'readr', 'dplyr', 'tidyr', 'lubridate', 'hhtr2', 'gargle', \
+      'readr', 'dplyr', 'tidyr', 'lubridate', \
       'DT', 'plotly', 'httr', 'jsonlite', 'fresh' \
     ))"
 
 # 3b. Installation verifizieren — Build SOFORT abbrechen, falls ein Paket fehlt
 #     (install.packages() liefert sonst nur eine Warnung, keinen Fehlercode).
-RUN Rscript -e "pkgs <- c('shiny','shinydashboard','shinycssloaders','leaflet','readr','dplyr','tidyr','lubridate','DT','plotly','httr','jsonlite'); \
+#     WICHTIG: Jedes Paket, das global.R per library() lädt, muss hier stehen.
+RUN Rscript -e "pkgs <- c('shiny','shinydashboard','shinycssloaders','leaflet','readr','dplyr','tidyr','lubridate','DT','plotly','httr','jsonlite','fresh'); \
     miss <- pkgs[!pkgs %in% rownames(installed.packages())]; \
     if (length(miss)) stop('Fehlende Pakete: ', paste(miss, collapse = ', ')) else message('Alle Pakete OK')"
 

@@ -4,7 +4,8 @@
 #               --region europe-west3 --project adfc-483617
 # aber per REST-API (kein gcloud-SDK im Container nötig) und ohne
 # --wait: der Start kehrt sofort zurück, die App blockiert nicht.
-# Benötigte Pakete: httr2, gargle
+# Keine zusätzlichen Pakete: nutzt httr und gcs_token() aus global.R
+# (Token vom Cloud-Run-Metadata-Server = Service Account des Dienstes).
 # ════════════════════════════════════════════════════════════
 GCP_PROJECT        <- "adfc-483617"
 GCP_REGION         <- "europe-west3"
@@ -22,22 +23,22 @@ CLOUD_RUN_JOB_URL  <- sprintf(
 .refresh_guard <- new.env()
 .refresh_guard$last_trigger <- as.POSIXct(NA, tz = "UTC")
 
-# Token: auf Cloud Run/GCE automatisch über den Service Account der App,
-# sonst über die JSON-Datei in GOOGLE_APPLICATION_CREDENTIALS.
-gcp_access_token <- function() {
-  tok <- gargle::token_fetch(scopes = "https://www.googleapis.com/auth/cloud-platform")
-  if (is.null(tok)) stop("Keine Google-Cloud-Anmeldedaten gefunden (Service Account).")
-  tok$credentials$access_token
-}
-
-gcp_request <- function(url, method = "GET") {
-  httr2::request(url) |>
-    httr2::req_method(method) |>
-    httr2::req_auth_bearer_token(gcp_access_token()) |>
-    httr2::req_timeout(20) |>
-    httr2::req_error(body = function(resp) {
-      tryCatch(httr2::resp_body_json(resp)$error$message, error = function(e) NULL)
-    })
+# Aufruf der Cloud-Run-API; gibt die geparste JSON-Antwort zurück.
+gcp_request <- function(url, method = c("GET", "POST")) {
+  method <- match.arg(method)
+  auth   <- httr::add_headers(Authorization = paste("Bearer", gcs_token()))
+  res <- if (method == "GET") {
+    httr::GET(url, auth, httr::timeout(20))
+  } else {
+    httr::POST(url, auth, httr::content_type_json(), body = "{}", httr::timeout(20))
+  }
+  parsed <- tryCatch(httr::content(res, as = "parsed", type = "application/json"),
+                     error = function(e) NULL)
+  if (httr::status_code(res) >= 300) {
+    msg <- if (!is.null(parsed$error$message)) parsed$error$message else ""
+    stop("Cloud-Run-API HTTP ", httr::status_code(res), ": ", msg)
+  }
+  parsed
 }
 
 parse_rfc3339 <- function(x) {
@@ -50,10 +51,8 @@ parse_rfc3339 <- function(x) {
 # höchstens alle 12 Stunden abgefragt wird.
 fetch_refresh_job_state <- function() {
   tryCatch({
-    job <- gcp_request(CLOUD_RUN_JOB_URL) |>
-      httr2::req_perform() |>
-      httr2::resp_body_json()
-    ex <- job$latestCreatedExecution
+    job <- gcp_request(CLOUD_RUN_JOB_URL)
+    ex  <- job$latestCreatedExecution
 
     times <- c(parse_rfc3339(ex$createTime), .refresh_guard$last_trigger)
     last  <- if (all(is.na(times))) as.POSIXct(NA, tz = "UTC") else max(times, na.rm = TRUE)
@@ -85,10 +84,7 @@ trigger_refresh_job <- function() {
   previous <- .refresh_guard$last_trigger
   .refresh_guard$last_trigger <- Sys.time()
   tryCatch({
-    op <- gcp_request(paste0(CLOUD_RUN_JOB_URL, ":run"), method = "POST") |>
-      httr2::req_body_raw("{}", type = "application/json") |>
-      httr2::req_perform() |>
-      httr2::resp_body_json()
+    op <- gcp_request(paste0(CLOUD_RUN_JOB_URL, ":run"), method = "POST")
     basename(op$metadata$name %||% "")
   }, error = function(e) {
     .refresh_guard$last_trigger <- previous   # Start fehlgeschlagen -> Sperre zurücknehmen

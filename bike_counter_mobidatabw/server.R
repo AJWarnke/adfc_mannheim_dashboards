@@ -1,3 +1,102 @@
+# ════════════════════════════════════════════════════════════
+# Cloud Run Job "bike-counter-refresh" manuell starten
+# Entspricht: gcloud run jobs execute bike-counter-refresh \
+#               --region europe-west3 --project adfc-483617
+# aber per REST-API (kein gcloud-SDK im Container nötig) und ohne
+# --wait: der Start kehrt sofort zurück, die App blockiert nicht.
+# Benötigte Pakete: httr2, gargle
+# ════════════════════════════════════════════════════════════
+GCP_PROJECT        <- "adfc-483617"
+GCP_REGION         <- "europe-west3"
+GCP_JOB            <- "bike-counter-refresh"
+REFRESH_COOLDOWN_H <- 12
+CLOUD_RUN_JOB_URL  <- sprintf(
+  "https://run.googleapis.com/v2/projects/%s/locations/%s/jobs/%s",
+  GCP_PROJECT, GCP_REGION, GCP_JOB
+)
+
+`%||%` <- function(a, b) if (is.null(a) || length(a) == 0) b else a
+
+# Prozessweite Sperre: verhindert, dass zwei Sitzungen kurz nacheinander
+# starten, bevor die API die neue Ausführung schon meldet.
+.refresh_guard <- new.env()
+.refresh_guard$last_trigger <- as.POSIXct(NA, tz = "UTC")
+
+# Token: auf Cloud Run/GCE automatisch über den Service Account der App,
+# sonst über die JSON-Datei in GOOGLE_APPLICATION_CREDENTIALS.
+gcp_access_token <- function() {
+  tok <- gargle::token_fetch(scopes = "https://www.googleapis.com/auth/cloud-platform")
+  if (is.null(tok)) stop("Keine Google-Cloud-Anmeldedaten gefunden (Service Account).")
+  tok$credentials$access_token
+}
+
+gcp_request <- function(url, method = "GET") {
+  httr2::request(url) |>
+    httr2::req_method(method) |>
+    httr2::req_auth_bearer_token(gcp_access_token()) |>
+    httr2::req_timeout(20) |>
+    httr2::req_error(body = function(resp) {
+      tryCatch(httr2::resp_body_json(resp)$error$message, error = function(e) NULL)
+    })
+}
+
+parse_rfc3339 <- function(x) {
+  if (is.null(x) || !nzchar(x)) return(as.POSIXct(NA, tz = "UTC"))
+  as.POSIXct(sub("(\\.[0-9]+)?Z$", "", x), format = "%Y-%m-%dT%H:%M:%S", tz = "UTC")
+}
+
+# Status der letzten Ausführung + ob ein neuer Start erlaubt ist.
+# Gezählt wird JEDE Ausführung (auch geplante Läufe), damit die Quelle
+# höchstens alle 12 Stunden abgefragt wird.
+fetch_refresh_job_state <- function() {
+  tryCatch({
+    job <- gcp_request(CLOUD_RUN_JOB_URL) |>
+      httr2::req_perform() |>
+      httr2::resp_body_json()
+    ex <- job$latestCreatedExecution
+
+    times <- c(parse_rfc3339(ex$createTime), .refresh_guard$last_trigger)
+    last  <- if (all(is.na(times))) as.POSIXct(NA, tz = "UTC") else max(times, na.rm = TRUE)
+    status  <- ex$completionStatus %||% "UNBEKANNT"
+    running <- status %in% c("EXECUTION_RUNNING", "EXECUTION_PENDING")
+    next_allowed <- last + REFRESH_COOLDOWN_H * 3600
+
+    list(
+      ok           = TRUE,
+      status       = status,
+      running      = running,
+      execution    = basename(ex$name %||% ""),
+      last_start   = last,
+      last_end     = parse_rfc3339(ex$completionTime),
+      next_allowed = next_allowed,
+      allowed      = !running && (is.na(last) || Sys.time() >= next_allowed)
+    )
+  }, error = function(e) list(ok = FALSE, allowed = FALSE, error = conditionMessage(e)))
+}
+
+# Startet den Job. Prüft die Sperre unmittelbar vorher noch einmal frisch.
+trigger_refresh_job <- function() {
+  state <- fetch_refresh_job_state()
+  if (!isTRUE(state$ok)) stop(state$error)
+  if (!isTRUE(state$allowed))
+    stop("Aktualisierung l\u00e4uft bereits oder liegt weniger als ",
+         REFRESH_COOLDOWN_H, " Stunden zur\u00fcck.")
+
+  previous <- .refresh_guard$last_trigger
+  .refresh_guard$last_trigger <- Sys.time()
+  tryCatch({
+    op <- gcp_request(paste0(CLOUD_RUN_JOB_URL, ":run"), method = "POST") |>
+      httr2::req_body_raw("{}", type = "application/json") |>
+      httr2::req_perform() |>
+      httr2::resp_body_json()
+    basename(op$metadata$name %||% "")
+  }, error = function(e) {
+    .refresh_guard$last_trigger <- previous   # Start fehlgeschlagen -> Sperre zurücknehmen
+    stop(e)
+  })
+}
+
+
 server <- function(input, output, session) {
   data_ready <- reactiveVal(FALSE)
 
@@ -718,6 +817,94 @@ server <- function(input, output, session) {
     })
     tags$table(style = "border-collapse: collapse;", do.call(tagList, tbl_rows))
   })
+
+  # ---- Daten manuell aktualisieren (Cloud Run Job) ----
+  refresh_tick  <- reactiveVal(0)
+  refresh_state <- reactive({
+    refresh_tick()
+    invalidateLater(60 * 1000)      # jede Minute neu, nur solange der Tab sichtbar ist
+    fetch_refresh_job_state()
+  })
+
+  output$refresh_panel <- renderUI({
+    st <- refresh_state()
+    if (!isTRUE(st$ok)) {
+      return(tags$div(
+        tags$p(style = "color:#c62828;", icon("triangle-exclamation"),
+               " Status des Cloud-Run-Jobs nicht abrufbar:"),
+        tags$pre(st$error)
+      ))
+    }
+
+    fmt_ts <- function(t) if (is.na(t)) "\u2014" else
+      format(t, "%d.%m.%Y %H:%M Uhr", tz = "Europe/Berlin")
+    labels <- c(EXECUTION_SUCCEEDED = "erfolgreich",
+                EXECUTION_FAILED    = "fehlgeschlagen",
+                EXECUTION_RUNNING   = "l\u00e4uft",
+                EXECUTION_PENDING   = "wartet auf Start",
+                EXECUTION_CANCELLED = "abgebrochen")
+    status_txt <- unname(labels[st$status])
+    if (is.na(status_txt)) status_txt <- "\u2014"
+
+    hint <- if (st$running) {
+      "Aktualisierung l\u00e4uft gerade. Danach die Seite neu laden, um die neuen Daten zu sehen."
+    } else if (!st$allowed) {
+      paste0("N\u00e4chste Aktualisierung m\u00f6glich ab ", fmt_ts(st$next_allowed),
+             " (h\u00f6chstens einmal alle ", REFRESH_COOLDOWN_H, " Stunden).")
+    } else {
+      "Startet den Ladejob f\u00fcr neue Z\u00e4hldaten. Dauert einige Minuten."
+    }
+
+    rows <- list(
+      list("Letzter Lauf gestartet", fmt_ts(st$last_start)),
+      list("Letzter Lauf beendet",   fmt_ts(st$last_end)),
+      list("Ergebnis",               status_txt),
+      list("Ausf\u00fchrung",        if (nzchar(st$execution)) st$execution else "\u2014")
+    )
+    tbl <- tags$table(
+      style = "border-collapse: collapse; margin-bottom: 12px;",
+      do.call(tagList, lapply(rows, function(r) tags$tr(
+        tags$td(style = "font-weight:bold; padding: 6px 16px 6px 8px; white-space:nowrap;", r[[1]]),
+        tags$td(r[[2]])
+      )))
+    )
+
+    btn <- actionButton("refresh_job_btn", "Daten jetzt aktualisieren",
+                        icon = icon("rotate"), class = "btn-primary")
+    if (!st$allowed) btn <- tagAppendAttributes(btn, disabled = NA)
+
+    tagList(tbl, btn, tags$p(style = "margin-top:10px; color:#64748B;", hint))
+  })
+
+  observeEvent(input$refresh_job_btn, {
+    showModal(modalDialog(
+      title = "Daten aktualisieren?",
+      paste0("Startet den Cloud-Run-Job \u201e", GCP_JOB, "\u201c. ",
+             "Danach ist f\u00fcr ", REFRESH_COOLDOWN_H,
+             " Stunden keine weitere manuelle Aktualisierung m\u00f6glich."),
+      footer = tagList(
+        modalButton("Abbrechen"),
+        actionButton("refresh_job_confirm", "Jetzt starten", class = "btn-primary")
+      ),
+      easyClose = TRUE
+    ))
+  })
+
+  observeEvent(input$refresh_job_confirm, {
+    removeModal()
+    res <- tryCatch(trigger_refresh_job(), error = function(e) e)
+    if (inherits(res, "error")) {
+      showNotification(paste("Start fehlgeschlagen:", conditionMessage(res)),
+                       type = "error", duration = 12)
+    } else {
+      showNotification(
+        paste0("Aktualisierung gestartet", if (nzchar(res)) paste0(" (", res, ")") else "",
+               ". Neue Daten erscheinen nach Abschluss und Neuladen der Seite."),
+        type = "message", duration = 12)
+    }
+    refresh_tick(refresh_tick() + 1)
+  })
+
 
   # ---- Stationsvergleich ----
   output$station_compare_plot <- renderPlotly({

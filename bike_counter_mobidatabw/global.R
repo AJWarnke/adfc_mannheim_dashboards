@@ -9,6 +9,8 @@ library(lubridate)
 library(DT)
 library(plotly)
 library(httr)
+library(httr2)
+library(gargle)
 library(jsonlite)
 library(fresh) 
 

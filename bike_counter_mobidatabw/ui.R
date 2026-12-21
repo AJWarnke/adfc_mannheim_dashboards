@@ -391,6 +391,13 @@ ui <- dashboardPage(
             solidHeader = TRUE,
             status = "primary",
             withSpinner(uiOutput("job_status_table"))
+          ),
+          box(
+            title = "Daten manuell aktualisieren",
+            width = 6,
+            solidHeader = TRUE,
+            status = "warning",
+            uiOutput("refresh_panel")
           )
         )
       )

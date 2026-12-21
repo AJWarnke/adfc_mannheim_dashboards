@@ -29,7 +29,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 RUN Rscript -e "options(repos = c(CRAN = 'https://packagemanager.posit.co/cran/__linux__/jammy/latest')); \
     install.packages(c( \
       'shinydashboard', 'shinycssloaders', 'leaflet', \
-      'readr', 'dplyr', 'tidyr', 'lubridate', 'hhtr2', 'gargle' \
+      'readr', 'dplyr', 'tidyr', 'lubridate', 'hhtr2', 'gargle', \
       'DT', 'plotly', 'httr', 'jsonlite', 'fresh' \
     ))"
 

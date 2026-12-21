@@ -460,7 +460,7 @@ server <- function(input, output, session) {
 
     df <- get_standort(input$last14_station)
     df <- df[!is.na(df$counter), ]
-    validate(need(nrow(df) > 0, "Keine Daten f\u00fcr diesen Standort"))
+    shiny::validate(shiny::need(nrow(df) > 0, "Keine Daten f\u00fcr diesen Standort"))
 
     daily    <- aggregate(counter ~ date, data = df, FUN = sum)
     end_date <- max(daily$date) - 1L                # letzter vollständiger Tag
@@ -475,7 +475,7 @@ server <- function(input, output, session) {
     }
 
     current <- lookup(window)
-    validate(need(any(!is.na(current)),
+    shiny::validate(shiny::need(any(!is.na(current)),
                   "Keine Daten im aktuellen 14-Tage-Fenster"))
 
     prior <- lapply(seq_len(max(n_back, 0)), function(k) {

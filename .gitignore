@@ -10,5 +10,4 @@ bike_counter_mobidatabw/.Rhistory
 accidents/Dockerfile
 accidents/shiny-server.conf
 bike_counter_mobidatabw/.dockerignore
-bike_counter_mobidatabw/shiny-server.conf
 SETUP.md

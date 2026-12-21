@@ -36,6 +36,7 @@ unfall_id,strasse
 36,Schönauer Straße
 37,Relaisstraße
 38,Gerwigstraße
+39,Ludolf-Krehl-Straße
 40,Gotenstraße
 41,Dürkheimer Straße
 42,Schwalbenstraße
@@ -81,6 +82,7 @@ unfall_id,strasse
 84,
 85,
 86,Moselstraße
+87,Neckarplatt
 88,Friedrichsring
 89,Kunststraße
 90,Julius-Hatry-Straße
@@ -92,7 +94,7 @@ unfall_id,strasse
 99,Speckweg
 100,Renzstraße
 101,
-102,Neckarauer Straße
+102,Walter-Krause-Straße
 103,Bismarckstraße
 104,Mittelstraße
 105,Neckarauer Straße
@@ -103,6 +105,7 @@ unfall_id,strasse
 110,Friedrich-Ebert-Straße
 111,Friedrich-Ebert-Straße
 112,Rheingoldstraße
+113,Hermsheimer Straße
 114,Hans-Sachs-Ring
 115,Schwalbenstraße
 116,
@@ -135,6 +138,7 @@ unfall_id,strasse
 150,Frankenthaler Straße
 151,
 153,Schanzenstraße
+154,
 156,Röntgenstraße
 157,Feldbergstraße
 158,Röntgenstraße
@@ -156,7 +160,7 @@ unfall_id,strasse
 174,Seckenheimer Hauptstraße
 175,
 176,Graudenzer Linie
-177,Sandhofer Straße
+177,Riedspitze
 178,Theodor-Heuss-Anlage
 179,Karl-Feuerstein-Straße
 180,Riedfeldstraße
@@ -198,6 +202,7 @@ unfall_id,strasse
 221,
 222,Kaiserring
 223,Luzenbergstraße
+224,Abraham-Lincoln-Allee
 225,Memeler Straße
 226,
 227,Belfortstraße
@@ -216,6 +221,7 @@ unfall_id,strasse
 242,Röntgenstraße
 243,Möhlstraße
 245,Friedrich-Ebert-Straße
+246,Hellingstraße
 247,Luzenbergstraße
 248,Friedrichstraße
 249,Renzstraße
@@ -271,6 +277,7 @@ unfall_id,strasse
 301,Neckarauer Straße
 302,Seckenheimer Straße
 303,Waldstraße
+304,Werfthallenstraße
 305,Ulmenweg
 306,Talstraße
 307,Am Rebstock
@@ -285,6 +292,7 @@ unfall_id,strasse
 316,Neckarauer Straße
 318,Kunststraße
 319,Renzstraße
+320,Abraham-Lincoln-Allee
 321,Friedrich-Ebert-Straße
 322,Memeler Straße
 323,Waldstraße
@@ -322,6 +330,7 @@ unfall_id,strasse
 361,Hauptstraße
 363,Steubenstraße
 364,Auf dem Sand
+365,Obere Riedstraße
 366,Luzenbergstraße
 367,
 368,
@@ -349,6 +358,7 @@ unfall_id,strasse
 392,Lindenhofstraße
 393,Schwetzinger Straße
 394,Friedrich-Ebert-Straße
+395,Fabrikstationstraße
 396,Schildkrötstraße
 397,Lameystraße
 398,
@@ -382,6 +392,7 @@ unfall_id,strasse
 426,
 427,Kunststraße
 428,Steubenstraße
+429,Steinzeugstraße
 430,Alter Postweg
 431,Rehpfad
 432,
@@ -418,6 +429,7 @@ unfall_id,strasse
 463,
 464,Rhenaniastraße
 465,Rollbühlstraße
+466,Langlachweg
 467,
 468,
 469,Akademiestraße
@@ -425,12 +437,14 @@ unfall_id,strasse
 471,Hafenstraße
 472,Waldstraße
 473,Ulmenweg
+474,Hellingstraße
 475,Kurpfalzbrücke
 476,Kurpfalzbrücke
 477,
-478,Augustaanlage
+478,Mollstraße
 479,Kunststraße
 480,Lameystraße
+482,Rheinkaistraße
 483,Schwetzinger Straße
 484,Mittelstraße
 485,
@@ -449,11 +463,12 @@ unfall_id,strasse
 500,
 501,Landteilstraße
 502,Akademiestraße
+503,
 505,Mecklenburger Straße
 506,Goethestraße
-507,Parkring
+507,Schleusenweg
 508,Boveristraße
-509,Kaiserring
+509,Kunststraße
 510,Werderplatz
 511,Karl-Ludwig-Straße
 512,Sonderburger Straße
@@ -470,6 +485,7 @@ unfall_id,strasse
 524,
 525,Feldbergstraße
 526,Pfalzstraße
+527,Rheingoldstraße
 528,Karl-Ladenburg-Straße
 529,Untermühlaustraße
 530,Rhenaniastraße
@@ -486,11 +502,13 @@ unfall_id,strasse
 542,Jungbuschstraße
 543,
 544,Rheingoldstraße
+545,Kunststraße
 546,Rheinaustraße
 547,
 548,Kaiserring
 550,Theodor-Heuss-Anlage
 551,Kolpingstraße
+552,Zamenhofstraße
 553,Friedrichsring
 554,Friedrich-Ebert-Straße
 555,Seckenheimer Straße
@@ -525,7 +543,7 @@ unfall_id,strasse
 586,Freier Weg
 587,Waldstraße
 588,
-589,Landteilstraße
+589,John-Deere-Straße
 590,Schwetzinger Straße
 591,Soironstraße
 592,Meistersingerstraße
@@ -536,6 +554,7 @@ unfall_id,strasse
 600,
 601,
 602,Lange Rötterstraße
+605,Konrad-Zuse-Ring
 606,Birkenauer Straße
 607,Hans-Sachs-Ring
 608,Melchiorstraße
@@ -564,6 +583,7 @@ unfall_id,strasse
 635,Friedrich-Ebert-Straße
 636,
 637,Dudenstraße
+638,Priebuser Straße
 639,Landteilstraße
 640,Paul-Wittsack-Straße
 641,Landteilstraße
@@ -589,11 +609,14 @@ unfall_id,strasse
 665,Heiligenbergstraße
 666,Relaisstraße
 667,Waldhofstraße
+668,
 669,Memeler Straße
 670,Memeler Straße
 671,
+673,Schlachthofstraße
 674,Alberichstraße
 675,Sennteichplatz
+676,Alte Seilerei
 677,Stolzeneckstraße
 678,Schienenstraße
 679,Wingertsbuckel
@@ -624,12 +647,14 @@ unfall_id,strasse
 708,Pettenkoferstraße
 709,Augustaanlage
 710,Brandenburger Straße
+711,Steinzeugstraße
 712,Waldpforte
 713,Steubenstraße
 714,Theodor-Heuss-Anlage
 715,Hafenstraße
 716,Friedrich-Ebert-Straße
 717,Speyerer Straße
+718,Kunststraße
 719,Friedrichsring
 720,Friedrich-Ebert-Straße
 721,Friedrichsring
@@ -644,6 +669,7 @@ unfall_id,strasse
 730,Untergasse
 731,Wachenburgstraße
 732,Fressgasse
+733,Akazienstraße
 733,Akazienstraße
 735,Germaniastraße
 736,Untermühlaustraße
@@ -664,6 +690,7 @@ unfall_id,strasse
 752,Floßwörthstraße
 753,Sonderburger Straße
 753,Sonderburger Straße
+754,John-Deere-Straße
 755,Wachenburgstraße
 756,Seckenheimer Straße
 757,
@@ -693,15 +720,16 @@ unfall_id,strasse
 783,Seckenheimer Hauptstraße
 784,Luzenbergstraße
 785,Boveristraße
-786,Friedrich-Ebert-Straße
+786,Grenadierstraße
 787,Talstraße
 788,Feudenheimer Straße
 789,Kunststraße
 790,Weinheimer Straße
 791,Friedrichsplatz
-792,Floßwörthstraße
+792,Siegmund-Schuckert-Straße
 793,Spelzenstraße
 794,Meerfeldstraße
+795,Kunststraße
 796,
 797,
 798,Kurpfalzbrücke
@@ -736,6 +764,7 @@ unfall_id,strasse
 829,Heinrich-von-Stephan-Straße
 831,Schwetzinger Straße
 832,Mittelstraße
+833,Rheinvorlandstraße
 834,Waldstraße
 836,Neckarauer Straße
 837,Bismarckplatz
@@ -744,13 +773,14 @@ unfall_id,strasse
 842,Obere Clignetstraße
 843,Moselstraße
 844,
-845,Hafenstraße
+845,Hellingstraße
 846,Waldhofstraße
+847,
 848,Schafweide
-849,Viernheimer Weg
 849,Alter Frankfurter Weg
 850,Neckarauer Straße
 851,Lange Rötterstraße
+852,Werfthallenstraße
 853,Rohrlachstraße
 854,Meerfeldstraße
 855,Neckarauer Straße
@@ -760,6 +790,7 @@ unfall_id,strasse
 859,Moselstraße
 860,
 861,Wachenburgstraße
+862,Rheingoldstraße
 863,Elisabeth-Altmann-Gottheiner-Straße
 864,Friedrichsring
 865,Collinistraße
@@ -782,6 +813,7 @@ unfall_id,strasse
 883,
 884,Käfertaler Straße
 885,Mittelstraße
+886,Werfthallenstraße
 887,Friedrich-Ebert-Straße
 888,Waldhofstraße
 889,
@@ -792,10 +824,11 @@ unfall_id,strasse
 894,Akazienstraße
 895,Sandhofer Straße
 896,Möhlstraße
+897,Obere Riedstraße
 898,Karlsternstraße
 899,Friedrich-Ebert-Straße
 900,Seckenheimer Landstraße
-901,Hafenstraße
+901,Hellingstraße
 902,Viehhofstraße
 904,Neckarauer Straße
 905,Akademiestraße
@@ -809,9 +842,11 @@ unfall_id,strasse
 913,Augustaanlage
 914,
 915,Mittelstraße
+916,Rheinvorlandstraße
 917,Werderplatz
 918,Lindenhofstraße
 919,Wachenburgstraße
+921,Siegmund-Schuckert-Straße
 922,Lindenhofstraße
 923,Meeräckerstraße
 924,Graudenzer Linie
@@ -831,7 +866,7 @@ unfall_id,strasse
 940,Neckarplatt
 941,August-Bebel-Straße
 942,Geibelstraße
-943,Freier Weg
+943,Obere Riedstraße
 945,Ilvesheimer Straße
 946,Kaiserring
 947,Mittelstraße
@@ -842,6 +877,7 @@ unfall_id,strasse
 952,
 954,Eisenlohrstraße
 955,Wallstadter Straße
+956,Steinzeugstraße
 957,Zellstoffstraße
 958,Neudorfstraße
 959,Rheinpromenade
@@ -849,6 +885,8 @@ unfall_id,strasse
 961,Sandhofer Straße
 962,Seckenheimer Hauptstraße
 963,Heppenheimer Straße
+964,Hellingstraße
+965,Rheingoldstraße
 966,
 967,
 968,
@@ -873,11 +911,13 @@ unfall_id,strasse
 989,Theodor-Storm-Straße
 990,Renzstraße
 991,Friedrichsring
+992,Alte Seilerei
 993,Tattersallstraße
 994,Gottlieb-Daimler-Straße
 995,Friedrichsring
 996,Boehringerstraße
 997,Hohensalzaer Straße
+999,Strandbadweg
 1000,Galvanistraße
 1001,Friedrich-Ebert-Straße
 1002,Kattowitzer Zeile
@@ -891,6 +931,7 @@ unfall_id,strasse
 1010,Gottlieb-Daimler-Straße
 1011,Augustaanlage
 1012,Neckarauer Straße
+1013,Saarburger Ring
 1014,
 1015,Rohrlachstraße
 1016,Lindenhofstraße
@@ -907,10 +948,10 @@ unfall_id,strasse
 1031,Röntgenstraße
 1032,Pettenkoferstraße
 1033,Hans-Thoma-Straße
-1034,Friedrichsfelder Landstraße
+1034,Friedrichsfelder Weg
 1035,Katharinenstraße
 1036,Lindenhofstraße
-1038,Friedrich-Ebert-Straße
+1038,Grenadierstraße
 1039,Friedrichsring
 1040,Wiesbadener Straße
 1041,Untermühlaustraße
@@ -976,14 +1017,13 @@ unfall_id,strasse
 1104,Friedrichsring
 1105,
 1106,
-1107,Tannhäuserring
+1107,Rheingoldstraße
 1108,Tullastraße
 1109,Waldstraße
 1110,Im Lohr
 1111,
 1112,Ziethenstraße
-1113,Harrlachweg
-1113,Harrlachweg
+1113,Hermsheimer Straße
 1114,Rollbühlstraße
 1115,Rhenaniastraße
 1116,Akademiestraße
@@ -1033,21 +1073,26 @@ unfall_id,strasse
 1163,Im Lohr
 1164,Waldhofstraße
 1165,Obere Clignetstraße
+1166,Amselstraße
 1167,Dudenstraße
 1168,Schwetzinger Straße
 1169,Waldstraße
 1170,Kolpingstraße
 1171,Schafweide
 1172,Gartenstraße
+1173,Tunnelstraße
 1174,Paul-Wittsack-Straße
 1175,
 1176,Möhlstraße
 1178,Waldstraße
 1179,
+1180,Kunststraße
 1181,
 1182,Collinistraße
 1183,Diffenéstraße
 1184,
+1185,Römerstraße
+1186,John-Deere-Straße
 1187,Auf dem Sand
 1188,Carl-Benz-Straße
 1189,Parkring
@@ -1077,7 +1122,7 @@ unfall_id,strasse
 1214,Fressgasse
 1217,Alphornstraße
 1218,Speckweg
-1219,Bismarckstraße
+1219,
 1220,Berliner Straße
 1221,Sophienstraße
 1222,Laurentiusstraße
@@ -1088,7 +1133,7 @@ unfall_id,strasse
 1227,Luisenring
 1228,Viernheimer Weg
 1229,Luisenring
-1230,Wachenburgstraße
+1230,Martinistraße
 1231,Schlossgartenstraße
 1231,Schlossgartenstraße
 1232,Sandhofer Straße
@@ -1102,8 +1147,9 @@ unfall_id,strasse
 1240,Friedrichsring
 1241,Berliner Straße
 1242,Waldstraße
+1243,
 1244,Kunststraße
-1246,Kaiserring
+1246,Kunststraße
 1247,Lange Rötterstraße
 1248,Augustaanlage
 1249,Waldpforte
@@ -1115,6 +1161,7 @@ unfall_id,strasse
 1255,Maybachstraße
 1256,Lange Rötterstraße
 1258,Feudenheimer Straße
+1259,Antwerpener Straße
 1260,
 1261,Am Oberen Luisenpark
 1262,Hochstättstraße
@@ -1125,6 +1172,7 @@ unfall_id,strasse
 1267,Josef-Braun-Ufer
 1268,Feudenheimer Straße
 1269,Waldhofstraße
+1270,Glücksteinallee
 1271,Friedrich-Karl-Straße
 1272,Freherstraße
 1273,Seilerstraße
@@ -1134,6 +1182,7 @@ unfall_id,strasse
 1279,Flensburger Ring
 1280,
 1281,Karl-Feuerstein-Straße
+1282,An der Radrennbahn
 1283,Niederfeldstraße
 1284,Humboldtstraße
 1285,Möhlstraße
@@ -1170,10 +1219,12 @@ unfall_id,strasse
 1319,Nebeniusstraße
 1320,Friedrich-Ebert-Straße
 1321,Heiligenbergstraße
+1322,Pommernstraße
 1323,Lindenhofstraße
 1324,Auf dem Sand
 1325,Zielstraße
 1326,Bismarckplatz
+1327,Rheinvorlandstraße
 1328,Collinistraße
 1329,Hinter dem Wolfsberg
 1330,Lange Rötterstraße
@@ -1221,7 +1272,7 @@ unfall_id,strasse
 1372,Hebelstraße
 1373,Kriegerstraße
 1374,Oskar-von-Miller-Straße
-1375,Sandhofer Straße
+1375,Riedspitze
 1376,Casterfeldstraße
 1377,Hans-Sachs-Ring
 1378,Mittelstraße
@@ -1245,6 +1296,7 @@ unfall_id,strasse
 1398,Angelstraße
 1399,Neckarauer Straße
 1400,Bismarckplatz
+1401,Franzosenweg
 1402,Neckarauer Straße
 1403,Seckenheimer Straße
 1404,Wachenburgstraße
@@ -1261,12 +1313,15 @@ unfall_id,strasse
 1416,Eichendorffstraße
 1417,Kurpfalzstraße
 1419,Hochuferstraße
+1420,
 1421,
 1422,Rheinaustraße
 1423,Neckarauer Straße
+1424,
 1425,Renzstraße
 1426,Morchfeldstraße
 1427,Eifelstraße
+1428,John-Deere-Straße
 1429,Wallstadter Straße
 1430,Heinrich-Zille-Straße
 1431,Gartenfeldstraße
@@ -1307,6 +1362,7 @@ unfall_id,strasse
 1466,Augartenstraße
 1467,Soironstraße
 1468,Kopernikusstraße
+1469,Am Exerzierplatz
 1470,Jakob-Trumpfheller-Straße
 1472,Schramberger Winkel
 1473,Lange Rötterstraße
@@ -1330,13 +1386,14 @@ unfall_id,strasse
 1491,Friedrich-Ebert-Straße
 1492,Friedrichsring
 1493,Relaisstraße
+1494,Obere Riedstraße
 1495,Weinheimer Straße
 1496,
 1497,Neckarauer Straße
 1498,Hansastraße
 1499,
 1500,Viernheimer Weg
-1501,Parkring
+1501,Schleusenweg
 1502,Am Messplatz
 1503,Alte Frankfurter Straße
 1504,
@@ -1388,12 +1445,14 @@ unfall_id,strasse
 1551,Stresemannstraße
 1552,Rheinpromenade
 1553,Heinz-Haber-Straße
+1554,Rheingoldstraße
 1555,Wormser Straße
 1556,Lampertheimer Straße
 1557,
 1558,Am Aubuckel
 1559,Magdeburger Straße
 1560,Zielstraße
+1561,Im Pfeifferswörth
 1562,Spreewaldallee
 1563,Ruhrorter Straße
 1564,Paul-Wittsack-Straße
@@ -1409,6 +1468,7 @@ unfall_id,strasse
 1574,Speckweg
 1575,Brandenburger Straße
 1576,Hebelstraße
+1577,Joseph-Meyer-Straße
 1578,Weberstraße
 1579,Neckarauer Straße
 1580,Alte Frankfurter Straße
@@ -1426,6 +1486,7 @@ unfall_id,strasse
 1593,Paul-Wittsack-Straße
 1594,Schimperstraße
 1595,Lötzener Weg
+1596,Friedrichsfelder Weg
 1597,Friedrich-Ebert-Straße
 1599,Angelstraße
 1600,Friedrich-Ebert-Straße
@@ -1463,6 +1524,7 @@ unfall_id,strasse
 1632,Krappmühlstraße
 1633,Friedrichsring
 1634,Gottlieb-Daimler-Straße
+1636,Gutenbergstraße
 1637,Rheinstraße
 1638,Dalbergstraße
 1639,Freherstraße
@@ -1470,6 +1532,7 @@ unfall_id,strasse
 1641,Schienenstraße
 1642,Floßwörthstraße
 1643,Neckarauer Straße
+1644,Kunststraße
 1645,Friedrichsring
 1646,Rottfeldstraße
 1647,Roonstraße
@@ -1485,6 +1548,7 @@ unfall_id,strasse
 1657,Kobellstraße
 1658,
 1659,Hans-Sachs-Ring
+1660,Obere Riedstraße
 1662,Eisenlohrstraße
 1663,Luisenstraße
 1664,Am Schelmenbuckel
@@ -1509,6 +1573,7 @@ unfall_id,strasse
 1684,Julius-Hatry-Straße
 1685,
 1686,Lange Rötterstraße
+1687,Kunststraße
 1688,Schwetzinger Straße
 1689,Kurpfalzbrücke
 1690,
@@ -1518,6 +1583,7 @@ unfall_id,strasse
 1695,Kurpfalzkreisel
 1696,Speckweg
 1697,Herzogenriedstraße
+1698,Glücksteinallee
 1699,Neurottstraße
 1700,Mußbacher Straße
 1701,Herzogenriedstraße
@@ -1538,6 +1604,7 @@ unfall_id,strasse
 1717,Karlsplatz
 1718,
 1719,Kunststraße
+1720,Im Pfeifferswörth
 1721,Friedrichsplatz
 1722,Neustadter Straße
 1723,Beilstraße
@@ -1583,10 +1650,10 @@ unfall_id,strasse
 1765,Neuhofer Straße
 1766,Sandhofer Straße
 1767,Dürerstraße
-1768,Lilienthalstraße
+1768,Amselstraße
 1769,Im Sennteich
 1770,Friesenheimer Straße
-1772,Freier Weg
+1772,Obere Riedstraße
 1773,Graudenzer Linie
 1774,Max-Joseph-Straße
 1775,Neckarauer Straße
@@ -1594,6 +1661,7 @@ unfall_id,strasse
 1777,Tattersallstraße
 1778,Langstraße
 1779,Maria-Kirch-Straße
+1780,Rheingoldstraße
 1781,Friedrichsring
 1782,Alte Frankfurter Straße
 1783,Sophienstraße
@@ -1621,15 +1689,13 @@ unfall_id,strasse
 1806,Carl-Benz-Straße
 1807,Freiheitsplatz
 1808,Dammstraße
-1809,Lange Allee
+1809,Wasserwerkstraße
 1810,Groß-Gerauer Straße
 1811,Mittelstraße
 1812,Lenaustraße
 1813,Riedfeldstraße
 1814,Schwetzinger Straße
 1815,Neckarauer Straße
-1816,
-1816,
 1816,
 1817,Marie-Curie-Straße
 1818,Carl-Benz-Straße
@@ -1650,8 +1716,9 @@ unfall_id,strasse
 1834,Rhenaniastraße
 1835,Langer Schlag
 1836,Alphornstraße
+1837,Binnenhafenstraße
 1838,Neuhofer Straße
-1839,Hafenstraße
+1839,Hellingstraße
 1840,Seckenheimer Straße
 1841,
 1843,Wachenburgstraße
@@ -1672,13 +1739,14 @@ unfall_id,strasse
 1859,Kurpfalzkreisel
 1860,Odenwaldstraße
 1861,Bürgermeister-Fuchs-Straße
+1862,Glücksteinallee
 1864,Friedrich-Ebert-Straße
 1865,Steubenstraße
 1866,Werderstraße
 1867,Augustaanlage
 1868,Käfertaler Straße
 1869,Alter Postweg
-1870,Neckarauer Straße
+1870,Walter-Krause-Straße
 1871,Angelstraße
 1872,Alte Frankfurter Straße
 1873,Ulmenweg
@@ -1688,7 +1756,7 @@ unfall_id,strasse
 1877,Fressgasse
 1878,Maximilianstraße
 1879,Mozartstraße
-1880,Otto-Beck-Straße
+1880,
 1881,Fressgasse
 1882,Friedrichsring
 1883,Garnstraße
@@ -1703,7 +1771,7 @@ unfall_id,strasse
 1892,Feldbergstraße
 1893,Kronenburgstraße
 1894,Waldstraße
-1895,Feudenheimer Straße
+1895,Neckarplatt
 1896,Karlsplatz
 1897,Auf dem Sand
 1898,Zum Herrenried
@@ -1714,10 +1782,12 @@ unfall_id,strasse
 1903,Wasserwerkstraße
 1904,Waldstraße
 1905,Käfertaler Straße
+1906,Regattastraße
 1907,Schwetzinger Straße
 1908,Sandhofer Straße
 1909,Hochstättstraße
 1910,Marburger Straße
+1911,Huthorstweg
 1912,Seckenheimer Straße
 1913,Dammstraße
 1915,Brückenstraße
@@ -1726,13 +1796,16 @@ unfall_id,strasse
 1918,Freiburger Straße
 1919,Fressgasse
 1920,
+1921,An der Arena
 1922,Herzogenriedstraße
 1923,Schulstraße
 1924,
 1925,Wilhelm-Blos-Straße
 1926,Kaiserring
+1927,Walter-Bothe-Straße
 1928,Atzelhofstraße
 1929,Neckarauer Straße
+1930,Glücksteinallee
 1931,Waldstraße
 1932,Schwabenheimer Straße
 1933,Gottlieb-Daimler-Straße
@@ -1742,6 +1815,7 @@ unfall_id,strasse
 1939,Heppenheimer Straße
 1940,Überlinger Straße
 1941,Lilienthalstraße
+1942,Fuchsweg (An der Kammerschleuse)
 1943,Schafweide
 1944,
 1945,Waldhofstraße
@@ -1778,6 +1852,7 @@ unfall_id,strasse
 1975,Hans-Sachs-Ring
 1976,Wachenburgstraße
 1977,Bismarckplatz
+1978,Rudolf-Diesel-Straße
 1979,Josef-Braun-Ufer
 1980,
 1981,Friedrichsring
@@ -1802,6 +1877,7 @@ unfall_id,strasse
 2000,Friedrichsring
 2001,Rheindammstraße
 2002,
+2004,Max-Born-Straße
 2005,Seckenheimer Straße
 2006,Suebenheimer Allee
 2007,Freiburger Straße
@@ -1809,12 +1885,13 @@ unfall_id,strasse
 2009,Hafenstraße
 2010,Tattersallstraße
 2012,Augartenstraße
-2013,Friedrich-Ebert-Straße
+2013,Grenadierstraße
 2014,Karlsruher Straße
 2015,Mittelstraße
 2016,Eisenlohrstraße
 2017,Hebelstraße
 2018,Luisenring
+2019,Bad Kreuznacher Straße
 2020,Innstraße
 2021,Neumayerstraße
 2022,Bismarckstraße
@@ -1823,7 +1900,7 @@ unfall_id,strasse
 2025,Waldpforte
 2026,Essener Straße
 2027,Ziethenstraße
-2028,Tannhäuserring
+2028,Rheingoldstraße
 2029,Uhlandstraße
 2030,Melchiorstraße
 2031,Kurpfalzkreisel
@@ -1834,9 +1911,10 @@ unfall_id,strasse
 2037,Rathausstraße
 2038,Hanauer Straße
 2039,Kleinfeldstraße
-2041,Lilienthalstraße
+2040,Tunnelstraße
+2041,Amselstraße
 2042,Rheingoldstraße
-2043,Steubenstraße
+2043,Rheingoldstraße
 2044,Weinheimer Straße
 2045,Einsteinstraße
 2046,Speckweg
@@ -1853,6 +1931,7 @@ unfall_id,strasse
 2059,Landteilstraße
 2060,Luzenbergstraße
 2061,Otterstadter Straße
+2062,Pommernstraße
 2063,Lilienthalstraße
 2064,Max-Joseph-Straße
 2065,Sandhofer Straße
@@ -1881,7 +1960,7 @@ unfall_id,strasse
 2088,Kattowitzer Zeile
 2089,Katharinenstraße
 2090,Rohrlachstraße
-2091,Steubenstraße
+2091,Rheingoldstraße
 2092,Carl-Benz-Straße
 2093,Schwarzwaldstraße
 2094,Neckarauer Straße
@@ -1983,14 +2062,14 @@ unfall_id,strasse
 2193,Johann-Schütte-Straße
 2195,Walkürenstraße
 2196,
-2197,Kaiserring
+2197,Kunststraße
 2198,Duisburger Straße
 2199,Mannheimer Straße
 2200,Maybachstraße
 2201,Seckenheimer Straße
 2202,Friedrichsring
 2203,Richard-Wagner-Straße
-2204,Landteilstraße
+2204,Glücksteinallee
 2205,Wetzlarer Winkel
 2206,Einsteinstraße
 2207,
@@ -2023,6 +2102,7 @@ unfall_id,strasse
 2236,Fressgasse
 2237,Auf dem Sand
 2238,Gontardstraße
+2239,Grenzhofer Weg
 2240,Seckenheimer Straße
 2241,Untermühlaustraße
 2242,
@@ -2100,7 +2180,7 @@ unfall_id,strasse
 2315,Rhenaniastraße
 2316,Kurpfalzbrücke
 2318,Schwetzinger Straße
-2319,Rhenaniastraße
+2319,Alte Seilerei
 2320,Bahnhofstraße
 2322,Kallstadter Straße
 2323,Weiherstraße
@@ -2116,6 +2196,7 @@ unfall_id,strasse
 2333,
 2334,Neckarauer Straße
 2335,Möhlstraße
+2336,Königsberger Allee
 2337,Kunststraße
 2338,Bismarckstraße
 2339,Friedrichsring
@@ -2130,6 +2211,8 @@ unfall_id,strasse
 2349,Rhenaniastraße
 2350,Sonnenschein
 2351,Neckarauer Straße
+2352,Römerstraße
+2353,Otto-Hahn-Straße
 2354,Cahn-Garnier-Ufer
 2355,Kurpfalzstraße
 2356,Lange Rötterstraße
@@ -2180,7 +2263,7 @@ unfall_id,strasse
 2402,August-Bebel-Straße
 2403,
 2404,Kaiserring
-2405,
+2405,Hallenweg
 2406,Maybachstraße
 2407,Schwetzinger Straße
 2408,
@@ -2188,13 +2271,14 @@ unfall_id,strasse
 2410,Seckenheimer Straße
 2411,
 2412,Seckenheimer Straße
+2413,Kunststraße
 2414,Maybachstraße
 2415,Lange Rötterstraße
 2416,Heinz-Haber-Straße
 2417,Luisenstraße
 2418,Rheinpromenade
 2420,Floßwörthstraße
-2422,Schubertstraße
+2422,Am Friedensplatz
 2423,Boveristraße
 2424,Lampertheimer Straße
 2425,Friedrichstraße
@@ -2214,8 +2298,9 @@ unfall_id,strasse
 2439,Draisstraße
 2440,Luisenstraße
 2441,Seckenheimer Landstraße
+2442,Memeler Straße
 2443,
-2444,Lilienthalstraße
+2444,Amselstraße
 2445,Inselstraße
 2446,Wingertstraße
 2447,
@@ -2243,24 +2328,27 @@ unfall_id,strasse
 2468,Schönauer Straße
 2470,Weinheimer Straße
 2471,Sonderburger Straße
+2472,Glücksteinallee
 2473,Friesenheimer Straße
 2474,Hebelstraße
+2475,Kunststraße
 2476,Steubenstraße
 2477,Industriestraße
 2478,Friedrich-Ebert-Straße
 2479,Blücherstraße
 2480,
 2481,Fressgasse
-2482,Schubertstraße
+2482,Am Friedensplatz
 2483,Mittelstraße
 2484,Röntgenstraße
-2485,Friedrich-Ebert-Straße
+2485,Grenadierstraße
 2486,Wilhelmstraße
 2487,Mittelstraße
 2488,Friedrich-Ebert-Straße
 2489,Speckweg
 2490,Waldhornstraße
 2491,Röntgenstraße
+2492,Römerstraße
 2494,Friedrichsfelder Landstraße
 2495,Gottlieb-Daimler-Straße
 2496,Sandhofer Straße
@@ -2293,14 +2381,18 @@ unfall_id,strasse
 2524,Karl-Ludwig-Straße
 2525,Friedrich-Ebert-Straße
 2526,Waldhofstraße
+2527,Kunststraße
 2528,Kunststraße
 2529,
 2530,Collinistraße
 2531,Augustaanlage
 2533,Fressgasse
+2534,Pommernstraße
+2535,Amselstraße
 2536,Neustadter Straße
 2537,Nietzschestraße
 2538,
+2539,Otto-Hahn-Straße
 2540,
 2541,Max-Joseph-Straße
 2542,Schulstraße
@@ -2313,7 +2405,9 @@ unfall_id,strasse
 2549,
 2550,
 2551,Sandhofer Straße
+2552,An der Arena
 2553,Industriestraße
+2554,Besselstraße
 2555,Lange Rötterstraße
 2556,Seckenheimer Straße
 2557,Reichskanzler-Müller-Straße
@@ -2328,6 +2422,7 @@ unfall_id,strasse
 2566,Sandhofer Straße
 2568,Friedrich-Ebert-Straße
 2569,Moselstraße
+2570,Holzweg
 2571,Herbststraße
 2572,Feudenheimer Straße
 2573,Friedrichsring
@@ -2339,7 +2434,7 @@ unfall_id,strasse
 2580,Untermühlaustraße
 2581,Max-Joseph-Straße
 2582,Rappoltsweilerstraße
-2583,Sammelbahnhof
+2583,Zum Herrenried
 2584,Friedrichsring
 2585,
 2586,Freiheitsplatz
@@ -2350,6 +2445,7 @@ unfall_id,strasse
 2591,Berliner Straße
 2592,Talstraße
 2593,Hauptstraße
+2594,Joseph-Meyer-Straße
 2595,Jägerstraße
 2596,Ratsschreibergasse
 2597,Wiesbadener Straße
@@ -2410,6 +2506,7 @@ unfall_id,strasse
 2655,Otto-Selz-Straße
 2656,Jägerstraße
 2657,Augartenstraße
+2658,Zamenhofstraße
 2659,Sandhofer Straße
 2660,Karl-Feuerstein-Straße
 2661,Alte Frankfurter Straße
@@ -2464,6 +2561,7 @@ unfall_id,strasse
 2712,Friedrich-Ebert-Straße
 2713,Weidenstraße
 2714,Friedrichsplatz
+2715,Akazienstraße
 2716,Boehringerstraße
 2717,Klingenberger Straße
 2718,Königsberger Allee
@@ -2476,6 +2574,8 @@ unfall_id,strasse
 2726,Kaiserring
 2727,Heiligenbergstraße
 2728,
+2729,Alte Seilerei
+2730,Promenadenweg
 2731,
 2732,
 2733,Marktstraße
@@ -2488,6 +2588,7 @@ unfall_id,strasse
 2740,Feudenheimer Straße
 2741,Rhenaniastraße
 2742,Herzogenriedstraße
+2743,Holländerstraße
 2744,Fressgasse
 2745,Riedfeldstraße
 2746,Lettestraße
@@ -2567,6 +2668,7 @@ unfall_id,strasse
 2821,Friedrichsring
 2822,Lilienthalstraße
 2823,Kunststraße
+2824,Obere Riedstraße
 2825,Fressgasse
 2826,Herzogenriedstraße
 2828,Nietzschestraße
@@ -2597,6 +2699,7 @@ unfall_id,strasse
 2853,Karl-Mathy-Straße
 2854,Auf dem Sand
 2855,Waldhofstraße
+2856,Rheinvorlandstraße
 2857,Laudenbacher Straße
 2858,Neckarauer Straße
 2860,
@@ -2612,23 +2715,25 @@ unfall_id,strasse
 2872,
 2873,Seckenheimer Straße
 2874,Dannstadter Straße
+2875,Kunststraße
 2876,Werderstraße
 2877,Hans-Sachs-Ring
 2878,
-2879,Speckweg
+2879,Zamenhofstraße
 2880,Waldhofstraße
+2881,Am Friedensplatz
 2882,Augustaanlage
 2883,Max-Joseph-Straße
 2884,Friesenheimer Straße
 2885,Seckenheimer Straße
 2886,
 2888,Mollstraße
-2889,Viernheimer Weg
+2889,Alter Frankfurter Weg
 2890,
 2891,Dammstraße
 2892,Kolpingstraße
 2893,Mollstraße
-2894,Parkring
+2894,Schleusenweg
 2895,Meeräckerstraße
 2896,Steubenstraße
 2897,
@@ -2659,6 +2764,7 @@ unfall_id,strasse
 2923,Fressgasse
 2924,Staufener Straße
 2925,Wilhelmstraße
+2926,"Verbindungskanal, linkes Ufer"
 2927,Sandhofer Straße
 2928,Kloppenheimer Straße
 2929,Neckarauer Straße
@@ -2669,6 +2775,7 @@ unfall_id,strasse
 2934,Seckenheimer Hauptstraße
 2935,Melchiorstraße
 2936,
+2937,Theodor-Storm-Straße
 2938,Lortzingstraße
 2938,Lortzingstraße
 2939,
@@ -2716,6 +2823,7 @@ unfall_id,strasse
 2984,Fressgasse
 2986,Eisenlohrstraße
 2987,Rheingoldstraße
+2988,Hansastraße
 2989,Friedrich-Ebert-Straße
 2990,Jakob-Trumpfheller-Straße
 2991,Alte Frankfurter Straße
@@ -2780,6 +2888,7 @@ unfall_id,strasse
 3055,Ulmenweg
 3056,
 3057,Herzogenriedstraße
+3058,Werfthallenstraße
 3059,Am Aubuckel
 3060,Neckarvorlandstraße
 3061,Lange Rötterstraße
@@ -2844,11 +2953,13 @@ unfall_id,strasse
 3119,Hanfstraße
 3120,Baumstraße
 3121,Waldhofstraße
+3122,John-Deere-Straße
 3123,
 3124,Luisenring
 3125,Gabelsbergerstraße
 3126,Waldhofstraße
 3127,Fressgasse
+3128,Kunststraße
 3129,Marienburger Straße
 3130,Fressgasse
 3131,Relaisstraße
@@ -2879,7 +2990,7 @@ unfall_id,strasse
 3158,Morchfeldstraße
 3159,Friedrich-Ebert-Straße
 3160,
-3161,Schubertstraße
+3161,Am Friedensplatz
 3162,Gontardstraße
 3163,Akademiestraße
 3164,Weinbergstraße
@@ -2895,7 +3006,8 @@ unfall_id,strasse
 3174,Friedrichsring
 3175,Rastenburger Straße
 3176,Floßwörthstraße
-3177,Xaver-Fuhr-Straße
+3177,"Bösfeld, Weg III"
+3178,Kunststraße
 3179,Rastatter Straße
 3180,Schildkrötstraße
 3181,Luzenbergstraße
@@ -2906,7 +3018,7 @@ unfall_id,strasse
 3186,Domstiftstraße
 3187,
 3188,Bromberger Baumgang
-3189,Hafenbahnstraße
+3189,Zum Herrenried
 3190,Schanzenstraße
 3191,Waldstraße
 3192,Siedlerpfad
@@ -2946,6 +3058,7 @@ unfall_id,strasse
 3227,Karlsternstraße
 3228,Rhenaniastraße
 3230,Mittelstraße
+3231,Rheingoldstraße
 3232,Rheinfähre
 3233,Anemonenweg
 3234,Bismarckstraße
@@ -2953,7 +3066,7 @@ unfall_id,strasse
 3236,Bibienastraße
 3237,Alte Frankfurter Straße
 3238,Rottfeldstraße
-3239,Parkring
+3239,Schleusenweg
 3240,Steubenstraße
 3241,Domstiftstraße
 3242,Karlsternstraße
@@ -2972,6 +3085,7 @@ unfall_id,strasse
 3255,Sporwörthstraße
 3256,Mallaustraße
 3257,Waldhornstraße
+3258,Zamenhofstraße
 3259,Mittelstraße
 3260,
 3261,Heinrich-von-Stephan-Straße
@@ -2994,14 +3108,14 @@ unfall_id,strasse
 3279,Bruno-Rüffer-Straße
 3280,Keplerstraße
 3281,Dalbergstraße
-3284,Käfertaler Straße
+3284,Gutenbergstraße
 3285,
 3286,
 3287,Waldpforte
 3288,
 3289,Kaiserring
 3290,Galvanistraße
-3292,Paul-Wittsack-Straße
+3292,John-Deere-Straße
 3293,Karl-Ludwig-Straße
 3294,Waldhofstraße
 3295,Lange Rötterstraße
@@ -3010,6 +3124,7 @@ unfall_id,strasse
 3298,Friedrichsring
 3299,
 3300,Sandhofer Straße
+3301,Am Weidenbergel
 3302,Mittelstraße
 3303,Kurpfalzstraße
 3304,Friedrich-Ebert-Straße
@@ -3034,6 +3149,7 @@ unfall_id,strasse
 3324,Friedrich-Ebert-Straße
 3325,Friedrich-Ebert-Straße
 3326,Kunststraße
+3327,Obere Riedstraße
 3328,Carl-Metz-Straße
 3329,Alte Frankfurter Straße
 3330,Tattersallstraße
@@ -3063,6 +3179,7 @@ unfall_id,strasse
 3354,Tattersallstraße
 3355,Wachenburgstraße
 3356,Kopernikusstraße
+3357,Obere Riedstraße
 3358,
 3359,Speckweg
 3360,Neckarvorlandstraße
@@ -3082,6 +3199,7 @@ unfall_id,strasse
 3374,Friedrichstraße
 3375,Obere Riedstraße
 3376,
+3377,Hochuferstraße
 3378,Kleinfeldstraße
 3379,Wingertstraße
 3380,
@@ -3093,10 +3211,11 @@ unfall_id,strasse
 3386,Voltastraße
 3387,
 3388,Viehhofstraße
-3389,Wachenburgstraße
+3389,Martinistraße
 3390,Lange Rötterstraße
 3391,Siebenbürger Straße
 3392,Edisonstraße
+3393,Rheingoldstraße
 3394,Tattersallstraße
 3395,
 3396,Obere Clignetstraße
@@ -3145,6 +3264,7 @@ unfall_id,strasse
 3439,
 3440,Zähringer Straße
 3441,
+3442,Obere Riedstraße
 3443,Zellstoffstraße
 3444,Talstraße
 3445,Rheinhäuser Straße
@@ -3173,6 +3293,7 @@ unfall_id,strasse
 3470,Geibelstraße
 3471,Ulmenweg
 3472,Seckenheimer Hauptstraße
+3473,Rheingoldstraße
 3474,
 3475,Rheinhäuser Straße
 3476,Luzenbergstraße
@@ -3182,6 +3303,7 @@ unfall_id,strasse
 3480,Hans-Sachs-Ring
 3481,Zwickauer Weg
 3482,Möhlstraße
+3483,Völklinger Straße
 3484,Carl-Benz-Straße
 3485,Obere Clignetstraße
 3486,Lortzingstraße
@@ -3219,6 +3341,7 @@ unfall_id,strasse
 3519,Meerfeldstraße
 3520,Fressgasse
 3521,Herzogenriedstraße
+3522,Schlachthofstraße
 3523,Akazienstraße
 3524,Alte Frankfurter Straße
 3525,Goethestraße
@@ -3227,17 +3350,21 @@ unfall_id,strasse
 3528,Ernst-Barlach-Allee
 3529,Morchfeldstraße
 3530,Paul-Gerhardt-Straße
+3531,
 3532,Alemannenstraße
-3533,Altriper Straße
+3533,Plinaustraße
 3534,Sibylla-Merian-Straße
 3535,Gerwigstraße
 3536,Valentin-Streuber-Straße
+3537,Kunststraße
+3538,Reichenbachstraße
 3539,Neckarauer Straße
 3540,Chemnitzer Straße
 3541,Essener Straße
 3542,Tullastraße
 3543,Luisenring
 3544,Jungbuschstraße
+3545,Rheingoldstraße
 3546,Hochuferstraße
 3547,Dudenstraße
 3548,Viernheimer Weg
@@ -3261,7 +3388,7 @@ unfall_id,strasse
 3567,Sonderburger Straße
 3568,Sandhofer Straße
 3569,
-3570,Am Brunnengarten
+3570,Hochuferstraße
 3571,Verschaffeltstraße
 3572,Waldstraße
 3573,Dudenstraße
@@ -3279,7 +3406,7 @@ unfall_id,strasse
 3586,Neckarauer Straße
 3587,Unteres Ringgässchen
 3588,Berliner Straße
-3589,Lilienthalstraße
+3589,Amselstraße
 3590,Tattersallstraße
 3591,Angelstraße
 3592,Friedrich-Ebert-Straße

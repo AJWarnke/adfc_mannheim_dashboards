@@ -1,7 +1,7 @@
 strasse,strassentyp,stadtbezirke,anteil_hauptnetz,laenge_km
 Abendröte,Wohnstrasse,Käfertal,0.0,0.4
 Aberlering,Verkehrsberuhigter Bereich,Neckarstadt-Ost/Wohlgelegen,0.0,0.36
-Abraham-Lincoln-Allee,Wohnstrasse,Käfertal,0.0,0.61
+Abraham-Lincoln-Allee,Wohnstrasse,Käfertal,0.0,0.83
 Acherner Straße,Wohnstrasse,Seckenheim,0.0,0.28
 Achkarrer Weg,Verkehrsberuhigter Bereich,Seckenheim,0.0,0.14
 Ackerstraße,Wohnstrasse,Neckarstadt-West,0.0,0.26
@@ -12,7 +12,7 @@ Adolf-Damaschke-Ring,Wohnstrasse,Feudenheim,0.0,0.36
 Ahornhof,Wohnstrasse,Waldhof,0.0,0.48
 Ahornweg,Wohnstrasse,Waldhof,0.0,0.19
 Akademiestraße,Wohnstrasse,Innenstadt/Jungbusch,0.0,0.12
-Akazienstraße,Sammelstrasse,"Neckarstadt-Ost/Wohlgelegen, Waldhof",0.7128774900755668,0.53
+Akazienstraße,Sammelstrasse,"Neckarstadt-Ost/Wohlgelegen, Waldhof",0.6290337101236629,0.54
 Alberichstraße,Verkehrsberuhigter Bereich,Neckarau,0.0,0.78
 Albert-Fritz-Weg,Wohnstrasse,Schönau,0.0,0.16
 Alemannenstraße,Wohnstrasse,Wallstadt,0.0,0.55
@@ -21,15 +21,16 @@ Alice-Droller-Straße,Wohnstrasse,Käfertal,0.0,0.07
 Allensteiner Weg,Wohnstrasse,Schönau,0.0,0.11
 Almenplatz,Wohnstrasse,Neckarau,0.0,0.11
 Almenstraße,Wohnstrasse,Neckarau,0.0,0.23
+Alois-Senefelder-Straße,Nebenstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.12
 Alphornstraße,Wohnstrasse,"Neckarstadt-Ost/Wohlgelegen, Neckarstadt-West",0.0,0.48
 Alpirsbacher Weg,Wohnstrasse,Seckenheim,0.0,0.12
 Alpseeweg,Verkehrsberuhigter Bereich,Rheinau,0.0,0.15
 Alsenweg,Wohnstrasse,Waldhof,0.0,0.54
 Altdammer Straße,Wohnstrasse,Sandhofen,0.0,0.29
 Alte Frankfurter Straße,Wohnstrasse,Waldhof,0.49040921816008054,0.62
-Alte Seilerei,Sammelstrasse,Neckarau,1.0,0.05
+Alte Seilerei,Nebenstrasse,Neckarau,0.37602661178518604,0.18
 Altenburger Weg,Wohnstrasse,Vogelstang,0.0,0.12
-Alter Frankfurter Weg,Sammelstrasse,Sandhofen,1.0,0.78
+Alter Frankfurter Weg,Sammelstrasse,Sandhofen,0.5490555616561238,1.42
 Alter Friedhofweg,Wohnstrasse,Sandhofen,0.0,0.09
 Alter Postweg,Wohnstrasse,Käfertal,0.0,0.39
 Altheimer Straße,Wohnstrasse,Wallstadt,0.0,0.16
@@ -42,12 +43,13 @@ Am Aubuckel,Hauptverkehrsstrasse,"Feudenheim, Käfertal",1.0,1.78
 Am Bogen,Wohnstrasse,Feudenheim,0.0,0.43
 Am Brunnengarten,Verkehrsberuhigter Bereich,Neckarstadt-Ost/Wohlgelegen,0.0,0.12
 Am Dünenrand,Wohnstrasse,Seckenheim,0.0,0.43
-Am Exerzierplatz,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.01
+Am Exerzierplatz,Nebenstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.46
+Am Friedensplatz,Nebenstrasse,Schwetzingerstadt/Oststadt,0.0,0.23
 Am Friedhof,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.53
 Am Geheugraben,Wohnstrasse,Rheinau,0.0,0.47
 Am Grünen Hag,Wohnstrasse,Waldhof,0.0,0.22
 Am Hain,Wohnstrasse,Waldhof,0.0,0.11
-Am Herrschaftswald,Wohnstrasse,Waldhof,0.46081772213898875,1.23
+Am Herrschaftswald,Wohnstrasse,Waldhof,0.4593305844310058,1.23
 Am Kiefernbühl,Wohnstrasse,Waldhof,0.0,0.34
 Am Klumbengarten,Wohnstrasse,Seckenheim,0.0,0.14
 Am Kuhbuckel,Wohnstrasse,Käfertal,0.0,0.21
@@ -61,31 +63,39 @@ Am Sandhang,Wohnstrasse,Seckenheim,0.0,0.32
 Am Schelmenbuckel,Wohnstrasse,Feudenheim,0.0,0.46
 Am Schulgarten,Verkehrsberuhigter Bereich,Neckarstadt-Ost/Wohlgelegen,0.0,0.19
 Am Schwalbennest,Wohnstrasse,Rheinau,0.0,0.38
+Am Schäferstock,Nebenstrasse,Neuostheim/Neuhermsheim,0.0,0.26
 Am Sonnengarten,Verkehrsberuhigter Bereich,Neckarstadt-Ost/Wohlgelegen,0.0,0.17
 Am Sonnigen Hang,Wohnstrasse,Feudenheim,0.0,0.37
 Am Steingarten,Verkehrsberuhigter Bereich,Neckarstadt-Ost/Wohlgelegen,0.0,0.17
 Am Stich,Wohnstrasse,Sandhofen,0.0,0.05
 Am Stock,Verkehrsberuhigter Bereich,Seckenheim,0.0,0.16
 Am Straßenheimer Weg,Sammelstrasse,Wallstadt,0.0,0.0
+Am Ullrichsberg,Nebenstrasse,Käfertal,0.0,0.34
 Am Unkenteich,Verkehrsberuhigter Bereich,Wallstadt,0.0,0.17
 Am Waldrand,Wohnstrasse,Rheinau,0.0,0.55
 Am Wallstadter Bahnhof,Wohnstrasse,Wallstadt,0.0,0.42
+Am Weidenbergel,Nebenstrasse,Käfertal,0.0,0.51
 Am Weingarten,Verkehrsberuhigter Bereich,Neckarstadt-Ost/Wohlgelegen,0.0,0.18
 Am Wildpark,Wohnstrasse,Waldhof,0.0,0.12
 Amalie-Sieveking-Weg,Wohnstrasse,Waldhof,0.0,0.17
 Amerikanerstraße,Wohnstrasse,Schwetzingerstadt/Oststadt,0.0,0.12
 Ammerseestraße,Verkehrsberuhigter Bereich,Rheinau,0.0,0.25
 Amorbacher Straße,Wohnstrasse,Wallstadt,0.0,0.27
+Amselstraße,Nebenstrasse,Sandhofen,0.0,0.63
 An den Kasernen,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.28
-An der Arena,Wohnstrasse,Seckenheim,0.0,1.0
+An der Arena,Wohnstrasse,"Neuostheim/Neuhermsheim, Seckenheim",0.0,1.34
+An der Radrennbahn,Nebenstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.57
 Andersenstraße,Wohnstrasse,Feudenheim,0.0,0.47
 Andreas-Hofer-Straße,Wohnstrasse,Feudenheim,0.0,0.64
 Anemonenweg,Wohnstrasse,Waldhof,0.0,0.83
 Angelstraße,Wohnstrasse,Neckarau,0.0,0.81
+Anisweg,Nebenstrasse,Neckarstadt-West,0.0,0.15
 Anklamer Weg,Wohnstrasse,Vogelstang,0.0,0.11
 Anna-Maria-von-Schrader-Weg,Verkehrsberuhigter Bereich,Neckarstadt-Ost/Wohlgelegen,0.0,0.21
+Anna-Sammet-Straße,Nebenstrasse,Käfertal,0.0,0.56
 Anneliese-Rothenberger-Straße,Wohnstrasse,Käfertal,0.0,0.11
 Anton-Kurz-Weg,Verkehrsberuhigter Bereich,Schönau,0.0,0.16
+Antwerpener Straße,Nebenstrasse,Rheinau,0.0,1.01
 Apenrader Weg,Wohnstrasse,Schönau,0.0,0.45
 Apoldaer Weg,Wohnstrasse,Vogelstang,0.0,0.1
 Armbrustweg,Wohnstrasse,Neuostheim/Neuhermsheim,0.0,0.23
@@ -102,6 +112,7 @@ Auerhahnstraße,Wohnstrasse,Käfertal,0.0,0.31
 Auf dem Kegel,Wohnstrasse,Seckenheim,0.0,0.19
 Auf dem Sand,Sammelstrasse,Käfertal,1.0,1.37
 Auf den Brockenweg,Wohnstrasse,Sandhofen,0.0,0.08
+Auf den Ried,Nebenstrasse,"Vogelstang, Wallstadt",0.0,0.38
 Auf der Blumenau,Wohnstrasse,Sandhofen,0.0,0.38
 Auf der Vogelstang,Wohnstrasse,Vogelstang,0.0,0.59
 Aufeldstraße,Wohnstrasse,Neckarau,0.0,0.21
@@ -109,6 +120,7 @@ Aufstieg,Wohnstrasse,Käfertal,0.0,0.21
 Augartenstraße,Wohnstrasse,Schwetzingerstadt/Oststadt,0.0,0.72
 Auggener Straße,Wohnstrasse,Seckenheim,0.0,0.25
 August-Bebel-Straße,Wohnstrasse,"Lindenhof, Neckarau",0.0,0.78
+August-Borsig-Straße,Nebenstrasse,Neckarau,0.0,0.41
 August-Kuhn-Straße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.29
 Augustaanlage,Hauptverkehrsstrasse (B-Strasse),Schwetzingerstadt/Oststadt,1.0,1.18
 Ausgasse,Wohnstrasse,Sandhofen,0.0,0.59
@@ -116,8 +128,9 @@ Außeneck,Wohnstrasse,Feudenheim,0.0,0.18
 Aßmannshäuser Straße,Wohnstrasse,Käfertal,0.0,0.12
 BBC-Behelfsbrücke,Hauptverkehrsstrasse (B-Strasse),"Käfertal, Neckarstadt-Ost/Wohlgelegen",1.0,0.07
 Bachstraße,Wohnstrasse,Schwetzingerstadt/Oststadt,0.0,0.19
+Bad Kreuznacher Straße,Nebenstrasse,Käfertal,0.0,0.7
 Badener Platz,Wohnstrasse,Seckenheim,0.0,0.09
-Badener Straße,Wohnstrasse,Seckenheim,0.0,1.03
+Badener Straße,Wohnstrasse,Seckenheim,0.0,1.07
 Badenweilerstraße,Wohnstrasse,Seckenheim,0.0,0.65
 Bahlinger Straße,Wohnstrasse,Seckenheim,0.0,0.17
 Bahnhofstraße,Wohnstrasse,Käfertal,0.0,0.11
@@ -125,6 +138,7 @@ Baiersbronner Winkel,Wohnstrasse,Seckenheim,0.0,0.25
 Baldurstraße,Wohnstrasse,Waldhof,0.0,0.67
 Ballonstraße,Wohnstrasse,Schönau,0.0,0.27
 Banater Straße,Hauptverkehrsstrasse,Feudenheim,1.0,1.28
+Bartensteiner Stich,Nebenstrasse,Schönau,0.0,0.13
 Bartholomäusstraße,Wohnstrasse,Sandhofen,0.0,0.49
 Bassermannstraße,Wohnstrasse,Schwetzingerstadt/Oststadt,0.0,0.67
 Baumstraße,Wohnstrasse,Käfertal,0.0,0.39
@@ -145,25 +159,29 @@ Bergiusstraße,Wohnstrasse,Rheinau,0.0,0.52
 Berliner Straße,Wohnstrasse,Schwetzingerstadt/Oststadt,0.0,0.21
 Bernburger Weg,Wohnstrasse,Vogelstang,0.0,0.1
 Berta-Benz-Straße,Wohnstrasse,Waldhof,0.0,0.06
+Besselstraße,Nebenstrasse,Rheinau,0.0,0.66
 Bibienastraße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.19
 Bibliser Straße,Wohnstrasse,Sandhofen,0.0,0.12
 Bickensohler Weg,Verkehrsberuhigter Bereich,Seckenheim,0.0,0.12
 Billingstraße,Verkehrsberuhigter Bereich,Rheinau,0.0,0.18
-Binnenhafenstraße,Wohnstrasse,Innenstadt/Jungbusch,0.0,0.18
+Binnenhafenstraße,Nebenstrasse,Innenstadt/Jungbusch,0.0,0.87
 Binsenweg,Verkehrsberuhigter Bereich,Wallstadt,0.0,0.25
 Birkenauer Straße,Sammelstrasse,Käfertal,0.7479048577617735,1.59
 Birnbaumstraße,Wohnstrasse,Sandhofen,0.0,0.39
 Bischoffinger Weg,Wohnstrasse,Seckenheim,0.0,0.05
 Bischweilerring,Wohnstrasse,Friedrichsfeld,0.0,0.21
-Bismarckplatz,Hauptverkehrsstrasse (B-Strasse),"Innenstadt/Jungbusch, Schwetzingerstadt/Oststadt",0.6919442189015771,0.15
+Bismarckplatz,Hauptverkehrsstrasse (B-Strasse),"Innenstadt/Jungbusch, Schwetzingerstadt/Oststadt",0.691944218901577,0.15
 Bismarckstraße,Hauptverkehrsstrasse (B-Strasse),"Innenstadt/Jungbusch, Schwetzingerstadt/Oststadt",0.9941446886970775,1.33
 Bitterfelder Weg,Wohnstrasse,Vogelstang,0.0,0.12
 Blankenburger Weg,Wohnstrasse,Sandhofen,0.0,0.29
+Blumenauer Weg,Nebenstrasse,Sandhofen,0.0,0.22
 Blumenstraße,Wohnstrasse,Neckarau,0.0,0.14
 Blücherstraße,Wohnstrasse,Feudenheim,0.0,0.27
 Blütenweg,Wohnstrasse,Waldhof,0.0,0.14
+Bochumer Straße,Nebenstrasse,Rheinau,0.0,0.39
 Bodelschwinghweg,Wohnstrasse,Waldhof,0.0,0.18
 Boehringerstraße,Wohnstrasse,"Sandhofen, Schönau",0.0,0.49
+Bohnenbergerstraße,Nebenstrasse,Rheinau,0.0,0.25
 Bonndorfer Straße,Wohnstrasse,Seckenheim,0.0,0.35
 Boveristraße,Hauptverkehrsstrasse,"Käfertal, Waldhof",1.0,1.51
 Boxberger Straße,Wohnstrasse,Wallstadt,0.0,0.33
@@ -192,9 +210,11 @@ Bunsenstraße,Sammelstrasse,Neckarstadt-West,1.0,0.33
 Burgstraße,Wohnstrasse,Schwetzingerstadt/Oststadt,0.0,0.24
 Bussardstraße,Wohnstrasse,Sandhofen,0.0,0.21
 Bäckerweg,Wohnstrasse,Käfertal,0.0,0.43
+Bärlochweg,Nebenstrasse,"Friedrichsfeld, Seckenheim",0.0,0.18
 Böcklinplatz,Wohnstrasse,Neuostheim/Neuhermsheim,0.0,0.09
 Böcklinstraße,Wohnstrasse,Neuostheim/Neuhermsheim,0.0,0.7
 Böckstraße,Wohnstrasse,Innenstadt/Jungbusch,0.0,0.16
+"Bösfeld, Weg III",Nebenstrasse,"Neuostheim/Neuhermsheim, Seckenheim",0.0,0.37
 Bötzinger Weg,Verkehrsberuhigter Bereich,Seckenheim,0.0,0.2
 Bühler Straße,Wohnstrasse,Seckenheim,0.0,0.23
 Bürgermeister-Fuchs-Straße,Wohnstrasse,Neckarstadt-West,0.0,0.73
@@ -211,15 +231,16 @@ Carl-Zuckmayer-Straße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.38
 Carlo-Schmid-Brücke,Hauptverkehrsstrasse (B-Strasse),Neuostheim/Neuhermsheim,1.0,0.07
 Caroline-Jagemann-Weg,Verkehrsberuhigter Bereich,Käfertal,0.0,0.09
 Carolus-Vocke-Ring,Wohnstrasse,Feudenheim,0.0,1.0
-Casterfeldstraße,Hauptverkehrsstrasse (B-Strasse),"Neckarau, Rheinau",0.6495613123532962,2.18
+Casterfeldstraße,Hauptverkehrsstrasse (B-Strasse),"Neckarau, Rheinau",0.6424487015778654,2.2
 Cecil-Taylor-Ring,Wohnstrasse,Vogelstang,0.0,0.35
 Celluloidstraße,Wohnstrasse,Neckarau,0.0,0.15
 Chamissostraße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.09
 Charlottenplatz,Wohnstrasse,Schwetzingerstadt/Oststadt,0.0,0.12
-Cheliusstraße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.34
+Cheliusstraße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.36
 Chemnitzer Straße,Wohnstrasse,Vogelstang,0.0,0.49
 Cheruskerring,Wohnstrasse,Wallstadt,0.0,0.17
 Chiemseestraße,Wohnstrasse,Rheinau,0.0,0.59
+Christian-Friedrich-Schwan-Straße,Nebenstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.41
 Christian-Morgenstern-Straße,Wohnstrasse,Feudenheim,0.0,0.09
 Clara-Reimann-Straße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.16
 Claus-von-Stauffenberg-Straße,Wohnstrasse,Neckarau,0.0,0.53
@@ -241,6 +262,7 @@ Darmstadter Straße,Wohnstrasse,Waldhof,0.0,0.4
 Deidesheimer Straße,Wohnstrasse,Käfertal,0.0,0.48
 Delitzscher Straße,Wohnstrasse,Vogelstang,0.0,0.09
 Demminer Weg,Wohnstrasse,Vogelstang,0.0,0.06
+Der Hohe Weg zum Rhein,Nebenstrasse,Sandhofen,0.0,1.82
 Dessauer Weg,Wohnstrasse,Vogelstang,0.0,0.1
 Deutsche Gasse,Wohnstrasse,Sandhofen,0.0,0.32
 Diakonissenstraße,Wohnstrasse,Feudenheim,0.0,0.11
@@ -254,6 +276,7 @@ Dilsberger Straße,Wohnstrasse,Feudenheim,0.0,0.2
 Dirschauer Weg,Wohnstrasse,Schönau,0.0,0.27
 Distelsand,Wohnstrasse,Rheinau,0.0,0.12
 Dohlengasse,Wohnstrasse,Sandhofen,0.0,0.31
+Dompfaffweg,Nebenstrasse,Sandhofen,0.0,0.15
 Domstiftstraße,Wohnstrasse,Sandhofen,0.0,0.53
 Donarstraße,Wohnstrasse,Waldhof,0.0,0.63
 Donaustraße,Wohnstrasse,"Neckarau, Rheinau",0.0,1.09
@@ -262,6 +285,7 @@ Dononstraße,Wohnstrasse,Friedrichsfeld,0.0,0.13
 Dorfgärtenstraße,Wohnstrasse,Neckarau,0.0,0.15
 Dorfstraße,Wohnstrasse,Sandhofen,0.0,0.28
 Dornheimer Ring,Wohnstrasse,Käfertal,0.0,0.75
+Dortmunder Straße,Nebenstrasse,Rheinau,0.0,0.33
 Drachenfelsstraße,Wohnstrasse,Lindenhof,0.0,0.13
 Dragonerweg,Verkehrsberuhigter Bereich,Neuostheim/Neuhermsheim,0.0,0.3
 Draisstraße,Wohnstrasse,Neckarstadt-West,0.0,0.6
@@ -295,6 +319,7 @@ Eichelsheimer Straße,Wohnstrasse,Lindenhof,0.0,0.48
 Eichendorffstraße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.6
 Eichenhof,Verkehrsberuhigter Bereich,Waldhof,0.0,0.4
 Eichenweg,Wohnstrasse,Waldhof,0.0,0.3
+Eichhörnchenweg,Nebenstrasse,Friedrichsfeld,0.0,0.12
 Eichstetter Straße,Verkehrsberuhigter Bereich,Seckenheim,0.0,0.15
 Eifelstraße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.22
 Eigene Scholle,Wohnstrasse,Käfertal,0.0,0.9
@@ -313,8 +338,8 @@ Elisabeth-Bergner-Weg,Verkehrsberuhigter Bereich,Käfertal,0.0,0.04
 Elisabeth-Blaustein-Straße,Wohnstrasse,Käfertal,0.0,0.24
 Elisabeth-von-Thadden-Straße,Wohnstrasse,Neckarau,0.0,0.12
 Elisabethstraße,Wohnstrasse,Schwetzingerstadt/Oststadt,0.0,0.12
-Ellerstadter Straße,Wohnstrasse,Rheinau,0.0,0.2
-Elsa-Brändström-Straße,Wohnstrasse,Friedrichsfeld,0.0,0.52
+Ellerstadter Straße,Wohnstrasse,Rheinau,0.0,0.22
+Elsa-Brändström-Straße,Wohnstrasse,Friedrichsfeld,0.0,0.59
 Elstergasse,Wohnstrasse,Sandhofen,0.0,0.36
 Emil-Heckel-Straße,Wohnstrasse,Lindenhof,0.0,0.4
 Emy-Roeder-Straße,Wohnstrasse,Neuostheim/Neuhermsheim,0.0,0.42
@@ -334,7 +359,7 @@ Erzbergerstraße,Wohnstrasse,Schwetzingerstadt/Oststadt,0.0,0.42
 Eschenhof,Verkehrsberuhigter Bereich,Waldhof,0.0,0.46
 Eschkopfstraße,Wohnstrasse,Lindenhof,0.0,0.21
 Espenstraße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.14
-Essener Straße,Sammelstrasse,Rheinau,0.8790914267458371,1.38
+Essener Straße,Sammelstrasse,Rheinau,0.8790914267458372,1.38
 Esther-Charlotte-Brandes-Weg,Verkehrsberuhigter Bereich,Käfertal,0.0,0.04
 Ettlinger Straße,Wohnstrasse,Seckenheim,0.0,0.21
 Eugen-Bolz-Straße,Wohnstrasse,Neckarau,0.0,0.24
@@ -342,11 +367,11 @@ Eugen-Richter-Straße,Wohnstrasse,Neckarau,0.0,0.28
 Eugen-Sigrist-Weg,Verkehrsberuhigter Bereich,Schönau,0.0,0.16
 Eugenie-Kaufmann-Straße,Verkehrsberuhigter Bereich,Neuostheim/Neuhermsheim,0.0,0.22
 Eulenweg,Wohnstrasse,Sandhofen,0.0,0.18
-Eva-Hermann-Straße,Verkehrsberuhigter Bereich,Neckarstadt-Ost/Wohlgelegen,0.0,0.17
-Fabrikstationstraße,Sammelstrasse,Neckarau,1.0,0.26
+Eva-Hermann-Straße,Verkehrsberuhigter Bereich,Neckarstadt-Ost/Wohlgelegen,0.0,0.12
+Fabrikstationstraße,Sammelstrasse,Neckarau,0.6272797444024765,0.41
 Fadenweg,Wohnstrasse,Sandhofen,0.0,0.2
 Fahrgasse,Wohnstrasse,Sandhofen,0.0,0.38
-Fahrlachstraße,Wohnstrasse,Schwetzingerstadt/Oststadt,0.0,0.08
+Fahrlachstraße,Nebenstrasse,Schwetzingerstadt/Oststadt,0.0,0.93
 Falkensteinweg,Verkehrsberuhigter Bereich,Rheinau,0.0,0.38
 Falkenstraße,Wohnstrasse,Sandhofen,0.0,0.44
 Fardelystraße,Sammelstrasse,Neckarstadt-West,1.0,0.18
@@ -355,6 +380,7 @@ Fasanenstraße,Wohnstrasse,Käfertal,0.0,0.32
 Faserweg,Wohnstrasse,Sandhofen,0.0,0.2
 Feldbergstraße,Wohnstrasse,"Lindenhof, Neckarau",0.0,1.15
 Feldstraße,Wohnstrasse,Feudenheim,0.0,0.98
+Feldweg (An der Hemshöfer Weid),Nebenstrasse,Neckarstadt-West,0.0,0.22
 Feudenheimer Grün,Wohnstrasse,Feudenheim,0.0,0.26
 Feudenheimer Straße,Hauptverkehrsstrasse,"Feudenheim, Neckarstadt-Ost/Wohlgelegen",1.0,1.88
 Feuerbachstraße,Wohnstrasse,Neuostheim/Neuhermsheim,0.0,0.35
@@ -364,7 +390,7 @@ Flachsstraße,Wohnstrasse,Sandhofen,0.0,0.09
 Flamländerstraße,Wohnstrasse,Friedrichsfeld,0.0,0.15
 Flensburger Ring,Wohnstrasse,Waldhof,0.0,0.36
 Fliederweg,Wohnstrasse,Waldhof,0.0,0.23
-Floßwörthstraße,Hauptverkehrsstrasse,Neckarau,0.9393498767170285,1.36
+Floßwörthstraße,Hauptverkehrsstrasse,Neckarau,0.89926129504559,1.42
 Forbacher Weg,Wohnstrasse,Seckenheim,0.0,0.17
 Forggenseestraße,Verkehrsberuhigter Bereich,Rheinau,0.0,0.25
 Forlenstraße,Wohnstrasse,Waldhof,0.0,0.08
@@ -379,7 +405,8 @@ Franz-Grashof-Straße,Wohnstrasse,Neckarau,0.0,0.7
 Franz-Schnabel-Straße,Wohnstrasse,Feudenheim,0.0,0.11
 Franz-Sigel-Straße,Wohnstrasse,Neckarau,0.0,0.15
 Franz-Volhard-Straße,Verkehrsberuhigter Bereich,Neckarstadt-Ost/Wohlgelegen,0.0,0.27
-Franzosenweg,Wohnstrasse,Neckarau,0.0,0.13
+Franzosenstraße,Nebenstrasse,Neckarstadt-West,0.0,0.21
+Franzosenweg,Nebenstrasse,Neckarau,0.0,0.87
 Fratrelstraße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.22
 Fraunhoferstraße,Wohnstrasse,Käfertal,0.0,0.34
 Fred-Joachim-Schoeps-Straße,Sammelstrasse,Friedrichsfeld,1.0,0.14
@@ -401,34 +428,40 @@ Friedrich-Dürr-Straße,Wohnstrasse,Schönau,0.0,0.36
 Friedrich-Ebert-Straße,Hauptverkehrsstrasse (B-Strasse),Neckarstadt-Ost/Wohlgelegen,0.9479672482736885,3.07
 Friedrich-Engelhorn-Straße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.23
 Friedrich-Karl-Straße,Wohnstrasse,Schwetzingerstadt/Oststadt,0.0,0.17
+Friedrich-Koenig-Straße,Nebenstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.3
 Friedrich-Traumann-Straße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.5
 Friedrich-Walter-Straße,Wohnstrasse,Feudenheim,0.0,0.15
+Friedrichsfelder Eck,Nebenstrasse,Friedrichsfeld,0.0,0.42
 Friedrichsfelder Landstraße,Hauptverkehrsstrasse,Friedrichsfeld,1.0,2.14
+Friedrichsfelder Weg,Nebenstrasse,"Friedrichsfeld, Rheinau",0.0,2.0
 Friedrichsplatz,Hauptverkehrsstrasse (B-Strasse),Schwetzingerstadt/Oststadt,1.0,0.35
 Friedrichsring,Hauptverkehrsstrasse (B-Strasse),"Innenstadt/Jungbusch, Schwetzingerstadt/Oststadt",1.0,1.1
-Friedrichstraße,Wohnstrasse,Neckarau,0.25652463155432315,1.26
+Friedrichstraße,Wohnstrasse,Neckarau,0.2565246315543232,1.26
 Friesenheimer Straße,Sammelstrasse,Neckarstadt-West,1.0,1.7
 Frischer Mut,Wohnstrasse,Käfertal,0.0,0.16
 Frischer Sinn,Wohnstrasse,"Käfertal, Waldhof",0.0,0.14
+Fritz-Huber-Straße,Nebenstrasse,Schwetzingerstadt/Oststadt,0.0,0.19
 Fritz-Salm-Straße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.39
 Frobeniusstraße,Wohnstrasse,Rheinau,0.0,0.34
 Frohe Arbeit,Wohnstrasse,Waldhof,0.0,0.3
 Frohe Zuversicht,Wohnstrasse,Waldhof,0.0,0.14
 Fronäckerstraße,Wohnstrasse,Rheinau,0.0,0.77
+Fruchtbahnhofstraße,Nebenstrasse,Innenstadt/Jungbusch,0.0,1.46
 Fröhlichstraße,Wohnstrasse,Neckarstadt-West,0.0,0.55
 Frühlingstraße,Wohnstrasse,Rheinau,0.0,0.4
 Fuchsfalle,Wohnstrasse,Friedrichsfeld,0.0,0.14
 Fuchsienweg,Wohnstrasse,Waldhof,0.0,0.37
+Fuchsweg (An der Kammerschleuse),Nebenstrasse,Neckarstadt-West,0.0,0.12
 Föhrenhof,Wohnstrasse,Waldhof,0.0,0.2
 Föhrenweg,Wohnstrasse,Waldhof,0.0,0.42
 Füllenweg,Wohnstrasse,Sandhofen,0.0,0.17
 Fürstenwalder Weg,Wohnstrasse,Vogelstang,0.0,0.2
-Fürther Straße,Wohnstrasse,Käfertal,0.0,0.01
+Fürther Straße,Nebenstrasse,Käfertal,0.0,0.25
 Gabelsbergerstraße,Wohnstrasse,Schwetzingerstadt/Oststadt,0.0,0.05
 Gabriel-Grupello-Weg,Verkehrsberuhigter Bereich,Neuostheim/Neuhermsheim,0.0,0.24
 Gaggenauer Straße,Wohnstrasse,Seckenheim,0.0,0.09
 Galileistraße,Wohnstrasse,Schwetzingerstadt/Oststadt,0.0,0.2
-Galvanistraße,Wohnstrasse,Käfertal,0.0,0.33
+Galvanistraße,Wohnstrasse,Käfertal,0.0,0.49
 Gambrinusstraße,Wohnstrasse,Sandhofen,0.0,0.18
 Garnisonstraße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.24
 Garnstraße,Wohnstrasse,Sandhofen,0.0,0.2
@@ -436,7 +469,7 @@ Gartenfeldstraße,Wohnstrasse,Neckarstadt-West,0.0,0.59
 Gartenstraße,Wohnstrasse,Käfertal,0.0,0.19
 Gaswerkstraße,Wohnstrasse,Sandhofen,0.0,0.32
 Gaußstraße,Wohnstrasse,Schwetzingerstadt/Oststadt,0.0,0.11
-Gebweilerstraße,Wohnstrasse,Friedrichsfeld,0.0,0.19
+Gebweilerstraße,Nebenstrasse,Friedrichsfeld,0.0,0.84
 Geheimrat-Haas-Platz,Wohnstrasse,Waldhof,0.0,0.04
 Geibelstraße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.33
 Geierstraße,Wohnstrasse,Neckarau,0.0,0.11
@@ -462,6 +495,7 @@ Glasstraße,Wohnstrasse,Waldhof,0.0,0.23
 Glauchauer Weg,Wohnstrasse,Vogelstang,0.0,0.21
 Gluckstraße,Wohnstrasse,Schwetzingerstadt/Oststadt,0.0,0.1
 Glücksburger Weg,Wohnstrasse,Waldhof,0.0,1.21
+Glücksteinallee,Nebenstrasse,Lindenhof,0.0,0.85
 Gneisenaustraße,Wohnstrasse,Feudenheim,0.0,0.19
 Gnesener Straße,Wohnstrasse,Schönau,0.0,0.48
 Goeggstraße,Wohnstrasse,Neckarau,0.0,0.15
@@ -469,7 +503,7 @@ Goethestraße,Hauptverkehrsstrasse (B-Strasse),Schwetzingerstadt/Oststadt,1.0,0.
 Gondelplatz,Wohnstrasse,Schönau,0.0,0.08
 Gondelstraße,Wohnstrasse,Schönau,0.0,0.2
 Gontardplatz,Wohnstrasse,Lindenhof,0.0,0.08
-Gontardstraße,Wohnstrasse,Lindenhof,0.0,0.36
+Gontardstraße,Wohnstrasse,Lindenhof,0.0,0.44
 Gorch-Fock-Straße,Wohnstrasse,Feudenheim,0.0,0.12
 Gorxheimer Straße,Sammelstrasse,Käfertal,0.5915130130801768,0.81
 Goslarer Weg,Wohnstrasse,Sandhofen,0.0,0.18
@@ -478,10 +512,12 @@ Gothaer Weg,Wohnstrasse,Vogelstang,0.0,0.1
 Gottfriedstraße,Wohnstrasse,Wallstadt,0.0,0.15
 Gottlieb-Daimler-Straße,Wohnstrasse,Schwetzingerstadt/Oststadt,0.0,0.87
 Gralsstraße,Verkehrsberuhigter Bereich,Neckarau,0.0,0.32
-Graudenzer Linie,Wohnstrasse,Schönau,0.0,0.9
+Graudenzer Linie,Wohnstrasse,Schönau,0.0,1.24
 Graßmannstraße,Wohnstrasse,Rheinau,0.0,0.2
 Greifswalder Weg,Wohnstrasse,Vogelstang,0.0,0.11
-Grenadierstraße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.28
+Grenadierstraße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.34
+Grenzhofer Weg,Nebenstrasse,Friedrichsfeld,0.0,0.95
+Grenzhöfer Weg,Nebenstrasse,Friedrichsfeld,0.0,0.01
 Grenzweg,Wohnstrasse,Lindenhof,0.0,0.07
 Grete-Fleischmann-Straße,Verkehrsberuhigter Bereich,Neuostheim/Neuhermsheim,0.0,0.42
 Grillenbergerstraße,Wohnstrasse,Neckarau,0.0,0.14
@@ -489,10 +525,10 @@ Grillparzerstraße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.06
 Grohbergstraße,Wohnstrasse,Käfertal,0.0,0.17
 Groß-Gerauer Straße,Wohnstrasse,Sandhofen,0.0,0.86
 Große Ausdauer,Wohnstrasse,Waldhof,0.0,0.4
-Große Holzgasse,Wohnstrasse,Lindenhof,0.0,0.1
+Große Holzgasse,Nebenstrasse,Lindenhof,0.0,0.26
 Großer Weidstückerweg,Wohnstrasse,Lindenhof,0.0,0.13
 Großfeldstraße,Wohnstrasse,Neckarau,0.0,0.17
-Großgehrenstraße,Wohnstrasse,Sandhofen,0.0,0.12
+Großgehrenstraße,Wohnstrasse,Sandhofen,0.0,0.17
 Gryphiusweg,Wohnstrasse,Schönau,0.0,0.59
 Grüner Winkel,Wohnstrasse,Waldhof,0.0,0.19
 Grünewaldstraße,Wohnstrasse,Neuostheim/Neuhermsheim,0.0,0.38
@@ -503,26 +539,29 @@ Guntherweg,Verkehrsberuhigter Bereich,Neckarau,0.0,0.37
 Gustav-Seitz-Straße,Wohnstrasse,Neuostheim/Neuhermsheim,0.0,0.44
 Gutacher Ring,Wohnstrasse,Seckenheim,0.0,0.28
 Gute Erde,Wohnstrasse,"Käfertal, Waldhof",0.0,0.19
+Gutenbergstraße,Nebenstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.92
 Guter Fortschritt,Wohnstrasse,Waldhof,0.0,0.4
 Gärtnerstraße,Wohnstrasse,Neckarstadt-West,0.0,0.73
 Gönnheimer Weg,Wohnstrasse,Rheinau,0.0,0.24
 Görlitzer Weg,Wohnstrasse,Vogelstang,0.0,0.12
 Görresstraße,Wohnstrasse,Feudenheim,0.0,0.27
-Güterhallenstraße,Wohnstrasse,Innenstadt/Jungbusch,0.0,1.62
+Güterhallenstraße,Wohnstrasse,Innenstadt/Jungbusch,0.0,1.9
 Haardtstraße,Wohnstrasse,Lindenhof,0.0,0.38
 Habichtplatz,Wohnstrasse,Käfertal,0.0,0.08
 Habichtstraße,Wohnstrasse,Käfertal,0.0,0.5
 Haderslebener Straße,Wohnstrasse,Schönau,0.0,0.24
 Hafenbahnstraße,Hauptverkehrsstrasse,"Neckarstadt-West, Waldhof",1.0,1.58
-Hafenstraße,Wohnstrasse,Innenstadt/Jungbusch,0.0,0.93
+Hafenstraße,Wohnstrasse,Innenstadt/Jungbusch,0.0,1.0
 Hagenauer Straße,Wohnstrasse,Friedrichsfeld,0.0,0.36
 Hagenauer Winkel,Wohnstrasse,Friedrichsfeld,0.0,0.21
 Hagenstraße,Wohnstrasse,Neckarau,0.0,0.19
 Hainbuchenhof,Verkehrsberuhigter Bereich,Waldhof,0.0,0.29
 Hainbuchenweg,Wohnstrasse,Waldhof,0.0,0.54
 Halberstadter Weg,Wohnstrasse,Sandhofen,0.0,0.1
+Hallenbrücken,Nebenstrasse,Rheinau,0.0,0.96
 Hallenbuckel,Wohnstrasse,Rheinau,0.0,0.37
 Hallenstraße,Wohnstrasse,Rheinau,0.0,0.24
+Hallenweg,Nebenstrasse,Rheinau,0.0,1.84
 Hallesche Straße,Wohnstrasse,Vogelstang,0.0,0.34
 Halmhuberstraße,Verkehrsberuhigter Bereich,Rheinau,0.0,0.17
 Hambacher Straße,Verkehrsberuhigter Bereich,Käfertal,0.0,0.2
@@ -531,19 +570,20 @@ Hanauer Platz,Sammelstrasse,Waldhof,0.8035029282633356,0.11
 Hanauer Straße,Sammelstrasse,Waldhof,0.5734100038230584,0.52
 Hanfstraße,Wohnstrasse,Sandhofen,0.0,0.31
 Hangstraße,Wohnstrasse,Neckarau,0.0,0.08
-Hanns-Martin-Schleyer-Straße,Wohnstrasse,Waldhof,0.0,0.15
+Hanns-Martin-Schleyer-Straße,Nebenstrasse,Waldhof,0.0,0.71
+Hans-Böckler-Straße,Nebenstrasse,Schwetzingerstadt/Oststadt,0.0,0.05
 Hans-Heck-Weg,Verkehrsberuhigter Bereich,Schönau,0.0,0.16
 Hans-Kampffmeyer-Weg,Verkehrsberuhigter Bereich,Käfertal,0.0,0.17
 Hans-Reschke-Ufer,Wohnstrasse,"Neuostheim/Neuhermsheim, Schwetzingerstadt/Oststadt",0.0,0.41
 Hans-Sachs-Ring,Wohnstrasse,Neckarau,0.0,1.64
 Hans-Schüler-Weg,Verkehrsberuhigter Bereich,Feudenheim,0.0,0.21
-Hans-Thoma-Straße,Wohnstrasse,Neuostheim/Neuhermsheim,0.0,1.5
-Hansastraße,Wohnstrasse,Neckarstadt-West,0.0,0.17
+Hans-Thoma-Straße,Wohnstrasse,Neuostheim/Neuhermsheim,0.0,1.57
+Hansastraße,Nebenstrasse,Neckarstadt-West,0.0,0.44
 Hardenburgstraße,Wohnstrasse,Rheinau,0.0,0.28
 Hardheimer Straße,Wohnstrasse,Wallstadt,0.0,0.24
 Harpener Straße,Wohnstrasse,Rheinau,0.0,0.12
 Harrlachgärtenweg,Verkehrsberuhigter Bereich,Neuostheim/Neuhermsheim,0.0,0.46
-Harrlachweg,Sammelstrasse,Neuostheim/Neuhermsheim,0.6736120585240026,0.38
+Harrlachweg,Sammelstrasse,Neuostheim/Neuhermsheim,0.5555739252219671,0.46
 Harzburger Weg,Wohnstrasse,Sandhofen,0.0,0.24
 Haselweg,Wohnstrasse,Waldhof,0.0,0.13
 Hasenackerstraße,Wohnstrasse,Neckarau,0.0,0.36
@@ -576,9 +616,11 @@ Heinrichaussee-Haag-Straße,Wohnstrasse,Seckenheim,0.0,0.02
 Heinz-Haber-Straße,Wohnstrasse,Lindenhof,0.0,0.17
 Helene-Hecht-Ring,Verkehrsberuhigter Bereich,Neckarstadt-Ost/Wohlgelegen,0.0,0.37
 Hellebardenweg,Wohnstrasse,Neuostheim/Neuhermsheim,0.0,0.14
+Hellingstraße,Nebenstrasse,Innenstadt/Jungbusch,0.0,0.16
 Helmertstraße,Sammelstrasse,Rheinau,1.0,1.24
 Helmholtzstraße,Sammelstrasse,Neckarstadt-West,1.0,0.35
 Helmut-Kohl-Straße,Hauptverkehrsstrasse (B-Strasse),Lindenhof,1.0,1.43
+Hemmerstraße,Nebenstrasse,Neckarstadt-West,0.0,0.19
 Hemsbacher Weg,Wohnstrasse,Käfertal,0.0,0.16
 Heppenheimer Straße,Sammelstrasse,Käfertal,0.8999723963965911,1.19
 Herbert-Albert-Straße,Verkehrsberuhigter Bereich,Feudenheim,0.0,0.18
@@ -588,8 +630,9 @@ Hermann-Esch-Weg,Verkehrsberuhigter Bereich,Käfertal,0.0,0.08
 Hermann-Gropengießer-Straße,Verkehrsberuhigter Bereich,Feudenheim,0.0,0.3
 Hermann-Heimerich-Ufer,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.22
 Hermann-Hesse-Straße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.26
+Hermann-Hollerith-Straße,Nebenstrasse,Neuostheim/Neuhermsheim,0.0,0.15
 Hermann-Löns-Straße,Wohnstrasse,Feudenheim,0.0,0.42
-Hermsheimer Straße,Sammelstrasse,Neuostheim/Neuhermsheim,0.9623428152900018,1.77
+Hermsheimer Straße,Sammelstrasse,Neuostheim/Neuhermsheim,0.809918503645728,2.12
 Herrenalber Straße,Wohnstrasse,Seckenheim,0.0,0.32
 Herrensand,Wohnstrasse,Rheinau,0.0,0.37
 Herrlachstraße,Wohnstrasse,Neckarau,0.0,0.06
@@ -601,19 +644,21 @@ Hessische Straße,Wohnstrasse,"Käfertal, Waldhof",0.0,1.06
 Heumarkt,Wohnstrasse,Seckenheim,0.0,0.09
 Heustraße,Wohnstrasse,Neckarstadt-West,0.0,0.1
 Hildegard-Lagrenne-Straße,Verkehrsberuhigter Bereich,Käfertal,0.0,0.2
-Hinter dem Wolfsberg,Hauptverkehrsstrasse,Vogelstang,0.7515940124284134,0.28
+Hinter dem Wolfsberg,Hauptverkehrsstrasse,Vogelstang,0.6841392710819233,0.32
 Hintergasse,Wohnstrasse,Sandhofen,0.0,0.27
+Hintergereute,Nebenstrasse,Neuostheim/Neuhermsheim,0.0,0.06
 Hirschgasse,Wohnstrasse,Friedrichsfeld,0.0,0.77
 Hirschhorner Straße,Wohnstrasse,Feudenheim,0.0,0.35
 Hirtenbrunnenstraße,Wohnstrasse,Friedrichsfeld,0.0,0.23
 Hochdorfer Straße,Wohnstrasse,Rheinau,0.0,0.1
 Hochfirststraße,Wohnstrasse,Lindenhof,0.0,0.14
-Hochstättstraße,Wohnstrasse,Seckenheim,0.0,0.44
-Hochuferstraße,Sammelstrasse,Neckarstadt-Ost/Wohlgelegen,1.0,0.7
+Hochstättstraße,Wohnstrasse,Seckenheim,0.0,0.59
+Hochuferstraße,Sammelstrasse,Neckarstadt-Ost/Wohlgelegen,0.7593458442358904,1.09
 Hockenheimer Straße,Wohnstrasse,Rheinau,0.0,0.36
 Hofgasse,Verkehrsberuhigter Bereich,Sandhofen,0.0,0.21
 Hofgewannstraße,Wohnstrasse,Sandhofen,0.0,0.31
 Hofheimer Straße,Wohnstrasse,Sandhofen,0.0,0.21
+Hofrat-Wild-Straße,Nebenstrasse,Rheinau,0.0,0.17
 Hohensalzaer Straße,Wohnstrasse,Schönau,0.0,0.61
 Hoher Weg,Wohnstrasse,Sandhofen,0.0,0.25
 Hohwiesenstraße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.12
@@ -621,9 +666,12 @@ Hohwörthstraße,Wohnstrasse,Sandhofen,0.0,0.09
 Holbeinplatz,Wohnstrasse,Neuostheim/Neuhermsheim,0.0,0.07
 Holbeinstraße,Wohnstrasse,Neuostheim/Neuhermsheim,0.0,0.41
 Holderweg,Wohnstrasse,Waldhof,0.0,0.17
+Holländerstraße,Nebenstrasse,Rheinau,0.0,1.13
 Holunderstraße,Wohnstrasse,Neckarau,0.0,0.15
 Holzbauerstraße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.09
 Holzstraße,Wohnstrasse,Innenstadt/Jungbusch,0.0,0.15
+Holzweg,Nebenstrasse,"Friedrichsfeld, Seckenheim",0.0,1.52
+Hombuschstraße,Nebenstrasse,Neckarstadt-West,0.0,0.21
 Hopfenstraße,Wohnstrasse,Käfertal,0.0,0.24
 Hornbergstraße,Wohnstrasse,Rheinau,0.0,0.19
 Hornisgrindestraße,Wohnstrasse,Lindenhof,0.0,0.22
@@ -633,9 +681,10 @@ Hugenottenstraße,Wohnstrasse,Friedrichsfeld,0.0,0.26
 Hugo-Wolf-Straße,Wohnstrasse,Schwetzingerstadt/Oststadt,0.0,0.16
 Humboldtstraße,Wohnstrasse,Neckarstadt-West,0.0,0.35
 Husarenweg,Verkehrsberuhigter Bereich,Neuostheim/Neuhermsheim,0.0,0.3
+Huthorstweg,Nebenstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.3
 Höchster Straße,Wohnstrasse,Waldhof,0.0,0.14
 Höferstraße,Wohnstrasse,Neckarau,0.0,0.18
-Höhenstraße,Wohnstrasse,Feudenheim,0.0,0.29
+Höhenstraße,Wohnstrasse,Feudenheim,0.0,0.37
 Hölderlinstraße,Wohnstrasse,Feudenheim,0.0,0.29
 Hörselbergstraße,Wohnstrasse,Feudenheim,0.0,0.04
 Hüninger Straße,Wohnstrasse,Friedrichsfeld,0.0,0.2
@@ -655,6 +704,7 @@ Im Kaisergewann,Wohnstrasse,Seckenheim,0.0,0.28
 Im Lohr,Wohnstrasse,Neckarau,0.0,0.52
 Im Morchhof,Wohnstrasse,Neckarau,0.0,0.54
 Im Oberen Falltor,Verkehrsberuhigter Bereich,Seckenheim,0.0,0.3
+Im Pfeifferswörth,Nebenstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.92
 Im Probstgewann,Wohnstrasse,Käfertal,0.0,0.19
 Im Rott,Sammelstrasse,"Käfertal, Vogelstang",1.0,0.1
 Im Sennteich,Wohnstrasse,Neckarau,0.0,0.39
@@ -671,7 +721,7 @@ Inneneck,Wohnstrasse,Feudenheim,0.0,0.16
 Innere Bogenstraße,Wohnstrasse,Käfertal,0.0,0.05
 Innere Wingertstraße,Wohnstrasse,Käfertal,0.0,0.24
 Innerer Heckweg,Wohnstrasse,Seckenheim,0.0,0.41
-Innstraße,Wohnstrasse,"Neckarau, Rheinau",0.0,0.51
+Innstraße,Wohnstrasse,"Neckarau, Rheinau",0.0,0.58
 Inselstraße,Sammelstrasse,Neckarstadt-West,1.0,0.86
 Insterburger Weg,Wohnstrasse,Schönau,0.0,0.16
 Irisweg,Wohnstrasse,Käfertal,0.0,0.12
@@ -680,6 +730,7 @@ Isoldestraße,Verkehrsberuhigter Bereich,Neckarau,0.0,0.22
 Itzsteinstraße,Wohnstrasse,Neckarstadt-West,0.0,0.16
 Jahnstraße,Wohnstrasse,Feudenheim,0.0,0.15
 Jakob-Baumann-Straße,Verkehrsberuhigter Bereich,Schönau,0.0,0.15
+Jakob-Bensheimer-Straße,Nebenstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.39
 Jakob-Faulhaber-Straße,Wohnstrasse,Waldhof,0.0,0.23
 Jakob-Trumpfheller-Straße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.57
 James-Monroe-Ring,Wohnstrasse,Käfertal,0.0,1.47
@@ -696,10 +747,13 @@ Johann-Weiß-Straße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.31
 Johannes-Hoffart-Straße,Wohnstrasse,Neuostheim/Neuhermsheim,0.0,0.42
 Johannesmühler Straße,Wohnstrasse,Sandhofen,0.0,0.2
 Johannisberger Straße,Wohnstrasse,Käfertal,0.0,0.11
+John-Deere-Straße,Nebenstrasse,Lindenhof,0.0,0.51
 Josef-Braun-Ufer,Sammelstrasse,Schwetzingerstadt/Oststadt,0.9807401690621453,0.68
 Josef-Rutz-Straße,Wohnstrasse,Schönau,0.0,0.28
 Joseph-Bauer-Straße,Wohnstrasse,Feudenheim,0.0,0.25
 Joseph-Haydn-Straße,Wohnstrasse,Schwetzingerstadt/Oststadt,0.0,0.12
+Joseph-Keller-Straße,Nebenstrasse,"Innenstadt/Jungbusch, Lindenhof, Schwetzingerstadt/Oststadt",0.0,0.19
+Joseph-Meyer-Straße,Nebenstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.41
 Julius-Hatry-Straße,Wohnstrasse,Lindenhof,0.0,0.17
 Julius-Leber-Straße,Wohnstrasse,Neckarau,0.0,0.32
 Jungbuschstraße,Wohnstrasse,Innenstadt/Jungbusch,0.0,0.2
@@ -713,17 +767,18 @@ Kaiserstuhlring,Wohnstrasse,Seckenheim,0.0,0.71
 Kallstadter Straße,Hauptverkehrsstrasse,Käfertal,1.0,0.19
 Kalmitplatz,Wohnstrasse,Lindenhof,0.0,0.13
 Kalmitstraße,Wohnstrasse,Lindenhof,0.0,0.29
-Kalthorststraße,Wohnstrasse,Sandhofen,0.0,0.42
+Kalthorststraße,Nebenstrasse,Sandhofen,0.0,1.29
 Kamenzer Straße,Wohnstrasse,Vogelstang,0.0,0.14
 Kantstraße,Wohnstrasse,Schwetzingerstadt/Oststadt,0.0,0.34
 Kapellenplatz,Wohnstrasse,Seckenheim,0.0,0.07
 Kapellenstraße,Sammelstrasse,Seckenheim,1.0,0.14
 Kappesstraße,Wohnstrasse,Neckarau,0.0,0.18
 Karl-Blind-Straße,Wohnstrasse,Neckarau,0.0,0.16
-Karl-Feuerstein-Straße,Sammelstrasse,Waldhof,0.8792840185622088,0.84
+Karl-Feuerstein-Straße,Sammelstrasse,Waldhof,0.8792840185622087,0.84
+Karl-Imhoff-Straße,Nebenstrasse,Sandhofen,0.0,1.42
 Karl-Kuntz-Weg,Wohnstrasse,Neuostheim/Neuhermsheim,0.0,0.15
 Karl-Ladenburg-Straße,Wohnstrasse,Neuostheim/Neuhermsheim,0.0,0.51
-Karl-Ludwig-Straße,Wohnstrasse,Schwetzingerstadt/Oststadt,0.0,0.62
+Karl-Ludwig-Straße,Wohnstrasse,Schwetzingerstadt/Oststadt,0.0,0.65
 Karl-Marx-Straße,Wohnstrasse,Neckarau,0.0,0.6
 Karl-Mathy-Straße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.12
 Karl-Peters-Straße,Wohnstrasse,Rheinau,0.0,0.01
@@ -747,16 +802,19 @@ Keltenstraße,Sammelstrasse,Wallstadt,1.0,0.23
 Keplerstraße,Wohnstrasse,Schwetzingerstadt/Oststadt,0.0,0.35
 Ketscher Ring,Verkehrsberuhigter Bereich,Rheinau,0.0,0.22
 Kettelerweg,Wohnstrasse,Waldhof,0.0,0.22
+Kiebitzweg,Nebenstrasse,Sandhofen,0.0,0.14
 Kiefernstraße,Wohnstrasse,Waldhof,0.0,0.09
 Kieselgrund,Wohnstrasse,Seckenheim,0.0,0.24
+Kiesteichweg,Nebenstrasse,Neckarau,0.0,0.68
 Kinzigstraße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.15
 Kirchbergstraße,Wohnstrasse,Feudenheim,0.0,0.33
 Kirchenstraße,Wohnstrasse,Innenstadt/Jungbusch,0.0,0.19
 Kirchgasse,Wohnstrasse,Sandhofen,0.0,0.08
+Kirchhoffstraße,Nebenstrasse,Neckarau,0.0,0.05
 Kirchpfad,Wohnstrasse,Käfertal,0.0,0.12
 Kirchplatz,Verkehrsberuhigter Bereich,Käfertal,0.0,0.07
 Kirchwaldstraße,Wohnstrasse,Waldhof,0.0,0.63
-Kirschgartshäuser Straße,Wohnstrasse,Sandhofen,0.0,0.72
+Kirschgartshäuser Straße,Wohnstrasse,Sandhofen,0.0,1.16
 Kleestraße,Wohnstrasse,Neckarstadt-West,0.0,0.15
 Kleine Adlerstraße,Wohnstrasse,Neckarau,0.0,0.05
 Kleine Riedstraße,Verkehrsberuhigter Bereich,Neckarstadt-West,0.0,0.19
@@ -773,12 +831,15 @@ Kniebisstraße,Wohnstrasse,Lindenhof,0.0,0.29
 Kobellstraße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.3
 Koblenzer Straße,Sammelstrasse,Vogelstang,1.0,0.63
 Kochelseeweg,Verkehrsberuhigter Bereich,Rheinau,0.0,0.1
+Kohlenstraße,Nebenstrasse,Innenstadt/Jungbusch,0.0,0.18
 Kolmarer Straße,Wohnstrasse,Friedrichsfeld,0.0,0.67
 Kolpingstraße,Wohnstrasse,Schwetzingerstadt/Oststadt,0.0,0.68
 Kometenweg,Wohnstrasse,Käfertal,0.0,0.45
 Konitzer Weg,Wohnstrasse,Schönau,0.0,0.27
 Konrad-Witz-Straße,Wohnstrasse,Neuostheim/Neuhermsheim,0.0,0.26
+Konrad-Zuse-Ring,Nebenstrasse,Neuostheim/Neuhermsheim,0.0,0.55
 Konstanzer Straße,Wohnstrasse,Seckenheim,0.0,0.2
+Konzstraße,Nebenstrasse,Neckarstadt-West,0.0,0.25
 Kopernikusstraße,Wohnstrasse,Schwetzingerstadt/Oststadt,0.0,0.3
 Korbangel,Wohnstrasse,"Käfertal, Waldhof",0.0,1.05
 Kormoranstraße,Wohnstrasse,Wallstadt,0.0,0.5
@@ -798,8 +859,9 @@ Kronenburgstraße,Wohnstrasse,Rheinau,0.0,0.51
 Kronenstraße,Wohnstrasse,Feudenheim,0.0,0.26
 Kropsburgstraße,Wohnstrasse,Rheinau,0.0,0.31
 Krähenweg,Wohnstrasse,Sandhofen,0.0,0.21
+Krügerstraße,Nebenstrasse,Rheinau,0.0,0.39
 Kulmer Straße,Wohnstrasse,Schönau,0.0,0.43
-Kunststraße,Wohnstrasse,Innenstadt/Jungbusch,0.0,0.23
+Kunststraße,Wohnstrasse,Innenstadt/Jungbusch,0.0,0.37
 Kurpfalzbrücke,Hauptverkehrsstrasse,"Innenstadt/Jungbusch, Neckarstadt-Ost/Wohlgelegen, Neckarstadt-West, Schwetzingerstadt/Oststadt",1.0,0.21
 Kurpfalzkreisel,Hauptverkehrsstrasse (B-Strasse),"Innenstadt/Jungbusch, Schwetzingerstadt/Oststadt",1.0,0.13
 Kurpfalzstraße,Sammelstrasse,Innenstadt/Jungbusch,1.0,0.35
@@ -808,19 +870,21 @@ Kußmaulstraße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.18
 Käfertaler Straße,Sammelstrasse,Neckarstadt-Ost/Wohlgelegen,1.0,2.2
 Käthe-Kollwitz-Straße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.51
 Königsbacher Straße,Wohnstrasse,Käfertal,0.0,0.19
-Königsberger Allee,Sammelstrasse,"Sandhofen, Schönau",1.0,0.85
+Königsberger Allee,Sammelstrasse,"Sandhofen, Schönau",0.6572852464902759,1.3
 Königshofer Straße,Wohnstrasse,Wallstadt,0.0,0.39
 Königsseestraße,Verkehrsberuhigter Bereich,Rheinau,0.0,0.12
 Königsteiner Straße,Wohnstrasse,Waldhof,0.0,0.14
 Königstuhlstraße,Wohnstrasse,Neckarau,0.0,0.26
 Körnerstraße,Wohnstrasse,Feudenheim,0.0,0.45
 Köthener Weg,Wohnstrasse,Vogelstang,0.0,0.13
-Külsheimer Straße,Wohnstrasse,Wallstadt,0.0,0.44
+Külsheimer Straße,Wohnstrasse,Wallstadt,0.0,0.45
 L11/L9,Wohnstrasse,Innenstadt/Jungbusch,0.0,0.0
+L13,Nebenstrasse,Innenstadt/Jungbusch,0.0,0.04
 L5,Verkehrsberuhigter Bereich,Innenstadt/Jungbusch,0.0,0.09
 Lachnerstraße,Wohnstrasse,Schwetzingerstadt/Oststadt,0.0,0.21
 Ladenburger Straße,Wohnstrasse,Käfertal,0.0,0.56
 Lafettenweg,Verkehrsberuhigter Bereich,Neuostheim/Neuhermsheim,0.0,0.15
+Lagerstraße,Nebenstrasse,Neckarstadt-West,0.0,0.58
 Lahnstraße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.22
 Lahrer Straße,Wohnstrasse,Seckenheim,0.0,0.5
 Lameystraße,Wohnstrasse,Schwetzingerstadt/Oststadt,0.0,0.37
@@ -828,17 +892,19 @@ Lampertheimer Straße,Sammelstrasse,"Käfertal, Waldhof",1.0,2.1
 Landsknechtweg,Wohnstrasse,Neuostheim/Neuhermsheim,0.0,0.65
 Landteilstraße,Sammelstrasse,Lindenhof,0.7460211583649745,0.8
 Landwehrstraße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.23
-Landzungenstraße,Wohnstrasse,Innenstadt/Jungbusch,0.0,0.74
+Landzungenstraße,Wohnstrasse,Innenstadt/Jungbusch,0.0,0.75
 Lange Allee,Wohnstrasse,Käfertal,0.0,0.21
 Lange Rötterstraße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.97
 Langer Schlag,Wohnstrasse,Waldhof,0.06393501369245394,1.55
+Langlachweg,Nebenstrasse,Friedrichsfeld,0.0,0.64
 Langstraße,Wohnstrasse,Neckarstadt-West,0.0,0.95
 Lassallestraße,Wohnstrasse,Neckarau,0.0,0.35
 Laubenheimer Straße,Wohnstrasse,Käfertal,0.0,0.16
 Laudenbacher Straße,Wohnstrasse,Käfertal,0.0,0.25
-Lauffener Straße,Wohnstrasse,Feudenheim,0.0,0.59
+Lauffener Straße,Nebenstrasse,Feudenheim,0.0,1.86
 Laurentiusstraße,Wohnstrasse,Neckarstadt-West,0.0,0.21
 Lauterburger Straße,Wohnstrasse,Friedrichsfeld,0.0,0.18
+Lechstraße,Nebenstrasse,Neckarau,0.0,0.17
 Leiblstraße,Wohnstrasse,Neuostheim/Neuhermsheim,0.0,0.21
 Leibnizstraße,Wohnstrasse,Schwetzingerstadt/Oststadt,0.0,0.46
 Leinenstraße,Sammelstrasse,Sandhofen,1.0,0.29
@@ -867,9 +933,10 @@ Lilienthalstraße,Sammelstrasse,"Sandhofen, Schönau",1.0,1.77
 Limbacher Straße,Wohnstrasse,Wallstadt,0.0,0.15
 Limburgstraße,Wohnstrasse,Rheinau,0.0,0.15
 Lina-Kehl-Weg,Wohnstrasse,Käfertal,0.0,0.35
-Lindenhofplatz,Verkehrsberuhigter Bereich,Lindenhof,0.0,0.05
+Lindenhofplatz,Verkehrsberuhigter Bereich,Lindenhof,0.0,0.08
 Lindenhofstraße,Wohnstrasse,Lindenhof,0.431237117985819,0.73
 Lindenstraße,Wohnstrasse,Käfertal,0.0,0.17
+Lise-Meitner-Allee,Nebenstrasse,Käfertal,0.0,0.28
 Lissaer Weg,Wohnstrasse,Schönau,0.0,0.17
 Lochgärtenweg,Verkehrsberuhigter Bereich,Neuostheim/Neuhermsheim,0.0,0.26
 Logauweg,Wohnstrasse,Schönau,0.0,0.18
@@ -878,6 +945,7 @@ Lorscher Straße,Wohnstrasse,Sandhofen,0.0,0.17
 Lortzingstraße,Wohnstrasse,Neckarstadt-West,0.0,0.41
 Loslauer Weg,Wohnstrasse,Schönau,0.0,0.21
 Lucas-Cranach-Straße,Wohnstrasse,Neuostheim/Neuhermsheim,0.0,0.37
+Ludolf-Krehl-Straße,Nebenstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.25
 Ludwig-Beck-Straße,Wohnstrasse,Neckarau,0.0,0.45
 Ludwig-Frank-Straße,Wohnstrasse,Neckarau,0.0,0.3
 Ludwig-Jolly-Straße,Hauptverkehrsstrasse (B-Strasse),Neckarstadt-West,1.0,0.4
@@ -885,6 +953,7 @@ Ludwig-Neischwander-Weg,Verkehrsberuhigter Bereich,Schönau,0.0,0.16
 Ludwig-Ratzel-Straße,Sammelstrasse,Schwetzingerstadt/Oststadt,0.9608462644053058,0.42
 Ludwig-Richter-Straße,Wohnstrasse,Neuostheim/Neuhermsheim,0.0,0.09
 Ludwig-Roebel-Straße,Wohnstrasse,"Käfertal, Waldhof",0.0,0.21
+Ludwigsbadstraße,Nebenstrasse,Innenstadt/Jungbusch,0.0,0.29
 Ludwigshafener Straße,Hauptverkehrsstrasse (B-Strasse),"Lindenhof, Neuostheim/Neuhermsheim, Schwetzingerstadt/Oststadt, Seckenheim",1.0,2.57
 Luftschifferstraße,Wohnstrasse,Sandhofen,0.0,0.52
 Luisenring,Hauptverkehrsstrasse (B-Strasse),Innenstadt/Jungbusch,1.0,1.3
@@ -894,6 +963,7 @@ Luzenbergstraße,Hauptverkehrsstrasse (B-Strasse),"Neckarstadt-West, Waldhof",0.
 Lörracher Straße,Wohnstrasse,Seckenheim,0.0,0.42
 Lötzener Weg,Wohnstrasse,Schönau,0.0,0.18
 Löwenstraße,Wohnstrasse,Feudenheim,0.0,0.23
+Löwitstraße,Nebenstrasse,Neckarstadt-West,0.0,0.13
 Lützowstraße,Wohnstrasse,Feudenheim,0.0,0.12
 Mabel-Grammer-Ring,Verkehrsberuhigter Bereich,Käfertal,0.0,0.18
 Madenburgstraße,Wohnstrasse,Rheinau,0.0,0.38
@@ -913,29 +983,32 @@ Mansfelder Weg,Wohnstrasse,Sandhofen,0.0,0.11
 Marburger Straße,Wohnstrasse,Waldhof,0.0,0.57
 Marcobrunnerstraße,Wohnstrasse,Käfertal,0.0,0.12
 Marconistraße,Wohnstrasse,Käfertal,0.0,0.3
+Marderweg,Nebenstrasse,Friedrichsfeld,0.0,0.48
 Marguerrestraße,Wohnstrasse,Neckarau,0.0,0.48
 Maria-Kirch-Straße,Hauptverkehrsstrasse,Käfertal,1.0,0.18
 Maria-Rigel-Straße,Wohnstrasse,Sandhofen,0.0,0.34
 Maria-Scherer-Straße,Wohnstrasse,Käfertal,0.0,0.37
 Marianne-Cohn-Straße,Verkehrsberuhigter Bereich,Neckarstadt-Ost/Wohlgelegen,0.0,0.18
 Marie-Bernays-Platz,Verkehrsberuhigter Bereich,Käfertal,0.0,0.22
-Marie-Curie-Straße,Wohnstrasse,Rheinau,0.0,0.41
+Marie-Curie-Straße,Wohnstrasse,Rheinau,0.0,0.45
 Marienburger Straße,Wohnstrasse,Schönau,0.0,0.38
 Marienwerderweg,Wohnstrasse,Schönau,0.0,0.19
 Marketenderweg,Wohnstrasse,Neuostheim/Neuhermsheim,0.0,0.14
 Markircher Straße,Wohnstrasse,Friedrichsfeld,0.0,0.66
 Marktstraße,Wohnstrasse,Innenstadt/Jungbusch,0.0,0.04
 Marsweg,Verkehrsberuhigter Bereich,Käfertal,0.0,0.13
-Martinistraße,Wohnstrasse,Rheinau,0.0,0.42
+Martinistraße,Wohnstrasse,Rheinau,0.0,0.44
 Mary-Wigman-Straße,Wohnstrasse,Käfertal,0.0,0.38
 Maudacher Straße,Wohnstrasse,Rheinau,0.0,0.16
 Mauerstraße,Verkehrsberuhigter Bereich,Waldhof,0.0,0.07
+Max-Born-Straße,Nebenstrasse,Neckarstadt-West,0.0,0.77
 Max-Enderlin-Straße,Verkehrsberuhigter Bereich,Feudenheim,0.0,0.16
 Max-Frisch-Straße,Verkehrsberuhigter Bereich,Feudenheim,0.0,0.26
 Max-Hachenburg-Straße,Wohnstrasse,Feudenheim,0.0,0.33
 Max-Josef-Metzger-Straße,Wohnstrasse,Neckarau,0.0,0.07
 Max-Joseph-Straße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,1.02
 Max-Laeuger-Weg,Verkehrsberuhigter Bereich,Neuostheim/Neuhermsheim,0.0,0.1
+Max-Planck-Straße,Nebenstrasse,Neckarstadt-West,0.0,3.63
 Max-Winterhalter-Ring,Wohnstrasse,Schönau,0.0,0.71
 Max-von-Seubert-Straße,Wohnstrasse,Feudenheim,0.0,0.39
 Maxauer Straße,Wohnstrasse,Seckenheim,0.0,0.24
@@ -957,9 +1030,10 @@ Meininger Weg,Wohnstrasse,Vogelstang,0.0,0.09
 Meistersingerstraße,Wohnstrasse,Neckarau,0.0,0.26
 Meißener Weg,Wohnstrasse,Vogelstang,0.0,0.13
 Melchiorstraße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.22
-Memeler Straße,Wohnstrasse,Schönau,0.0,0.9
+Memeler Straße,Wohnstrasse,Schönau,0.0,1.45
 Menzelstraße,Wohnstrasse,Neuostheim/Neuhermsheim,0.0,0.15
 Merkurweg,Verkehrsberuhigter Bereich,Käfertal,0.0,0.26
+Merowingerstraße,Nebenstrasse,Wallstadt,0.0,0.35
 Merziger Straße,Wohnstrasse,Käfertal,0.0,0.21
 Meteorweg,Verkehrsberuhigter Bereich,Käfertal,0.0,0.14
 Mettlacher Straße,Wohnstrasse,Käfertal,0.0,0.3
@@ -972,18 +1046,18 @@ Mittelried,Wohnstrasse,Waldhof,0.0,0.27
 Mittelstraße,Wohnstrasse,"Neckarstadt-Ost/Wohlgelegen, Neckarstadt-West",0.16469352471303866,1.16
 Mohnäckerstraße,Wohnstrasse,Feudenheim,0.0,0.21
 Molkenbuhrstraße,Wohnstrasse,Neckarau,0.0,0.17
-Mollstraße,Wohnstrasse,Schwetzingerstadt/Oststadt,0.0,0.7
+Mollstraße,Wohnstrasse,Schwetzingerstadt/Oststadt,0.0,0.73
 Molsheimer Straße,Wohnstrasse,Friedrichsfeld,0.0,0.17
 Moltkestraße,Wohnstrasse,Schwetzingerstadt/Oststadt,0.0,0.28
 Mondgasse,Wohnstrasse,Sandhofen,0.0,0.17
 Moosgasse,Wohnstrasse,Waldhof,0.0,0.37
-Morchfeldstraße,Hauptverkehrsstrasse,Neckarau,0.8140522113709338,0.8
+Morchfeldstraße,Hauptverkehrsstrasse,Neckarau,0.7607903139670951,0.83
 Morgenröte,Wohnstrasse,Käfertal,0.0,0.41
 Mosbacher Straße,Sammelstrasse,Wallstadt,1.0,0.84
 Moselstraße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.48
 Mozartstraße,Sammelstrasse,Schwetzingerstadt/Oststadt,0.5437731873682877,0.27
 Mudauer Ring,Wohnstrasse,Wallstadt,0.0,0.97
-Mundenheimer Straße,Wohnstrasse,Rheinau,0.0,0.3
+Mundenheimer Straße,Nebenstrasse,Rheinau,0.0,0.78
 Murgstraße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.23
 Musketenweg,Wohnstrasse,Neuostheim/Neuhermsheim,0.0,0.14
 Mutterstadter Platz,Wohnstrasse,Rheinau,0.0,0.06
@@ -995,7 +1069,11 @@ Mönchplatz,Wohnstrasse,Sandhofen,0.0,0.17
 Mönchstraße,Wohnstrasse,Sandhofen,0.0,0.23
 Mönchwörthstraße,Wohnstrasse,Neckarau,0.0,1.06
 Mörikestraße,Wohnstrasse,Feudenheim,0.0,0.2
+Mühlaubrücke,Nebenstrasse,Innenstadt/Jungbusch,0.0,0.07
 Mühldorferstraße,Wohnstrasse,Schwetzingerstadt/Oststadt,0.0,0.32
+Mühlenstraße,Nebenstrasse,Neckarstadt-West,0.0,0.31
+"Mühlfeld, Weg III",Nebenstrasse,Neuostheim/Neuhermsheim,0.0,0.3
+Mühlweg,Nebenstrasse,Neckarau,0.0,0.16
 Mülhauser Straße,Wohnstrasse,Friedrichsfeld,0.0,0.49
 Mülhauser Winkel,Wohnstrasse,Friedrichsfeld,0.0,0.18
 Mülheimer Straße,Wohnstrasse,Rheinau,0.0,0.53
@@ -1012,10 +1090,10 @@ Neckarauer Waldweg,Wohnstrasse,Neckarau,0.0,1.16
 Neckarauer Übergang,Hauptverkehrsstrasse (B-Strasse),"Lindenhof, Neckarau, Schwetzingerstadt/Oststadt",1.0,0.1
 Neckargrün,Wohnstrasse,Feudenheim,0.0,0.15
 Neckarhauser Straße,Sammelstrasse,Friedrichsfeld,1.0,0.21
-Neckarplatt,Wohnstrasse,Feudenheim,0.0,0.39
+Neckarplatt,Wohnstrasse,Feudenheim,0.0,0.46
 Neckarspitze,Wohnstrasse,Innenstadt/Jungbusch,0.0,0.08
-Neckarstraße,Wohnstrasse,Feudenheim,0.0,0.58
-Neckarvorlandstraße,Wohnstrasse,Innenstadt/Jungbusch,0.0,2.14
+Neckarstraße,Wohnstrasse,Feudenheim,0.0,0.72
+Neckarvorlandstraße,Wohnstrasse,Innenstadt/Jungbusch,0.0,2.16
 Nelkenstraße,Wohnstrasse,Käfertal,0.0,0.28
 Neonstraße,Wohnstrasse,Neckarau,0.0,0.19
 Neudammstraße,Wohnstrasse,Neckarau,0.0,0.11
@@ -1025,26 +1103,28 @@ Neueichwaldstraße,Wohnstrasse,Waldhof,0.0,0.62
 Neues Leben,Wohnstrasse,Käfertal,0.0,0.89
 Neugasse,Wohnstrasse,Neckarau,0.0,0.12
 Neuhofer Straße,Wohnstrasse,Rheinau,0.0,0.49
-Neumayerstraße,Wohnstrasse,Rheinau,0.0,0.47
+Neumayerstraße,Wohnstrasse,Rheinau,0.0,0.5
 Neunkircher Straße,Wohnstrasse,Käfertal,0.0,0.22
 Neuostheimer Straße,Hauptverkehrsstrasse,Seckenheim,1.0,1.71
 Neurottstraße,Wohnstrasse,Sandhofen,0.0,0.53
 Neuschloßweg,Verkehrsberuhigter Bereich,Sandhofen,0.0,0.21
 Neustadter Straße,Hauptverkehrsstrasse,"Feudenheim, Käfertal",1.0,0.72
 Neustrelitzer Weg,Wohnstrasse,Vogelstang,0.0,0.11
+Neuwaldgrenzweg,Nebenstrasse,Sandhofen,0.0,0.23
 Nibelungenring,Wohnstrasse,Neckarau,0.0,0.99
 Niederbronner Straße,Wohnstrasse,Sandhofen,0.0,0.28
 Niederfeldstraße,Wohnstrasse,Neckarau,0.0,0.86
 Niersteiner Straße,Wohnstrasse,Käfertal,0.0,0.11
 Nietzschestraße,Wohnstrasse,Schwetzingerstadt/Oststadt,0.0,0.64
+Nikolaus-Otto-Straße,Nebenstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.21
 Nonnenstraße,Wohnstrasse,Sandhofen,0.0,0.11
 Nordhäuser Weg,Wohnstrasse,Sandhofen,0.0,0.13
-Normannenstraße,Wohnstrasse,Wallstadt,0.0,0.21
+Normannenstraße,Nebenstrasse,Wallstadt,0.0,0.43
 Nußbaumweg,Verkehrsberuhigter Bereich,Neckarstadt-Ost/Wohlgelegen,0.0,0.15
 Nürburgstraße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.22
 Oberbergener Straße,Verkehrsberuhigter Bereich,Seckenheim,0.0,0.24
 Obere Clignetstraße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.24
-Obere Riedstraße,Wohnstrasse,Käfertal,0.0,0.7
+Obere Riedstraße,Nebenstrasse,"Käfertal, Waldhof",0.0,2.1
 Oberer Bruchrand,Wohnstrasse,Sandhofen,0.0,0.27
 Oberes Ringgässchen,Wohnstrasse,Feudenheim,0.0,0.04
 Obergasse,Wohnstrasse,Sandhofen,0.0,0.32
@@ -1060,19 +1140,21 @@ Offenburger Straße,Sammelstrasse,Seckenheim,0.8166868056307903,0.88
 Ohmweg,Wohnstrasse,Neckarau,0.0,0.58
 Opitzstraße,Wohnstrasse,Schönau,0.0,0.27
 Oppauer Kreuzweg,Wohnstrasse,Sandhofen,0.0,0.28
-Oppauer Straße,Wohnstrasse,Waldhof,0.0,0.36
+Oppauer Straße,Wohnstrasse,Waldhof,0.0,0.48
 Ortelsburger Straße,Wohnstrasse,Schönau,0.0,0.15
 Ortenaustraße,Wohnstrasse,"Lindenhof, Neckarau",0.0,0.24
 Ortsstraße,Sammelstrasse,Wallstadt,1.0,0.45
 Oskar-Meixner-Straße,Wohnstrasse,Neckarau,0.0,0.29
-Oskar-von-Miller-Straße,Hauptverkehrsstrasse,"Käfertal, Waldhof",1.0,0.61
+Oskar-von-Miller-Straße,Hauptverkehrsstrasse,"Käfertal, Waldhof",0.8720929608897657,0.72
 Osterburker Straße,Sammelstrasse,Wallstadt,1.0,0.42
 Osteroder Weg,Wohnstrasse,Schönau,0.0,0.11
 Osterstraße,Wohnstrasse,Rheinau,0.0,0.28
 Oswaldstraße,Verkehrsberuhigter Bereich,Wallstadt,0.0,0.2
 Ottenhöfer Straße,Wohnstrasse,Seckenheim,0.0,0.1
 Otterstadter Straße,Wohnstrasse,Rheinau,0.0,0.34
+Ottmar-Mergenthaler-Straße,Nebenstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.11
 Otto-Beck-Straße,Sammelstrasse,Schwetzingerstadt/Oststadt,0.6795304044694641,0.76
+Otto-Hahn-Straße,Nebenstrasse,Neckarstadt-West,0.0,1.38
 Otto-Meißner-Weg,Verkehrsberuhigter Bereich,Käfertal,0.0,0.08
 Otto-Selz-Straße,Verkehrsberuhigter Bereich,Innenstadt/Jungbusch,0.0,0.12
 Otto-Siffling-Straße,Wohnstrasse,Waldhof,0.0,0.26
@@ -1099,6 +1181,7 @@ Pfeilkrautweg,Verkehrsberuhigter Bereich,Wallstadt,0.0,0.15
 Pfeilstraße,Wohnstrasse,Käfertal,0.0,0.16
 Pfingstbergplatz,Wohnstrasse,Rheinau,0.0,0.14
 Pfingstbergstraße,Wohnstrasse,Rheinau,0.0,0.21
+Pfingstweidstraße,Nebenstrasse,Neckarau,0.0,0.91
 Pflugstraße,Wohnstrasse,Feudenheim,0.0,0.18
 Pflügersgrundstraße,Wohnstrasse,Neckarstadt-West,0.0,0.25
 Pforzheimer Straße,Wohnstrasse,Seckenheim,0.0,0.33
@@ -1114,15 +1197,17 @@ Planken,Wohnstrasse,Innenstadt/Jungbusch,0.0,0.21
 Plankstadter Straße,Wohnstrasse,Rheinau,0.0,0.36
 Plattstraße,Wohnstrasse,Neckarau,0.0,0.12
 Plauener Weg,Wohnstrasse,Vogelstang,0.0,0.13
+Plinaustraße,Nebenstrasse,Neckarau,0.0,0.67
 Plittersdorfer Straße,Wohnstrasse,Seckenheim,0.0,0.09
-Pommernstraße,Wohnstrasse,Vogelstang,0.0,0.28
+Pommernstraße,Nebenstrasse,Vogelstang,0.0,1.08
 Posener Platz,Wohnstrasse,Schönau,0.0,0.17
 Posener Straße,Wohnstrasse,Schönau,0.0,0.39
 Posthornweg,Wohnstrasse,Rheinau,0.0,0.22
 Poststraße,Wohnstrasse,Käfertal,0.0,0.38
 Potsdamer Weg,Wohnstrasse,Vogelstang,0.0,0.2
 Pozzistraße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.08
-Promenadenweg,Wohnstrasse,Neckarau,0.0,1.14
+Priebuser Straße,Nebenstrasse,Sandhofen,0.0,0.27
+Promenadenweg,Wohnstrasse,Neckarau,0.0,1.74
 Pulversheimer Straße,Wohnstrasse,Friedrichsfeld,0.0,0.22
 Pumpwerkstraße,Wohnstrasse,Neckarstadt-West,0.0,0.6
 Pyramidenstraße,Wohnstrasse,Neckarstadt-West,0.0,0.26
@@ -1142,9 +1227,12 @@ Rathenaustraße,Wohnstrasse,Schwetzingerstadt/Oststadt,0.0,0.23
 Ratsschreibergasse,Wohnstrasse,Neckarau,0.0,0.11
 Rauenberger Straße,Verkehrsberuhigter Bereich,Rheinau,0.0,0.15
 Rebenstraße,Wohnstrasse,Käfertal,0.0,0.36
+Rebhuhnstraße,Nebenstrasse,Sandhofen,0.0,0.38
+Regattastraße,Nebenstrasse,Innenstadt/Jungbusch,0.0,0.19
 Regenbogen,Wohnstrasse,Käfertal,0.0,0.6
 Regenweg,Wohnstrasse,Neckarau,0.0,0.31
 Rehpfad,Wohnstrasse,Friedrichsfeld,0.0,0.36
+Reichenbachstraße,Nebenstrasse,Käfertal,0.0,0.47
 Reichshofer Straße,Wohnstrasse,Friedrichsfeld,0.0,0.15
 Reichskanzler-Müller-Straße,Hauptverkehrsstrasse (B-Strasse),Schwetzingerstadt/Oststadt,1.0,1.03
 Reiherstraße,Wohnstrasse,Käfertal,0.0,0.39
@@ -1160,16 +1248,20 @@ Rheinbadweg,Wohnstrasse,Neckarau,0.0,0.13
 Rheindammstraße,Wohnstrasse,Lindenhof,0.0,0.43
 Rheinfelder Straße,Wohnstrasse,Seckenheim,0.0,0.2
 Rheinfähre,Sammelstrasse,"Neckarau, Rheinau",1.0,0.36
-Rheingoldstraße,Sammelstrasse,Neckarau,0.7942216931555512,0.71
+Rheingoldstraße,Nebenstrasse,Neckarau,0.19139680390806912,2.33
 Rheingärtenstraße,Wohnstrasse,Neckarau,0.0,0.18
 Rheingönheimer Straße,Wohnstrasse,Rheinau,0.0,0.26
 Rheinhäuser Straße,Wohnstrasse,Schwetzingerstadt/Oststadt,0.0,0.67
+Rheinkaistraße,Nebenstrasse,Innenstadt/Jungbusch,0.0,1.76
+Rheinmühlenstraße,Nebenstrasse,Innenstadt/Jungbusch,0.0,0.16
 Rheinparkstraße,Wohnstrasse,Lindenhof,0.0,0.04
 Rheinpromenade,Wohnstrasse,Lindenhof,0.0,0.57
+Rheinrottstraße,Nebenstrasse,Neckarstadt-West,0.0,0.23
 Rheinstraße,Wohnstrasse,Innenstadt/Jungbusch,0.0,0.28
 Rheintalbahnstraße,Wohnstrasse,Neckarau,0.0,0.36
 Rheintöchterstraße,Verkehrsberuhigter Bereich,Neckarau,0.0,0.43
 Rheinvillenstraße,Wohnstrasse,Lindenhof,0.0,0.22
+Rheinvorlandstraße,Nebenstrasse,"Innenstadt/Jungbusch, Lindenhof",0.0,0.72
 Rheinwiesenstraße,Wohnstrasse,Waldhof,0.0,0.06
 Rhenaniastraße,Sammelstrasse,"Neckarau, Rheinau",1.0,4.72
 Richard-Lenel-Straße,Wohnstrasse,Feudenheim,0.0,0.36
@@ -1178,9 +1270,11 @@ Rickertstraße,Wohnstrasse,Neckarau,0.0,0.13
 Riedfeldstraße,Wohnstrasse,Neckarstadt-West,0.0,0.92
 Riedgärtenstraße,Wohnstrasse,Sandhofen,0.0,0.1
 Riedlach,Wohnstrasse,Sandhofen,0.0,0.2
+Riedspitze,Nebenstrasse,Sandhofen,0.0,0.68
+Riedweg,Nebenstrasse,Seckenheim,0.0,0.44
 Riegeler Weg,Verkehrsberuhigter Bereich,Seckenheim,0.0,0.21
 Riesaer Weg,Wohnstrasse,Vogelstang,0.0,0.14
-Rieslingweg,Wohnstrasse,Käfertal,0.0,0.1
+Rieslingweg,Nebenstrasse,Käfertal,0.0,0.2
 Riestenweg,Wohnstrasse,Seckenheim,0.0,0.36
 Rietburgstraße,Wohnstrasse,Rheinau,0.0,0.11
 Rilkestraße,Verkehrsberuhigter Bereich,Neckarstadt-Ost/Wohlgelegen,0.0,0.15
@@ -1195,8 +1289,8 @@ Robinienstraße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.19
 Roggenplatz,Verkehrsberuhigter Bereich,Waldhof,0.0,0.04
 Roggenstraße,Wohnstrasse,Waldhof,0.0,0.2
 Rohrhofer Straße,Hauptverkehrsstrasse,Rheinau,0.9341140610080038,1.25
-Rohrkolbenweg,Verkehrsberuhigter Bereich,Wallstadt,0.0,0.46
-Rohrlachstraße,Wohnstrasse,Seckenheim,0.0,0.65
+Rohrkolbenweg,Verkehrsberuhigter Bereich,Wallstadt,0.0,0.34
+Rohrlachstraße,Wohnstrasse,Seckenheim,0.0,0.67
 Rollbühlstraße,Hauptverkehrsstrasse (B-Strasse),Käfertal,0.7585680753128484,1.19
 Roonstraße,Wohnstrasse,Schwetzingerstadt/Oststadt,0.0,0.18
 Rosenstraße,Wohnstrasse,Neckarau,0.0,0.88
@@ -1204,17 +1298,19 @@ Rostocker Weg,Wohnstrasse,Vogelstang,0.0,0.14
 Rotdornweg,Verkehrsberuhigter Bereich,Neckarstadt-Ost/Wohlgelegen,0.0,0.15
 Roteichenring,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.97
 Rottannenweg,Wohnstrasse,Waldhof,0.0,0.61
+Rotterdamer Straße,Nebenstrasse,Rheinau,0.0,0.99
 Rottfeldstraße,Wohnstrasse,Neckarau,0.0,0.77
 Roxheimer Straße,Wohnstrasse,Rheinau,0.0,0.08
 Roßlauer Weg,Wohnstrasse,Vogelstang,0.0,0.24
 Ruchheimer Weg,Wohnstrasse,Rheinau,0.0,0.12
+Rudolf-Diesel-Straße,Nebenstrasse,Neckarstadt-West,0.0,0.87
 Rudolf-Langendorf-Straße,Wohnstrasse,Friedrichsfeld,0.0,0.2
 Rudolf-Maus-Straße,Wohnstrasse,Schönau,0.0,0.26
 Rudolstadter Weg,Wohnstrasse,Vogelstang,0.0,0.09
-Ruhrorter Straße,Sammelstrasse,Rheinau,1.0,1.48
+Ruhrorter Straße,Sammelstrasse,Rheinau,0.7993614663272832,1.85
 Ruhrstraße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.22
 Ruppertsberger Straße,Wohnstrasse,Käfertal,0.0,0.31
-Römerstraße,Sammelstrasse,Wallstadt,0.9159789645884723,0.66
+Römerstraße,Sammelstrasse,"Vogelstang, Wallstadt",0.5255277923964358,1.35
 Röntgenstraße,Hauptverkehrsstrasse,Neckarstadt-Ost/Wohlgelegen,0.9536696270064945,0.67
 Rückertstraße,Wohnstrasse,Feudenheim,0.0,0.12
 Rüdesheimer Straße,Wohnstrasse,"Feudenheim, Käfertal",0.0,0.73
@@ -1222,8 +1318,8 @@ Rügener Weg,Wohnstrasse,Vogelstang,0.0,0.08
 Rüsselsheimer Straße,Wohnstrasse,Waldhof,0.0,0.66
 Saalfelder Weg,Wohnstrasse,Vogelstang,0.0,0.16
 Saarbrücker Straße,Wohnstrasse,Käfertal,0.0,0.46
-Saarburger Ring,Wohnstrasse,Friedrichsfeld,0.0,0.96
-Sachsenstraße,Wohnstrasse,Vogelstang,0.0,1.13
+Saarburger Ring,Wohnstrasse,Friedrichsfeld,0.0,0.99
+Sachsenstraße,Wohnstrasse,Vogelstang,0.0,1.14
 Sackgasse,Wohnstrasse,Sandhofen,0.0,0.06
 Salmenstraße,Wohnstrasse,Neckarau,0.0,0.14
 Salzachstraße,Wohnstrasse,Neckarau,0.0,0.12
@@ -1237,6 +1333,7 @@ Sankt-Peter-und-Paul-Straße,Wohnstrasse,Feudenheim,0.0,0.12
 Sasbacher Straße,Wohnstrasse,Seckenheim,0.0,0.05
 Saturnweg,Verkehrsberuhigter Bereich,Käfertal,0.0,0.13
 Saßnitzer Weg,Wohnstrasse,Vogelstang,0.0,0.08
+Scarrastraße,Nebenstrasse,Sandhofen,0.0,0.26
 Schafscheuerstraße,Wohnstrasse,Sandhofen,0.0,0.14
 Schafweide,Hauptverkehrsstrasse,Neckarstadt-Ost/Wohlgelegen,0.687150990345202,0.66
 Schanzenstraße,Wohnstrasse,Innenstadt/Jungbusch,0.4067916952805722,0.2
@@ -1246,6 +1343,7 @@ Schauenburgweg,Wohnstrasse,Rheinau,0.0,0.17
 Schauinslandstraße,Wohnstrasse,Lindenhof,0.0,0.21
 Scheffelstraße,Wohnstrasse,Feudenheim,0.0,0.77
 Schefflenzer Straße,Wohnstrasse,Wallstadt,0.0,0.28
+Scheidhorststraße,Nebenstrasse,Neckarstadt-West,0.0,0.28
 Schellingstraße,Wohnstrasse,Schwetzingerstadt/Oststadt,0.0,0.15
 Schenkendorfstraße,Wohnstrasse,Feudenheim,0.0,0.08
 Schienenstraße,Hauptverkehrsstrasse (B-Strasse),Waldhof,0.9241392181092246,0.36
@@ -1255,26 +1353,30 @@ Schilfweg,Verkehrsberuhigter Bereich,Wallstadt,0.0,0.17
 Schillerstraße,Wohnstrasse,Feudenheim,0.0,0.36
 Schimperstraße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.31
 Schindkautweg,Wohnstrasse,Neckarau,0.0,0.37
+Schlachthofstraße,Nebenstrasse,Schwetzingerstadt/Oststadt,0.0,0.66
 Schlehenweg,Wohnstrasse,Waldhof,0.0,0.23
 Schleiermacherstraße,Wohnstrasse,Schwetzingerstadt/Oststadt,0.0,0.09
 Schlettstadter Straße,Wohnstrasse,Friedrichsfeld,0.0,0.39
+Schleusenweg,Nebenstrasse,Innenstadt/Jungbusch,0.0,0.26
 Schlierbacher Straße,Wohnstrasse,Feudenheim,0.0,0.1
 Schlierseeweg,Verkehrsberuhigter Bereich,Rheinau,0.0,0.12
 Schliffkopfstraße,Wohnstrasse,Lindenhof,0.0,0.32
 Schlossgartenstraße,Wohnstrasse,Innenstadt/Jungbusch,0.0,0.23
 Schmiedgasse,Wohnstrasse,Neckarau,0.0,0.14
 Schmitzstraße,Verkehrsberuhigter Bereich,Rheinau,0.0,0.19
-Schneeberger Straße,Wohnstrasse,Vogelstang,0.0,0.31
+Schneeberger Straße,Wohnstrasse,Vogelstang,0.0,0.32
+Schneidemühler Straße,Nebenstrasse,Schönau,0.0,0.49
 Schopenhauerstraße,Wohnstrasse,Schwetzingerstadt/Oststadt,0.0,0.31
 Schopfheimer Straße,Wohnstrasse,Seckenheim,0.0,0.28
 Schramberger Winkel,Wohnstrasse,Seckenheim,0.0,0.2
+Schreiberstraße,Nebenstrasse,Rheinau,0.0,0.23
 Schriesheimer Straße,Wohnstrasse,Rheinau,0.0,0.31
 Schubertstraße,Hauptverkehrsstrasse,Schwetzingerstadt/Oststadt,1.0,0.25
 Schulstraße,Wohnstrasse,Neckarau,0.0,0.72
 Schulzenstraße,Wohnstrasse,Wallstadt,0.0,0.23
 Schumannstraße,Wohnstrasse,Schwetzingerstadt/Oststadt,0.0,0.07
 Schwabenheimer Straße,Wohnstrasse,Rheinau,0.0,0.12
-Schwabenstraße,Sammelstrasse,"Friedrichsfeld, Seckenheim",1.0,2.06
+Schwabenstraße,Sammelstrasse,"Friedrichsfeld, Seckenheim",0.9906685896395973,2.07
 Schwalbacher Straße,Wohnstrasse,Waldhof,0.0,0.26
 Schwalbenstraße,Wohnstrasse,Käfertal,0.0,0.4
 Schwanenstraße,Wohnstrasse,Feudenheim,0.0,0.53
@@ -1282,7 +1384,7 @@ Schwarzenberger Straße,Wohnstrasse,Vogelstang,0.0,0.22
 Schwarzwaldstraße,Wohnstrasse,Lindenhof,0.0,1.29
 Schweizerstraße,Wohnstrasse,Feudenheim,0.0,0.11
 Schweriner Weg,Wohnstrasse,Vogelstang,0.0,0.12
-Schwertlilienweg,Verkehrsberuhigter Bereich,Wallstadt,0.0,0.54
+Schwertlilienweg,Verkehrsberuhigter Bereich,Wallstadt,0.0,0.26
 Schwetzinger Landstraße,Hauptverkehrsstrasse,Rheinau,1.0,0.53
 Schwetzinger Platz,Wohnstrasse,Schwetzingerstadt/Oststadt,0.0,0.07
 Schwetzinger Straße,Sammelstrasse,Schwetzingerstadt/Oststadt,1.0,1.3
@@ -1307,6 +1409,7 @@ Siebenbürger Straße,Hauptverkehrsstrasse,"Feudenheim, Vogelstang, Wallstadt",1
 Siebseeweg,Wohnstrasse,Waldhof,0.0,0.71
 Siedlerpfad,Wohnstrasse,Käfertal,0.0,0.26
 Siegfriedstraße,Verkehrsberuhigter Bereich,Neckarau,0.0,0.39
+Siegmund-Schuckert-Straße,Nebenstrasse,Neckarau,0.0,0.34
 Siegstraße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.22
 Siemensstraße,Sammelstrasse,Neckarau,1.0,0.35
 Sigmund-Schott-Straße,Wohnstrasse,Feudenheim,0.0,0.16
@@ -1318,6 +1421,8 @@ Sisalweg,Wohnstrasse,Sandhofen,0.0,0.09
 Sohrauer Straße,Wohnstrasse,Schönau,0.0,0.55
 Soironstraße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.22
 Soldatenweg,Wohnstrasse,Waldhof,0.0,0.69
+Soldnerstraße,Nebenstrasse,Rheinau,0.0,0.31
+Sommerstraße,Nebenstrasse,Rheinau,0.0,0.21
 Sonderburger Straße,Sammelstrasse,"Schönau, Waldhof",0.9915414051254456,2.13
 Sonnenschein,Wohnstrasse,Käfertal,0.0,0.85
 Sonnenstraße,Wohnstrasse,Sandhofen,0.0,0.64
@@ -1335,7 +1440,7 @@ Spiegelfabrik,Wohnstrasse,Waldhof,0.0,0.44
 Spiegelstraße,Wohnstrasse,Waldhof,0.0,0.39
 Spielgäßchen,Wohnstrasse,Waldhof,0.0,0.11
 Spindelweg,Wohnstrasse,Sandhofen,0.0,0.2
-Spinnereistraße,Wohnstrasse,Sandhofen,0.24235636621065856,0.56
+Spinnereistraße,Wohnstrasse,Sandhofen,0.2423563662106585,0.56
 Spinozastraße,Wohnstrasse,Schwetzingerstadt/Oststadt,0.0,0.64
 Sporwörthplatz,Wohnstrasse,Rheinau,0.0,0.05
 Sporwörthstraße,Wohnstrasse,Rheinau,0.0,0.99
@@ -1343,9 +1448,11 @@ Spreewaldallee,Wohnstrasse,Vogelstang,0.32389065157234415,1.18
 Stabhalterstraße,Wohnstrasse,Sandhofen,0.0,0.52
 Staffelseeweg,Verkehrsberuhigter Bereich,Rheinau,0.0,0.13
 Stamitzstraße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.11
+Stangenbrunnenweg,Nebenstrasse,Rheinau,0.0,0.08
 Starengasse,Wohnstrasse,Sandhofen,0.0,0.11
 Stargarder Weg,Wohnstrasse,Schönau,0.0,0.24
 Starke Hoffnung,Wohnstrasse,Käfertal,0.0,0.49
+Stationsstraße,Nebenstrasse,Waldhof,0.0,0.14
 Staudenweg,Wohnstrasse,Waldhof,0.0,0.59
 Staufener Straße,Verkehrsberuhigter Bereich,Seckenheim,0.0,0.24
 Staßfurter Weg,Wohnstrasse,Vogelstang,0.0,0.11
@@ -1353,6 +1460,7 @@ Stegerwaldweg,Wohnstrasse,Waldhof,0.0,0.12
 Steinacher Straße,Wohnstrasse,Feudenheim,0.0,0.1
 Steinsburgweg,Wohnstrasse,Rheinau,0.0,0.4
 Steinstraße,Verkehrsberuhigter Bereich,Waldhof,0.0,0.07
+Steinzeugstraße,Nebenstrasse,Friedrichsfeld,0.0,0.81
 Stendaler Weg,Wohnstrasse,Vogelstang,0.0,0.19
 Stengelhofstraße,Wohnstrasse,Rheinau,0.0,0.37
 Stengelstraße,Wohnstrasse,Seckenheim,0.0,0.11
@@ -1371,6 +1479,7 @@ Storchenstraße,Wohnstrasse,Wallstadt,0.0,0.86
 Stotzstraße,Hauptverkehrsstrasse (B-Strasse),Schwetzingerstadt/Oststadt,1.0,0.3
 Strahlenburgstraße,Wohnstrasse,Rheinau,0.0,0.42
 Stralsunder Weg,Wohnstrasse,Vogelstang,0.0,0.14
+Strandbadweg,Nebenstrasse,Neckarau,0.0,0.28
 Straßburger Ring,Wohnstrasse,Friedrichsfeld,0.0,1.1
 Straßenheimer Weg,Sammelstrasse,"Vogelstang, Wallstadt",1.0,2.25
 Stresemannstraße,Wohnstrasse,Schwetzingerstadt/Oststadt,0.0,0.3
@@ -1382,10 +1491,11 @@ Suebenstraße,Wohnstrasse,Seckenheim,0.0,0.34
 Sufflenheimer Straße,Wohnstrasse,Friedrichsfeld,0.0,0.36
 Suhler Weg,Wohnstrasse,Vogelstang,0.0,0.12
 Sulzbacher Straße,Wohnstrasse,Käfertal,0.0,0.07
+Sulzer Straße,Nebenstrasse,Friedrichsfeld,0.0,0.84
 Sylter Weg,Wohnstrasse,Waldhof,0.0,0.18
 Säckinger Straße,Wohnstrasse,Seckenheim,0.0,0.28
 Talhausring,Verkehrsberuhigter Bereich,Rheinau,0.0,0.23
-Talstraße,Wohnstrasse,Feudenheim,0.0,1.07
+Talstraße,Wohnstrasse,Feudenheim,0.0,1.49
 Tambourweg,Verkehrsberuhigter Bereich,Neuostheim/Neuhermsheim,0.0,0.23
 Tannenstraße,Wohnstrasse,Waldhof,0.0,0.14
 Tannhäuserring,Verkehrsberuhigter Bereich,Neckarau,0.0,1.95
@@ -1399,13 +1509,13 @@ Tegernseeweg,Verkehrsberuhigter Bereich,Rheinau,0.0,0.15
 Teutonenring,Wohnstrasse,Wallstadt,0.0,0.17
 Theodor-Fliedner-Weg,Wohnstrasse,Waldhof,0.0,0.23
 Theodor-Heuss-Anlage,Hauptverkehrsstrasse,"Neuostheim/Neuhermsheim, Schwetzingerstadt/Oststadt",1.0,0.91
-Theodor-Kutzer-Ufer,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.02
-Theodor-Storm-Straße,Sammelstrasse,Feudenheim,0.6526575345855995,0.81
+Theodor-Kutzer-Ufer,Nebenstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.08
+Theodor-Storm-Straße,Nebenstrasse,Feudenheim,0.42058560998661193,1.3
 Therese-Blase-Straße,Wohnstrasse,Käfertal,0.0,0.32
 Thomas-Jefferson-Straße,Wohnstrasse,Käfertal,0.0,1.1
 Thomas-Mann-Straße,Verkehrsberuhigter Bereich,Neckarstadt-Ost/Wohlgelegen,0.0,0.13
 Thorner Straße,Wohnstrasse,Schönau,0.0,0.54
-Thüringer Straße,Wohnstrasse,Vogelstang,0.0,1.09
+Thüringer Straße,Wohnstrasse,Vogelstang,0.0,1.11
 Tieckstraße,Wohnstrasse,Feudenheim,0.0,0.06
 Tiefburgweg,Wohnstrasse,Rheinau,0.0,0.14
 Tillessenstraße,Verkehrsberuhigter Bereich,Rheinau,0.0,0.2
@@ -1421,6 +1531,7 @@ Traubenstraße,Wohnstrasse,Neckarau,0.0,0.09
 Traunstraße,Wohnstrasse,"Neckarau, Rheinau",0.0,0.11
 Trautenfeldstraße,Wohnstrasse,Friedrichsfeld,0.0,0.24
 Triberger Ring,Wohnstrasse,Seckenheim,0.0,0.27
+Trierer Straße,Nebenstrasse,Käfertal,0.0,0.63
 Trifelsstraße,Wohnstrasse,Lindenhof,0.0,0.11
 Tristanstraße,Verkehrsberuhigter Bereich,Neckarau,0.0,0.18
 Trollblumenweg,Verkehrsberuhigter Bereich,Wallstadt,0.0,0.23
@@ -1431,7 +1542,8 @@ Trübnerstraße,Wohnstrasse,Neuostheim/Neuhermsheim,0.0,0.22
 Trützschlerstraße,Wohnstrasse,Neckarau,0.0,0.19
 Tullastraße,Wohnstrasse,"Innenstadt/Jungbusch, Schwetzingerstadt/Oststadt",0.0,0.38
 Tulpenstraße,Wohnstrasse,Käfertal,0.0,0.39
-Turbinenstraße,Wohnstrasse,Käfertal,0.0,0.57
+Tunnelstraße,Nebenstrasse,"Innenstadt/Jungbusch, Lindenhof",0.0,0.27
+Turbinenstraße,Wohnstrasse,Käfertal,0.0,0.75
 Turley-Straße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.31
 Turleyplatz,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.49
 Uhlandstraße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.58
@@ -1451,6 +1563,7 @@ Unterneugasse,Wohnstrasse,Sandhofen,0.0,0.12
 Valentin-Streuber-Straße,Wohnstrasse,Neckarau,0.0,0.34
 Van-den-Branden-Weg,Verkehrsberuhigter Bereich,Neuostheim/Neuhermsheim,0.0,0.3
 Veilchenstraße,Wohnstrasse,Käfertal,0.0,0.38
+"Verbindungskanal, linkes Ufer",Nebenstrasse,Innenstadt/Jungbusch,0.0,1.0
 Verlängerte Jungbuschstraße,Wohnstrasse,Innenstadt/Jungbusch,0.0,0.26
 Verschaffeltstraße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.31
 Viehhofstraße,Hauptverkehrsstrasse (B-Strasse),Schwetzingerstadt/Oststadt,1.0,0.32
@@ -1461,8 +1574,8 @@ Vogesenstraße,Sammelstrasse,Friedrichsfeld,0.895713574561486,1.14
 Voltastraße,Hauptverkehrsstrasse,Neckarau,0.6692906023971256,0.57
 Vor dem Teich,Wohnstrasse,Rheinau,0.0,0.23
 Vorderer Sporwörth,Wohnstrasse,Rheinau,0.0,0.51
-Völklinger Straße,Verkehrsberuhigter Bereich,Käfertal,0.0,0.08
-Wachenburgstraße,Hauptverkehrsstrasse,Rheinau,0.737640569013179,1.95
+Völklinger Straße,Nebenstrasse,Käfertal,0.0,0.44
+Wachenburgstraße,Hauptverkehrsstrasse,Rheinau,0.7138467685102425,2.03
 Wachenheimer Straße,Wohnstrasse,Käfertal,0.0,0.82
 Wacholderstraße,Wohnstrasse,Neckarau,0.0,0.27
 Wachtelgasse,Wohnstrasse,Sandhofen,0.0,0.11
@@ -1473,7 +1586,7 @@ Walchenseeweg,Verkehrsberuhigter Bereich,Rheinau,0.0,0.1
 Waldblick,Wohnstrasse,Rheinau,0.0,0.32
 Waldeckweg,Wohnstrasse,Käfertal,0.0,0.22
 Waldfrieden,Wohnstrasse,Waldhof,0.0,0.49
-Waldgartenweg,Wohnstrasse,Rheinau,0.0,0.11
+Waldgartenweg,Nebenstrasse,Rheinau,0.0,0.36
 Waldgrubenweg,Wohnstrasse,Käfertal,0.0,0.21
 Waldhofstraße,Sammelstrasse,"Neckarstadt-Ost/Wohlgelegen, Neckarstadt-West",0.9951168729637562,1.74
 Waldhornstraße,Wohnstrasse,Neckarau,0.0,0.66
@@ -1482,32 +1595,34 @@ Waldlichtung,Wohnstrasse,Rheinau,0.0,0.11
 Waldmeisterring,Verkehrsberuhigter Bereich,Waldhof,0.0,0.42
 Waldparkdamm,Wohnstrasse,Lindenhof,0.0,0.24
 Waldparkstraße,Wohnstrasse,Lindenhof,0.0,0.38
-Waldpforte,Sammelstrasse,Waldhof,0.7249838799438663,0.8
+Waldpforte,Sammelstrasse,Waldhof,0.457437570307807,1.31
 Waldseestraße,Wohnstrasse,Rheinau,0.0,0.58
 Waldshuter Straße,Wohnstrasse,Seckenheim,0.0,0.21
 Waldspitze,Wohnstrasse,Seckenheim,0.0,0.43
-Waldstraße,Hauptverkehrsstrasse,"Käfertal, Schönau, Vogelstang, Waldhof",0.8248614902164174,5.15
+Waldstraße,Hauptverkehrsstrasse,"Käfertal, Schönau, Vogelstang, Waldhof",0.8227351705122846,5.16
 Waldwinkel,Wohnstrasse,Rheinau,0.0,0.18
 Walkürenstraße,Wohnstrasse,Waldhof,0.0,0.51
 Walldorfer Straße,Wohnstrasse,Rheinau,0.0,0.33
 Walldürner Straße,Wohnstrasse,Wallstadt,0.0,0.11
 Wallonenstraße,Wohnstrasse,Friedrichsfeld,0.0,0.38
 Wallstadter Straße,Sammelstrasse,"Feudenheim, Wallstadt",0.5285171750469366,1.27
+Walter-Bothe-Straße,Nebenstrasse,Neckarstadt-West,0.0,0.32
 Walter-Flex-Straße,Wohnstrasse,Feudenheim,0.0,0.18
+Walter-Krause-Straße,Nebenstrasse,Neckarau,0.0,0.25
 Walter-Pahl-Brücke,Hauptverkehrsstrasse,"Schönau, Waldhof",1.0,0.09
 Warnemünder Weg,Wohnstrasse,Vogelstang,0.0,0.14
 Wartburgstraße,Wohnstrasse,Feudenheim,0.0,0.29
 Wasengrund,Wohnstrasse,Seckenheim,0.0,0.19
 Wasserbett,Wohnstrasse,Feudenheim,0.0,0.13
 Wasserfederweg,Verkehrsberuhigter Bereich,Wallstadt,0.0,0.35
-Wasserwerkstraße,Sammelstrasse,Käfertal,0.71963995627685,1.46
-Wattstraße,Sammelstrasse,Neckarau,0.5594357143167101,0.42
+Wasserwerkstraße,Nebenstrasse,Käfertal,0.4162290198644862,2.6
+Wattstraße,Nebenstrasse,Neckarau,0.24484638745006143,0.96
 Webereistraße,Wohnstrasse,Sandhofen,0.0,0.3
 Weberstraße,Wohnstrasse,Schwetzingerstadt/Oststadt,0.0,0.14
 Weidenstraße,Wohnstrasse,Schwetzingerstadt/Oststadt,0.0,0.1
 Weiherstraße,Wohnstrasse,Feudenheim,0.0,0.28
 Weikersheimer Ring,Wohnstrasse,Wallstadt,0.0,0.26
-Weimarer Straße,Wohnstrasse,Vogelstang,0.0,0.47
+Weimarer Straße,Wohnstrasse,Vogelstang,0.0,0.53
 Weinbergstraße,Wohnstrasse,Feudenheim,0.0,0.3
 Weinbietstraße,Wohnstrasse,Lindenhof,0.0,0.32
 Weinheimer Straße,Sammelstrasse,"Käfertal, Vogelstang",1.0,1.2
@@ -1517,10 +1632,12 @@ Weißenburgstraße,Wohnstrasse,Neckarau,0.0,0.22
 Weißenfelser Weg,Wohnstrasse,Vogelstang,0.0,0.13
 Weißenseeweg,Verkehrsberuhigter Bereich,Rheinau,0.0,0.14
 Weißtannenweg,Wohnstrasse,Waldhof,0.0,0.18
-Welfenweg,Wohnstrasse,Sandhofen,0.0,0.08
+Welfenweg,Wohnstrasse,Sandhofen,0.0,0.13
 Werderplatz,Wohnstrasse,Schwetzingerstadt/Oststadt,0.0,0.29
-Werderstraße,Wohnstrasse,Schwetzingerstadt/Oststadt,0.0,0.71
+Werderstraße,Wohnstrasse,Schwetzingerstadt/Oststadt,0.0,0.74
+Werfthallenstraße,Nebenstrasse,Innenstadt/Jungbusch,0.0,1.98
 Werftstraße,Wohnstrasse,Innenstadt/Jungbusch,0.0,0.23
+Werner-Heisenberg-Straße,Nebenstrasse,Neckarstadt-West,0.0,0.51
 Werner-Nagel-Ring,Wohnstrasse,Sandhofen,0.0,0.36
 Wernerstraße,Wohnstrasse,Wallstadt,0.0,0.14
 Wernigeroder Weg,Wohnstrasse,Sandhofen,0.0,0.31
@@ -1543,6 +1660,7 @@ Wilhelm-Furtwängler-Straße,Wohnstrasse,Feudenheim,0.0,0.39
 Wilhelm-Lehmbruck-Weg,Verkehrsberuhigter Bereich,Neuostheim/Neuhermsheim,0.0,0.21
 Wilhelm-Leuschner-Straße,Wohnstrasse,Neckarau,0.0,0.41
 Wilhelm-Liebknecht-Straße,Wohnstrasse,Neckarau,0.0,0.29
+Wilhelm-Maybach-Straße,Nebenstrasse,Waldhof,0.0,0.64
 Wilhelm-Neumann-Straße,Verkehrsberuhigter Bereich,Neckarstadt-Ost/Wohlgelegen,0.0,0.06
 Wilhelm-Peters-Straße,Wohnstrasse,Rheinau,0.0,0.92
 Wilhelm-Schaaff-Weg,Verkehrsberuhigter Bereich,Feudenheim,0.0,0.13
@@ -1550,13 +1668,13 @@ Wilhelm-Varnholt-Allee,Hauptverkehrsstrasse (B-Strasse),"Neuostheim/Neuhermsheim
 Wilhelm-Wundt-Platz,Verkehrsberuhigter Bereich,Neckarau,0.0,0.06
 Wilhelm-Wundt-Straße,Wohnstrasse,Neckarau,0.0,0.58
 Wilhelmstraße,Wohnstrasse,Feudenheim,0.0,0.66
-Wilhelmswörthstraße,Wohnstrasse,Sandhofen,0.0,0.25
+Wilhelmswörthstraße,Nebenstrasse,Sandhofen,0.0,1.11
 Will-Sohl-Straße,Hauptverkehrsstrasse,Neuostheim/Neuhermsheim,1.0,0.28
 Wimpfener Straße,Wohnstrasse,Feudenheim,0.0,0.26
 Windeckstraße,Wohnstrasse,Lindenhof,0.0,0.63
 Windmühlstraße,Wohnstrasse,Schwetzingerstadt/Oststadt,0.0,0.22
 Wingertsau,Wohnstrasse,Feudenheim,0.0,0.53
-Wingertsbuckel,Sammelstrasse,"Feudenheim, Wallstadt",1.0,1.37
+Wingertsbuckel,Sammelstrasse,"Feudenheim, Wallstadt",0.9691753817804803,1.39
 Wingertstraße,Wohnstrasse,Neckarau,0.0,0.71
 Winkelweg,Wohnstrasse,Käfertal,0.0,0.53
 Winterstraße,Wohnstrasse,Rheinau,0.0,0.28
@@ -1568,11 +1686,12 @@ Wolframstraße,Verkehrsberuhigter Bereich,Neckarau,0.0,0.46
 Wormser Straße,Sammelstrasse,Käfertal,1.0,0.78
 Wotanstraße,Wohnstrasse,Waldhof,0.0,0.82
 Wupperstraße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.22
-Wörthfelder Weg,Verkehrsberuhigter Bereich,Seckenheim,0.0,0.19
+Wörthfelder Weg,Verkehrsberuhigter Bereich,Seckenheim,0.0,0.27
 Wörthstraße,Wohnstrasse,Neckarau,0.0,0.48
-Xaver-Fuhr-Straße,Wohnstrasse,"Neuostheim/Neuhermsheim, Seckenheim",0.0,1.73
+Xaver-Fuhr-Straße,Wohnstrasse,"Neuostheim/Neuhermsheim, Seckenheim",0.0,1.91
 Yorckstraße,Wohnstrasse,Feudenheim,0.0,0.1
 Zaberner Straße,Wohnstrasse,Friedrichsfeld,0.0,0.23
+Zamenhofstraße,Nebenstrasse,Käfertal,0.0,0.28
 Zaubernußweg,Verkehrsberuhigter Bereich,Neckarstadt-Ost/Wohlgelegen,0.0,0.21
 Zechenstraße,Wohnstrasse,Rheinau,0.0,0.18
 Zehntstraße,Wohnstrasse,Neckarstadt-West,0.0,0.41
@@ -1581,15 +1700,18 @@ Zeitzer Weg,Wohnstrasse,Vogelstang,0.0,0.15
 Zellerfelder Weg,Wohnstrasse,Sandhofen,0.0,0.12
 Zellerstraße,Wohnstrasse,Neckarstadt-Ost/Wohlgelegen,0.0,0.6
 Zellstoffstraße,Wohnstrasse,"Sandhofen, Waldhof",0.0,0.76
+Zeltinger Straße,Nebenstrasse,Käfertal,0.0,0.14
 Zeppelinstraße,Wohnstrasse,Neckarstadt-West,0.0,0.57
 Zeughausplanken,Sammelstrasse,Innenstadt/Jungbusch,1.0,0.06
 Ziegelgasse,Wohnstrasse,Sandhofen,0.0,0.71
 Ziegelhüttenweg,Wohnstrasse,Neckarau,0.0,0.32
 Zielstraße,Sammelstrasse,Neckarstadt-Ost/Wohlgelegen,1.0,0.83
 Ziethenstraße,Wohnstrasse,Feudenheim,0.0,0.94
+Zufahrt GE Power,Nebenstrasse,Käfertal,0.0,0.01
+Zufahrt GE Power Tor 8,Nebenstrasse,Käfertal,0.0,0.34
 Zuflucht,Wohnstrasse,Käfertal,0.0,0.21
 Zum Dornbusch,Wohnstrasse,Rheinau,0.0,0.21
-Zum Herrenried,Wohnstrasse,"Neckarstadt-Ost/Wohlgelegen, Waldhof",0.0,0.3
+Zum Herrenried,Wohnstrasse,"Neckarstadt-Ost/Wohlgelegen, Waldhof",0.0,0.45
 Zur Waldau,Wohnstrasse,Seckenheim,0.0,0.31
 Zwerchgasse,Wohnstrasse,Sandhofen,0.0,0.82
 Zwickauer Weg,Wohnstrasse,Vogelstang,0.0,0.13
@@ -1601,4 +1723,5 @@ Zähringer Straße,Wohnstrasse,Seckenheim,0.0,1.57
 Äußere Querstraße,Wohnstrasse,Käfertal,0.0,0.13
 Äußere Wingertstraße,Wohnstrasse,Käfertal,0.0,0.32
 Öhmdstraße,Wohnstrasse,Neckarstadt-West,0.0,0.11
+Ölhafenstraße,Nebenstrasse,Neckarstadt-West,0.0,1.68
 Überlinger Straße,Hauptverkehrsstrasse,Seckenheim,1.0,0.07

@@ -429,15 +429,19 @@ server <- function(input, output, session) {
   })
 
   # ---- Last 14 Days ----
-  output$last14_plot <- renderPlot({
+    # ---- Last 14 Days ----
+  output$last14_plot <- renderPlotly({
     req(data_ready())
     req(input$last14_station)
     df_station <- get_standort(input$last14_station)
-    if (nrow(df_station) == 0) return(NULL)
+    if (nrow(df_station) == 0) {
+      return(plotly_empty() %>% plotly::layout(title = "Keine Daten f\u00fcr diesen Standort"))
+    }
 
     daily_all <- aggregate(counter ~ year + date + day_of_year,
                            data = df_station, FUN = sum, na.rm = TRUE)
     max_date_all <- max(daily_all$date, na.rm = TRUE)
+    current_year <- as.character(lubridate::year(max_date_all))
     window_dates <- seq(max_date_all - 13L, max_date_all, by = "day")
     window_md    <- format(window_dates, "%m-%d")
 
@@ -453,34 +457,79 @@ server <- function(input, output, session) {
       if (nrow(win_y) == 0) next
       win_y$day_index <- match(win_y$md, window_md)
       win_y <- win_y[!is.na(win_y$day_index), ]
-      if (nrow(win_y) > 0) plot_list[[as.character(y)]] <- win_y[order(win_y$day_index), ]
+      if (nrow(win_y) > 0) {
+        plot_list[[as.character(y)]] <- win_y[order(win_y$day_index), ]
+      }
     }
     if (length(plot_list) == 0) return(NULL)
 
-    year_stats <- do.call(rbind, lapply(names(plot_list), function(y) {
-      d <- plot_list[[y]]
-      last_row <- d[d$day_index == max(d$day_index), ]
-      data.frame(year = y, last_value = max(last_row$counter, na.rm = TRUE))
-    }))
-    ordered_years <- year_stats[order(-year_stats$last_value), ]$year
+    # Sortierung: Vorjahre zuerst zeichnen, aktuelles Jahr zuletzt (liegt dann optisch oben)
+    other_years <- sort(setdiff(names(plot_list), current_year))
+    draw_order  <- c(other_years, intersect(current_year, names(plot_list)))
 
-    max_y <- max(vapply(plot_list, function(d) max(d$counter, na.rm = TRUE), numeric(1)))
-    x_labels <- paste0(1:14, "\n", format(window_dates, "%d.%m."))
+    # Dezente Farbpalette f\u00fcr die Vorjahre (ohne Orange, damit das aktuelle Jahr raussticht)
+    other_cols <- grDevices::colorRampPalette(
+      c("#94A3B8", "#64748B", "#3B82F6", "#0EA5E9", "#10B981", "#8B5CF6")
+    )(max(length(other_years), 1))
+    names(other_cols) <- other_years
 
-    par(mar = c(6, 6, 4, 2) + 0.1)
-    plot(NA, NA, xlim = c(1, 14), ylim = c(0, max_y),
-         xlab = "", ylab = "Summe Radfahrende pro Tag",
-         main = paste("Letzte verfügbare 14 Tage -", input$last14_station), xaxt = "n")
-    axis(1, at = 1:14, labels = x_labels, padj = 0.5)
-    mtext("Tag im 14-Tage-Fenster (mit Datum des akt. Jahres)", side = 1, line = 4)
+    x_labels <- format(window_dates, "%d.%m.")
 
-    cols <- rainbow(length(ordered_years))
-    for (i in seq_along(ordered_years)) {
-      d <- plot_list[[ordered_years[i]]]
-      lines(d$day_index, d$counter, type = "b", col = cols[i], pch = 19)
+    fig <- plot_ly()
+    for (yr in draw_order) {
+      d <- plot_list[[yr]]
+      d$date_fmt <- format(d$date, "%d.%m.%Y")
+      is_curr <- (yr == current_year)
+
+      fig <- add_trace(
+        fig,
+        data = d,
+        x = ~day_index,
+        y = ~counter,
+        type = "scatter",
+        mode = "lines+markers",
+        name = if (is_curr) paste0(yr, " (aktuell)") else yr,
+        text = ~date_fmt,
+        line = list(
+          color = if (is_curr) COL_HIGHLIGHT else other_cols[[yr]],
+          width = if (is_curr) 4.5 else 1.8
+        ),
+        marker = list(
+          color = if (is_curr) COL_HIGHLIGHT else other_cols[[yr]],
+          size  = if (is_curr) 10 else 6,
+          line  = if (is_curr) list(color = "#FFFFFF", width = 1.5) else list(width = 0)
+        ),
+        opacity = if (is_curr) 1.0 else 0.55,
+        hovertemplate = "%{y:,.0f} Radfahrende (%{text})<extra>%{fullData.name}</extra>"
+      )
     }
-    legend("topleft", legend = ordered_years, col = cols, lty = 1, pch = 19,
-           title = "Jahr", bg = "white")
+
+    fig %>%
+      plotly::layout(
+        title = paste("Letzte verf\u00fcgbare 14 Tage -", input$last14_station),
+        xaxis = list(
+          title    = "Datum im 14-Tage-Fenster (Bezug: aktuelles Jahr)",
+          tickmode = "array",
+          tickvals = 1:14,
+          ticktext = x_labels,
+          range    = c(0.6, 14.4)
+        ),
+        yaxis = list(
+          title = "Summe Radfahrende pro Tag",
+          separatethousands = TRUE,
+          rangemode = "tozero"
+        ),
+        hovermode = "x unified",
+        legend = list(
+          title       = list(text = "Jahr"),
+          orientation = "v",
+          x = 0.01, y = 0.99,
+          bgcolor     = "rgba(255,255,255,0.85)",
+          bordercolor = "#D6DBE1",
+          borderwidth = 1
+        )
+      ) %>%
+      style_plot()
   })
 
 # ---- Pipeline-Status (Delta-History + Datenstand) ----

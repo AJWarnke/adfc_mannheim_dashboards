@@ -168,7 +168,7 @@ ui <- dashboardPage(
         fluidRow(
           column(
             width = 12,
-            withSpinner(plotOutput("last14_plot", height = 600))
+            withSpinner(plotlyOutput("last14_plot", height = 600))
           )
         )
       ),

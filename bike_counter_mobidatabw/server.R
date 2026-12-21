@@ -428,108 +428,243 @@ server <- function(input, output, session) {
                      mark = ".", digits = 0)
   })
 
-  # ---- Last 14 Days ----
-    # ---- Last 14 Days ----
+  # ════════════════════════════════════════════════════════════
+  # ---- Letzte 14 Tage (Management-Ansicht) ----
+  # Eine gemeinsame reactive() speist KPI-Kacheln UND Plot, damit
+  # Zahlen in Kacheln, Titel und Grafik immer übereinstimmen.
+  #   * Aktuelles Jahr kräftig (Orange), Vorjahr als Referenzlinie (Blau)
+  #   * ältere Jahre nur noch als graue Spanne (min–max) + Ø-Linie
+  #   * Vergleich wahlweise wochentagsgleich (52 Wochen versetzt) oder
+  #     kalendergleich – Radverkehr hängt stark vom Wochentag ab
+  #   * letzter (meist unvollständiger) Tag wird wie in den anderen
+  #     Tabs abgeschnitten, damit die Kurve am Ende nicht "einbricht"
+  # ════════════════════════════════════════════════════════════
+  WOCHENTAG_DE  <- c("So", "Mo", "Di", "Mi", "Do", "Fr", "Sa")
+  DELTA_NEUTRAL <- 0.03   # |Veränderung| < 3 % gilt als "stabil" (neutrale Kachel)
+
+  fmt_int <- function(x) format(round(x), big.mark = ".", decimal.mark = ",",
+                                scientific = FALSE, trim = TRUE)
+  fmt_pct <- function(x) sub(".", ",", sprintf("%+.1f %%", 100 * x), fixed = TRUE)
+
+  # Veränderung über alle Tage, für die beide Werte vorliegen
+  pct_change <- function(cur, ref) {
+    if (is.null(ref)) return(NA_real_)
+    ok <- !is.na(cur) & !is.na(ref)
+    if (!any(ok) || sum(ref[ok]) == 0) return(NA_real_)
+    sum(cur[ok]) / sum(ref[ok]) - 1
+  }
+
+  last14_data <- reactive({
+    req(data_ready(), input$last14_station)
+    mode <- if (is.null(input$last14_basis)) "weekday" else input$last14_basis
+
+    df <- get_standort(input$last14_station)
+    df <- df[!is.na(df$counter), ]
+    validate(need(nrow(df) > 0, "Keine Daten f\u00fcr diesen Standort"))
+
+    daily    <- aggregate(counter ~ date, data = df, FUN = sum)
+    end_date <- max(daily$date) - 1L                # letzter vollständiger Tag
+    window   <- seq(end_date - 13L, end_date, by = "day")
+    cur_year <- lubridate::year(end_date)
+    n_back   <- cur_year - lubridate::year(min(daily$date))
+
+    lookup <- function(dates) daily$counter[match(dates, daily$date)]
+    shift  <- function(k) {
+      if (mode == "weekday") window - 364L * k      # gleiche Wochentage
+      else lubridate::add_with_rollback(window, lubridate::years(-k))
+    }
+
+    current <- lookup(window)
+    validate(need(any(!is.na(current)),
+                  "Keine Daten im aktuellen 14-Tage-Fenster"))
+
+    prior <- lapply(seq_len(max(n_back, 0)), function(k) {
+      dts <- shift(k); v <- lookup(dts)
+      if (all(is.na(v))) NULL else list(year = cur_year - k, dates = dts, values = v)
+    })
+    prior <- Filter(Negate(is.null), prior)
+
+    # Spanne und Ø nur aus Vorjahren mit vollständigem Fenster
+    complete   <- vapply(prior, function(p) !anyNA(p$values), logical(1))
+    hist       <- prior[complete]
+    hist_mat   <- if (length(hist)) do.call(cbind, lapply(hist, `[[`, "values")) else NULL
+    prev       <- if (length(prior) && prior[[1]]$year == cur_year - 1) prior[[1]] else NULL
+
+    list(
+      station    = input$last14_station,
+      mode       = mode,
+      window     = window,
+      end_date   = end_date,
+      cur_year   = cur_year,
+      current    = current,
+      prev       = prev,
+      hist_years = vapply(hist, `[[`, numeric(1), "year"),
+      hist_min   = if (!is.null(hist_mat)) apply(hist_mat, 1, min) else NULL,
+      hist_max   = if (!is.null(hist_mat)) apply(hist_mat, 1, max) else NULL,
+      hist_mean  = if (!is.null(hist_mat)) rowMeans(hist_mat) else NULL
+    )
+  })
+
+  # ---- KPI-Kacheln ----
+  delta_box <- function(chg, label) {
+    if (is.na(chg))
+      return(valueBox("\u2013", label, icon = icon("minus"), color = "navy"))
+    col <- if (abs(chg) < DELTA_NEUTRAL) "navy" else if (chg > 0) "green" else "red"
+    ico <- if (abs(chg) < DELTA_NEUTRAL) "arrow-right" else if (chg > 0) "arrow-up" else "arrow-down"
+    valueBox(fmt_pct(chg), label, icon = icon(ico), color = col)
+  }
+
+  output$last14_kpi_total <- renderValueBox({
+    d <- last14_data()
+    valueBox(
+      fmt_int(sum(d$current, na.rm = TRUE)),
+      paste0("Radfahrende ", format(d$window[1], "%d.%m."), " \u2013 ",
+             format(d$end_date, "%d.%m.%Y")),
+      icon = icon("bicycle"), color = "orange"
+    )
+  })
+
+  output$last14_kpi_prev <- renderValueBox({
+    d <- last14_data()
+    delta_box(pct_change(d$current, d$prev$values),
+              paste0("gg\u00fc. Vorjahr (", d$cur_year - 1, ")"))
+  })
+
+  output$last14_kpi_hist <- renderValueBox({
+    d <- last14_data()
+    n <- length(d$hist_years)
+    if (n < 2)
+      return(valueBox("\u2013", "gg\u00fc. \u00d8 Vorjahre (zu wenig Historie)",
+                      icon = icon("minus"), color = "navy"))
+    delta_box(pct_change(d$current, d$hist_mean),
+              paste0("gg\u00fc. \u00d8 ", n, " Vorjahre (", min(d$hist_years), "\u2013",
+                     max(d$hist_years), ")"))
+  })
+
+  output$last14_kpi_peak <- renderValueBox({
+    d <- last14_data()
+    i <- which.max(d$current)
+    valueBox(
+      fmt_int(d$current[i]),
+      paste0("St\u00e4rkster Tag: ", WOCHENTAG_DE[as.POSIXlt(d$window[i])$wday + 1L],
+             " ", format(d$window[i], "%d.%m.")),
+      icon = icon("trophy"), color = "light-blue"
+    )
+  })
+
+  # ---- Plot ----
   output$last14_plot <- renderPlotly({
-    req(data_ready())
-    req(input$last14_station)
-    df_station <- get_standort(input$last14_station)
-    if (nrow(df_station) == 0) {
-      return(plotly_empty() %>% plotly::layout(title = "Keine Daten f\u00fcr diesen Standort"))
-    }
+    d <- last14_data()
 
-    daily_all <- aggregate(counter ~ year + date + day_of_year,
-                           data = df_station, FUN = sum, na.rm = TRUE)
-    max_date_all <- max(daily_all$date, na.rm = TRUE)
-    current_year <- as.character(lubridate::year(max_date_all))
-    window_dates <- seq(max_date_all - 13L, max_date_all, by = "day")
-    window_md    <- format(window_dates, "%m-%d")
+    wday  <- as.POSIXlt(d$window)$wday
+    x_lbl <- paste(WOCHENTAG_DE[wday + 1L], format(d$window, "%d.%m."))
+    x     <- factor(x_lbl, levels = x_lbl)       # Kategorie-Achse, Index 0..13
+    cur_dates <- format(d$window, "%d.%m.%Y")
 
-    years <- sort(unique(daily_all$year), decreasing = TRUE)
-    if (length(years) == 0) return(NULL)
-
-    plot_list <- list()
-    for (y in years) {
-      yr_data <- daily_all[daily_all$year == y, ]
-      if (nrow(yr_data) == 0) next
-      yr_data$md <- format(yr_data$date, "%m-%d")
-      win_y <- yr_data[yr_data$md %in% window_md, ]
-      if (nrow(win_y) == 0) next
-      win_y$day_index <- match(win_y$md, window_md)
-      win_y <- win_y[!is.na(win_y$day_index), ]
-      if (nrow(win_y) > 0) {
-        plot_list[[as.character(y)]] <- win_y[order(win_y$day_index), ]
-      }
-    }
-    if (length(plot_list) == 0) return(NULL)
-
-    # Sortierung: Vorjahre zuerst zeichnen, aktuelles Jahr zuletzt (liegt dann optisch oben)
-    other_years <- sort(setdiff(names(plot_list), current_year))
-    draw_order  <- c(other_years, intersect(current_year, names(plot_list)))
-
-    # Dezente Farbpalette f\u00fcr die Vorjahre (ohne Orange, damit das aktuelle Jahr raussticht)
-    other_cols <- grDevices::colorRampPalette(
-      c("#94A3B8", "#64748B", "#3B82F6", "#0EA5E9", "#10B981", "#8B5CF6")
-    )(max(length(other_years), 1))
-    names(other_cols) <- other_years
-
-    x_labels <- format(window_dates, "%d.%m.")
+    # Wochenenden dezent hinterlegen
+    we_shapes <- lapply(which(wday %in% c(0, 6)) - 1L, function(i) list(
+      type = "rect", xref = "x", yref = "paper", layer = "below",
+      x0 = i - 0.5, x1 = i + 0.5, y0 = 0, y1 = 1,
+      fillcolor = "rgba(148,163,184,0.12)", line = list(width = 0)
+    ))
 
     fig <- plot_ly()
-    for (yr in draw_order) {
-      d <- plot_list[[yr]]
-      d$date_fmt <- format(d$date, "%d.%m.%Y")
-      is_curr <- (yr == current_year)
 
-      fig <- add_trace(
-        fig,
-        data = d,
-        x = ~day_index,
-        y = ~counter,
-        type = "scatter",
-        mode = "lines+markers",
-        name = if (is_curr) paste0(yr, " (aktuell)") else yr,
-        text = ~date_fmt,
-        line = list(
-          color = if (is_curr) COL_HIGHLIGHT else other_cols[[yr]],
-          width = if (is_curr) 4.5 else 1.8
-        ),
-        marker = list(
-          color = if (is_curr) COL_HIGHLIGHT else other_cols[[yr]],
-          size  = if (is_curr) 10 else 6,
-          line  = if (is_curr) list(color = "#FFFFFF", width = 1.5) else list(width = 0)
-        ),
-        opacity = if (is_curr) 1.0 else 0.55,
-        hovertemplate = "%{y:,.0f} Radfahrende (%{text})<extra>%{fullData.name}</extra>"
-      )
+    # Graue Spanne + Ø der Vorjahre (erst ab 2 vollständigen Vorjahren sinnvoll)
+    n_hist <- length(d$hist_years)
+    if (n_hist >= 2) {
+      yrs <- paste0(min(d$hist_years), "\u2013", max(d$hist_years))
+      fig <- fig %>%
+        add_trace(x = x, y = d$hist_max, type = "scatter", mode = "lines",
+                  line = list(width = 0), hoverinfo = "skip",
+                  showlegend = FALSE, legendgroup = "band") %>%
+        add_trace(x = x, y = d$hist_min, type = "scatter", mode = "lines",
+                  line = list(width = 0), fill = "tonexty",
+                  fillcolor = "rgba(100,116,139,0.16)", legendgroup = "band",
+                  name = paste0("Spanne Vorjahre (", yrs, ")"),
+                  customdata = d$hist_max,
+                  hovertemplate = "Spanne Vorjahre: %{y:,.0f} \u2013 %{customdata:,.0f}<extra></extra>") %>%
+        add_trace(x = x, y = d$hist_mean, type = "scatter", mode = "lines",
+                  line = list(color = "#64748B", width = 2, dash = "dash"),
+                  name = paste0("\u00d8 ", n_hist, " Vorjahre"),
+                  hovertemplate = "\u00d8 Vorjahre: %{y:,.0f}<extra></extra>")
     }
 
+    # Vorjahr als Referenzlinie
+    if (!is.null(d$prev)) {
+      fig <- fig %>%
+        add_trace(x = x, y = d$prev$values, type = "scatter", mode = "lines",
+                  line = list(color = COL_PRIMARY, width = 2),
+                  name = paste0(d$prev$year,
+                                if (d$mode == "weekday") " (gleiche Wochentage)" else ""),
+                  customdata = format(d$prev$dates, "%d.%m.%Y"),
+                  hovertemplate = paste0(d$prev$year,
+                                         ": %{y:,.0f} (%{customdata})<extra></extra>"))
+    }
+
+    # Aktuelles Jahr – kräftig, zuletzt gezeichnet (liegt oben)
+    fig <- fig %>%
+      add_trace(x = x, y = d$current, type = "scatter", mode = "lines+markers",
+                line   = list(color = COL_HIGHLIGHT, width = 4),
+                marker = list(color = COL_HIGHLIGHT, size = 9,
+                              line = list(color = "#FFFFFF", width = 1.5)),
+                name = as.character(d$cur_year),
+                customdata = cur_dates,
+                hovertemplate = paste0("<b>", d$cur_year,
+                                       ": %{y:,.0f}</b> (%{customdata})<extra></extra>"))
+
+    # Headline: die eine Botschaft fürs Management
+    total <- sum(d$current, na.rm = TRUE)
+    chg   <- pct_change(d$current, d$prev$values)
+    headline <- paste0(
+      "<b>", d$station, "</b>: ", fmt_int(total), " Radfahrende in den letzten 14 Tagen",
+      if (!is.na(chg)) paste0(" \u00b7 <b>", fmt_pct(chg), "</b> gg\u00fc. Vorjahr") else ""
+    )
+
+    # Direktes Label am letzten Wert + Quellenzeile
+    last_i <- max(which(!is.na(d$current)))
+    annotations <- list(
+      list(x = last_i - 1L, y = d$current[last_i], xref = "x", yref = "y",
+           text = paste0("<b>", fmt_int(d$current[last_i]), "</b>"),
+           showarrow = FALSE, xanchor = "left", xshift = 10,
+           font = list(size = 13, color = "#1F2937")),
+      list(x = 0, y = -0.2, xref = "paper", yref = "paper",
+           xanchor = "left", yanchor = "top", showarrow = FALSE,
+           font = list(size = 11, color = "#64748B"),
+           text = paste0("Quelle: MobiData BW (Eco-Counter) \u00b7 Stand: ",
+                         format(d$end_date, "%d.%m.%Y"), " \u00b7 ",
+                         if (d$mode == "weekday")
+                           "Vorjahre um 52 Wochen versetzt (gleiche Wochentage)"
+                         else "Vorjahre kalendergleich",
+                         " \u00b7 grau hinterlegt: Wochenende"))
+    )
+
     fig %>%
+      style_plot() %>%                      # Haus-Stil zuerst, eigene Angaben gewinnen
       plotly::layout(
-        title = paste("Letzte verf\u00fcgbare 14 Tage -", input$last14_station),
-        xaxis = list(
-          title    = "Datum im 14-Tage-Fenster (Bezug: aktuelles Jahr)",
-          tickmode = "array",
-          tickvals = 1:14,
-          ticktext = x_labels,
-          range    = c(0.6, 14.4)
-        ),
-        yaxis = list(
-          title = "Summe Radfahrende pro Tag",
-          separatethousands = TRUE,
-          rangemode = "tozero"
-        ),
+        title = list(text = headline, x = 0.01, xanchor = "left",
+                     y = 0.97, yref = "container", font = list(size = 18)),
+        separators  = ",.",                 # deutsches Zahlenformat: 12.345
+        shapes      = we_shapes,
+        annotations = annotations,
+        xaxis = list(title = "", type = "category", showgrid = FALSE,
+                     range = c(-0.5, 13.9), fixedrange = TRUE),
+        yaxis = list(title = "Radfahrende pro Tag", rangemode = "tozero",
+                     tickformat = ",.0f", gridcolor = "#E5E7EB",
+                     zeroline = FALSE, fixedrange = TRUE),
         hovermode = "x unified",
-        legend = list(
-          title       = list(text = "Jahr"),
-          orientation = "v",
-          x = 0.01, y = 0.99,
-          bgcolor     = "rgba(255,255,255,0.85)",
-          bordercolor = "#D6DBE1",
-          borderwidth = 1
-        )
+        legend = list(orientation = "h", x = 0, xanchor = "left",
+                      y = 1.02, yanchor = "bottom",
+                      bgcolor = "rgba(0,0,0,0)", font = list(size = 12)),
+        margin = list(t = 100, b = 110, l = 70, r = 40)
       ) %>%
-      style_plot()
+      plotly::config(displaylogo = FALSE,
+                     modeBarButtonsToRemove = c("zoom2d", "pan2d", "select2d", "lasso2d",
+                                                "zoomIn2d", "zoomOut2d", "autoScale2d",
+                                                "resetScale2d", "hoverClosestCartesian",
+                                                "hoverCompareCartesian", "toggleSpikelines"),
+                     toImageButtonOptions = list(format = "png", filename = "letzte_14_tage",
+                                                 width = 1400, height = 700, scale = 2))
   })
 
 # ---- Pipeline-Status (Delta-History + Datenstand) ----

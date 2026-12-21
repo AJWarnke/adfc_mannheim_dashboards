@@ -163,12 +163,27 @@ ui <- dashboardPage(
           column(
             width = 4,
             selectInput("last14_station", "Standort ausw\u00e4hlen", choices = NULL)
+          ),
+          column(
+            width = 5,
+            radioButtons(
+              "last14_basis", "Vergleich mit Vorjahren:",
+              choices = c("Gleiche Wochentage" = "weekday",
+                          "Gleiche Kalendertage" = "calendar"),
+              selected = "weekday", inline = TRUE
+            )
           )
+        ),
+        fluidRow(
+          valueBoxOutput("last14_kpi_total", width = 3),
+          valueBoxOutput("last14_kpi_prev",  width = 3),
+          valueBoxOutput("last14_kpi_hist",  width = 3),
+          valueBoxOutput("last14_kpi_peak",  width = 3)
         ),
         fluidRow(
           column(
             width = 12,
-            withSpinner(plotlyOutput("last14_plot", height = 600))
+            withSpinner(plotlyOutput("last14_plot", height = 580))
           )
         )
       ),

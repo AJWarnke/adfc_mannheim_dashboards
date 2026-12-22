@@ -855,7 +855,10 @@ server <- function(input, output, session) {
       list("Letzter Lauf gestartet", fmt_ts(st$last_start)),
       list("Letzter Lauf beendet",   fmt_ts(st$last_end)),
       list("Ergebnis",               status_txt),
-      list("Ausf\u00fchrung",        if (nzchar(st$execution)) st$execution else "\u2014")
+      list("Ausf\u00fchrung",        if (nzchar(st$execution)) st$execution else "\u2014"),
+      list("Datenstand in der App",  paste0(
+        if (is.na(data_max_date)) "\u2014" else format(data_max_date, "%d.%m.%Y"),
+        " (geladen ", fmt_ts(data_loaded_at), ")"))
     )
     tbl <- tags$table(
       style = "border-collapse: collapse; margin-bottom: 12px;",
@@ -869,7 +872,31 @@ server <- function(input, output, session) {
                         icon = icon("rotate"), class = "btn-primary")
     if (!st$allowed) btn <- tagAppendAttributes(btn, disabled = NA)
 
-    tagList(tbl, btn, tags$p(style = "margin-top:10px; color:#64748B;", hint))
+    btn_check <- actionButton("snapshot_check_btn", "Neuen Snapshot pr\u00fcfen",
+                              icon = icon("cloud-arrow-down"))
+
+    tagList(tbl, btn, " ", btn_check,
+            tags$p(style = "margin-top:10px; color:#64748B;", hint),
+            tags$p(style = "color:#64748B;",
+                   "\u201eNeuen Snapshot pr\u00fcfen\u201c holt einen fertigen Ladelauf sofort in die App, ",
+                   "ohne den Job erneut zu starten."))
+  })
+
+  # Sofort in GCS nachsehen, ob der Job einen neueren Snapshot geschrieben hat
+  observeEvent(input$snapshot_check_btn, {
+    reloaded <- tryCatch(load_app_data(check_now = TRUE), error = function(e) e)
+    stand <- if (is.na(data_max_date)) "\u2014" else format(data_max_date, "%d.%m.%Y")
+    if (inherits(reloaded, "error")) {
+      showNotification(paste("Pr\u00fcfung fehlgeschlagen:", conditionMessage(reloaded)),
+                       type = "error", duration = 10)
+    } else if (isTRUE(reloaded)) {
+      showNotification(paste0("Neue Daten geladen (Datenstand ", stand, "). Seite wird neu geladen \u2026"),
+                       type = "message", duration = 3)
+      session$reload()          # damit Auswahllisten und alle Grafiken die neuen Daten zeigen
+    } else {
+      showNotification(paste0("Kein neuerer Snapshot vorhanden. Die App ist aktuell (Datenstand ",
+                              stand, ")."), type = "message", duration = 8)
+    }
   })
 
   observeEvent(input$refresh_job_btn, {

@@ -538,22 +538,63 @@ data_source    <- NA_character_     # "gcs" | "databricks_fallback"
 data_max_date  <- as.Date(NA)       # most recent date present in the data
 data_loaded_at <- as.POSIXct(NA)    # when this process loaded it
 
+# Snapshot-Version in GCS. Jeder Upload erzeugt eine neue "generation".
+# Neue Sitzungen prüfen höchstens alle DATA_CHECK_INTERVAL_S Sekunden,
+# ob der Refresh-Job einen neueren Snapshot geschrieben hat, und laden
+# ihn dann nach — ohne Neustart des Containers.
+data_gcs_generation   <- NA_character_
+data_checked_at       <- as.POSIXct(NA)
+DATA_CHECK_INTERVAL_S <- as.numeric(Sys.getenv("DATA_CHECK_INTERVAL_S", "300"))
+
+gcs_object_generation <- function(bucket = GCS_BUCKET, object = GCS_OBJECT) {
+  url <- sprintf("https://storage.googleapis.com/storage/v1/b/%s/o/%s?fields=generation",
+                 bucket, utils::URLencode(object, reserved = TRUE))
+  res <- httr::GET(url, httr::add_headers(Authorization = paste("Bearer", gcs_token())),
+                   httr::timeout(10))
+  if (httr::status_code(res) != 200)
+    stop("GCS-Metadaten nicht abrufbar (HTTP ", httr::status_code(res), ")")
+  as.character(httr::content(res, as = "parsed")$generation)
+}
+
 # Pre-split lookup helper (unchanged behaviour; just reads the global).
 get_standort <- function(name) {
   df <- bike_by_standort[[name]]
   if (is.null(df) || nrow(df) == 0) bike_counter[0, ] else df
 }
 
-load_app_data <- function() {
-  if (isTRUE(app_data_loaded)) return(invisible(TRUE))
+# Gibt (unsichtbar) TRUE zurück, wenn Daten neu geladen wurden, sonst FALSE.
+# check_now = TRUE: sofort in GCS nachsehen, ohne DATA_CHECK_INTERVAL_S abzuwarten.
+load_app_data <- function(check_now = FALSE) {
   on_cloud_run <- nzchar(Sys.getenv("K_SERVICE"))   # Cloud Run sets this; empty locally
+
+  if (isTRUE(app_data_loaded)) {
+    # Lokal oder kurz nach der letzten Prüfung: gecachte Daten verwenden
+    if (!on_cloud_run) return(invisible(FALSE))
+    if (!check_now && !is.na(data_checked_at) &&
+        difftime(Sys.time(), data_checked_at, units = "secs") < DATA_CHECK_INTERVAL_S)
+      return(invisible(FALSE))
+    data_checked_at <<- Sys.time()
+    gen <- tryCatch(gcs_object_generation(), error = function(e) NA_character_)
+    if (is.na(gen) || identical(gen, data_gcs_generation)) return(invisible(FALSE))
+    message("Neuer GCS-Snapshot gefunden (generation ", gen, ") \u2013 lade Daten neu.")
+  }
 
   df_loaded <- tryCatch({
     if (!on_cloud_run) stop("lokal — GCS übersprungen")   # short-circuit, no 10s wait
+    gen <- tryCatch(gcs_object_generation(), error = function(e) NA_character_)
     tmp <- tempfile(fileext = ".rds"); gcs_download(tmp)
     df <- readRDS(tmp); df$date <- as.Date(as.character(df$date))
+    unlink(tmp)
+    data_gcs_generation <<- gen
+    data_checked_at     <<- Sys.time()
     data_source <<- "gcs"; df
   }, error = function(e) {
+    # Nachladen fehlgeschlagen: vorhandene Daten behalten statt des
+    # langsamen Databricks-Fallbacks (der ist nur für den Erststart da)
+    if (isTRUE(app_data_loaded)) {
+      message("Nachladen des Snapshots fehlgeschlagen: ", conditionMessage(e))
+      return(NULL)
+    }
     local_rds <- "data/bike_counter_data.rds"
     if (!on_cloud_run && file.exists(local_rds)) {        # fast local dev, no Databricks
       df <- readRDS(local_rds); df$date <- as.Date(as.character(df$date))
@@ -563,6 +604,7 @@ load_app_data <- function() {
       data_source <<- "databricks_fallback"; df
     }
   })
+  if (is.null(df_loaded)) return(invisible(FALSE))
 
   # ── Pre-compute derived date columns ONCE (data is static after load) ──
   df_loaded$date        <- as.Date(df_loaded$date)
